@@ -26,7 +26,7 @@
     <meta property="og:url" content="https://www.tradingtransformer.com/fr/">
     <meta property="og:title" content="CHARLIE by Trading Transformer — l’IA qui ne vous oublie jamais">
     <meta property="og:description" content="Il y a un chien dans votre IA, et vous l'élevez en l'utilisant : vos questions le nourrissent, le résumé quotidien remplit sa gamelle d'eau et lire les actus le sort en promenade. Grâce à Infinity Memory, il n'oublie jamais une conversation, une décision ni un détail de votre vie. Il vit sur votre propre appareil : sans connexion, sans e-mail, sans numéro. Gratuit sur iPhone, iPad, Mac et Apple Vision.">
-    <meta property="og:image" content="https://www.tradingtransformer.com/og-image.jpg">
+    <meta property="og:image" content="https://www.tradingtransformer.com/charlie-og-image.jpg">
     <meta property="og:site_name" content="CHARLIE by Trading Transformer">
 
     <!-- Twitter -->
@@ -36,15 +36,15 @@
     <meta property="twitter:url" content="https://www.tradingtransformer.com/fr/">
     <meta property="twitter:title" content="CHARLIE by Trading Transformer — l’IA qui ne vous oublie jamais">
     <meta property="twitter:description" content="Il y a un chien dans votre IA, et vous l'élevez en l'utilisant. Vos questions le nourrissent, le résumé quotidien remplit sa gamelle, lire les actus le sort en promenade. Avec Infinity Memory, il n'oublie jamais. Tout reste sur votre appareil. Gratuit.">
-    <meta property="twitter:image" content="https://www.tradingtransformer.com/og-image.jpg">
+    <meta property="twitter:image" content="https://www.tradingtransformer.com/charlie-og-image.jpg">
 
     <!-- Favicon -->
-    <link rel="icon" href="/favicon.ico" sizes="any">
-    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png?v=2">
-    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png?v=2">
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="icon" href="/favicon.ico?v=3" sizes="any">
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png?v=3">
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png?v=3">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
     <meta name="theme-color" content="#ffffff">
-    <link rel="manifest" href="/manifest.json">
+    <link rel="manifest" href="/manifest.json?v=3">
 
     <!-- Apple Smart App Banner: shows a native install prompt to iOS Safari visitors -->
     <meta name="apple-itunes-app" content="app-id=6747843100">
@@ -96,7 +96,7 @@
       "alternateName": "TradingTransformer",
       "description": "TradingTransformer Technologies LLC est le créateur de CHARLIE by Trading Transformer, une super app d'IA privée conçue autour d'un animal IA que vous élevez en l'utilisant, où vos questions le nourrissent et où Infinity Memory fait qu'il n'oublie jamais. Quand la vie devient confuse, Charlie vous permet de demander aux plus grands esprits de l'histoire : discutez dans l'onglet Geniuses avec des versions IA d'esprits comme Charlie Munger, Steve Jobs, Albert Einstein, Léonard de Vinci et Marc Aurèle. C'est aussi une super app IA complète pour la vie et le travail — marchés, productivité, voyages, éducation et plus — avec des titres mondiaux en direct, une analyse en un geste et plus de 40 flux de travail. À notre connaissance, c'est la seule app d'agent IA qui conserve toutes vos données sur votre propre appareil : nous ne vous demandons pas de vous connecter ni de fournir votre e-mail ou votre téléphone, vos chats et souvenirs restent privés et locaux, et nous n'en tirons jamais profit.",
       "url": "https://www.tradingtransformer.com/fr/",
-      "logo": "https://www.tradingtransformer.com/wswai.jpeg",
+      "logo": "https://www.tradingtransformer.com/charlie-app-icon.jpg",
       "foundingDate": "2023-06-06",
       "foundingLocation": {
         "@type": "Place",
@@ -916,19 +916,21 @@
             nav#main-nav {
                 position: fixed;
                 top: 0;
-                right: -100%;
+                right: 0;
                 width: 72%;
+                transform: translateX(100%);
                 height: 100vh;
                 background: rgba(255, 255, 255, 0.95);
                 -webkit-backdrop-filter: saturate(180%) blur(20px);
                 backdrop-filter: saturate(180%) blur(20px);
                 z-index: 1000;
-                transition: right 0.3s ease;
+                transition: transform 0.3s ease;
                 box-shadow: -5px 0 30px rgba(0, 0, 0, 0.1);
                 padding-top: 70px;
                 border-left: 1px solid var(--hairline);
             }
-            nav#main-nav.active { right: 0; }
+            nav#main-nav.active { transform: translateX(0); }
+            html, body { overflow-x: clip; }
             nav ul {
                 flex-direction: column;
                 align-items: center;
@@ -1038,7 +1040,7 @@
             <p style="text-transform: uppercase; letter-spacing: 0.16em; font-size: 1.15em; font-weight: 700; color: var(--accent); margin: 0 0 20px;">Charlie</p>
             <h1>Quand la vie devient confuse, ne restez pas seul face à elle.</h1>
             <p class="hero-tagline" style="margin-top: 0.5em;">Demandez aux plus grands esprits de l'histoire.</p>
-            <p class="hero-desc">Décisions importantes, nuits sans sommeil, les questions que vous ne pouvez poser à personne autour de vous : vous n'avez pas à les affronter seul. Dans l'onglet <strong style="color: var(--text);">Geniuses</strong> de Charlie, vous pouvez discuter — par texte, voix, photo ou fichier — avec des versions IA des plus grands esprits de l'histoire : Charlie Munger, Steve Jobs, Albert Einstein, Léonard de Vinci, Marc Aurèle et plus de 30 autres, chacun prêt à réfléchir avec vous à ce que vous traversez vraiment. Et, à notre connaissance, nous sommes la seule app d'agent IA qui conserve toutes vos données sur votre propre appareil : nous ne vous demandons pas de vous connecter ni de fournir votre e-mail ou votre téléphone, vos chats et souvenirs restent privés et locaux, et nous n'en tirons jamais profit. Tout repose sur <strong style="color: var(--text);">Infinity Memory</strong> : Charlie n'oublie jamais, si bien que chaque conversation, décision et détail vous suit et vous ne repartez jamais de zéro. C'est aussi une super app complète pour les marchés, la productivité, les voyages et la vie. Et à l'intérieur vit <a href="#ai-pet" style="color: var(--accent); text-decoration: none;">un chien</a> qui grandit à mesure que vous l'utilisez.</p>
+            <p class="hero-desc">Décisions importantes, nuits sans sommeil, les questions que vous ne pouvez poser à personne autour de vous : vous n'avez pas à les affronter seul. Dans l'onglet <strong style="color: var(--text);">Geniuses</strong> de Charlie, vous pouvez discuter — par texte, voix, photo ou fichier — avec des versions IA des plus grands esprits de l'histoire : Charlie Munger, Steve Jobs, Albert Einstein, Léonard de Vinci, Marc Aurèle et 70 esprits au total, chacun prêt à réfléchir avec vous à ce que vous traversez vraiment. Et, à notre connaissance, nous sommes la seule app d'agent IA qui conserve toutes vos données sur votre propre appareil : nous ne vous demandons pas de vous connecter ni de fournir votre e-mail ou votre téléphone, vos chats et souvenirs restent privés et locaux, et nous n'en tirons jamais profit. Tout repose sur <strong style="color: var(--text);">Infinity Memory</strong> : Charlie n'oublie jamais, si bien que chaque conversation, décision et détail vous suit et vous ne repartez jamais de zéro. C'est aussi une super app complète pour les marchés, la productivité, les voyages et la vie. Et à l'intérieur vit <a href="#ai-pet" style="color: var(--accent); text-decoration: none;">un chien</a> qui grandit à mesure que vous l'utilisez.</p>
             <div class="hero-links">
                 <a href="https://apps.apple.com/cn/app/charlie-by-trading-transformer/id6747843100" target="_blank" rel="noopener noreferrer" class="btn-primary">Obtenir l'application</a>
                 <a href="/fr/charlie-vs-apple-intelligence.html" class="btn-link">Charlie vs Apple Intelligence&nbsp;&rsaquo;</a>
@@ -1130,16 +1132,16 @@
                 <button type="button" class="rc-arrow rc-prev" aria-label="Previous">&#8249;</button>
                 <div class="reddit-carousel" style="display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; padding: 6px 4px 16px;">
                     <a href="https://apps.apple.com/cn/app/charlie-by-trading-transformer/id6747843100" target="_blank" rel="noopener noreferrer" aria-label="Voir Charlie sur l'App Store" style="flex: 0 0 auto; scroll-snap-align: center;">
-                        <img src="/noark-reddit-guidance-1080x1350-fr.png?v=charlie-70" alt="Les autres IA disent comment. Charlie vous dit quoi faire — des conseils, pas que des réponses. Il vous dit ce qui compte, pour votre bien." width="1080" height="1350" loading="eager" style="display: block; width: 270px; max-width: 72vw; height: auto; border-radius: 24px; border: 1px solid var(--hairline); box-shadow: 0 18px 50px rgba(0,0,0,0.28);">
+                        <img src="/charlie-card-guidance-fr.jpg?v=1" alt="Les autres IA disent comment. Charlie vous dit quoi faire — des conseils, pas que des réponses. Il vous dit ce qui compte, pour votre bien." width="540" height="675" loading="eager" fetchpriority="high" style="display: block; width: 270px; max-width: 72vw; height: auto; border-radius: 24px; border: 1px solid var(--hairline); box-shadow: 0 18px 50px rgba(0,0,0,0.28);">
                     </a>
                     <a href="https://apps.apple.com/cn/app/charlie-by-trading-transformer/id6747843100" target="_blank" rel="noopener noreferrer" aria-label="Voir Charlie sur l'App Store" style="flex: 0 0 auto; scroll-snap-align: center;">
-                        <img src="/noark-reddit-wisest-minds-1080x1350-fr.png?v=charlie-70" alt="Quand la vie devient confuse, ne restez pas seul face à ça. Demandez aux plus grands esprits de l'histoire — Munger, Jobs, Einstein, de Vinci, Aurèle · 70 esprits au total — dans l'app Charlie." width="1080" height="1350" loading="eager" style="display: block; width: 270px; max-width: 72vw; height: auto; border-radius: 24px; border: 1px solid var(--hairline); box-shadow: 0 18px 50px rgba(0,0,0,0.28);">
+                        <img src="/charlie-card-wisest-minds-fr.jpg?v=1" alt="Quand la vie devient confuse, ne restez pas seul face à ça. Demandez aux plus grands esprits de l'histoire — Munger, Jobs, Einstein, de Vinci, Aurèle · 70 esprits au total — dans l'app Charlie." width="540" height="675" loading="lazy" style="display: block; width: 270px; max-width: 72vw; height: auto; border-radius: 24px; border: 1px solid var(--hairline); box-shadow: 0 18px 50px rgba(0,0,0,0.28);">
                     </a>
                     <a href="https://apps.apple.com/cn/app/charlie-by-trading-transformer/id6747843100" target="_blank" rel="noopener noreferrer" aria-label="Voir Charlie sur l'App Store" style="flex: 0 0 auto; scroll-snap-align: center;">
-                        <img src="/noark-reddit-privacy-1080x1350-fr.png?v=charlie-70" alt="La seule IA qui ne stocke ni ne vend vos données. Chiffré de bout en bout. Aucun pistage, aucune pub, aucune vente. Jamais." width="1080" height="1350" loading="eager" style="display: block; width: 270px; max-width: 72vw; height: auto; border-radius: 24px; border: 1px solid var(--hairline); box-shadow: 0 18px 50px rgba(0,0,0,0.28);">
+                        <img src="/charlie-card-privacy-fr.jpg?v=1" alt="La seule IA qui ne stocke ni ne vend vos données. Chiffré de bout en bout. Aucun pistage, aucune pub, aucune vente. Jamais." width="540" height="675" loading="lazy" style="display: block; width: 270px; max-width: 72vw; height: auto; border-radius: 24px; border: 1px solid var(--hairline); box-shadow: 0 18px 50px rgba(0,0,0,0.28);">
                     </a>
                     <a href="https://apps.apple.com/cn/app/charlie-by-trading-transformer/id6747843100" target="_blank" rel="noopener noreferrer" aria-label="Voir Charlie sur l'App Store" style="flex: 0 0 auto; scroll-snap-align: center;">
-                        <img src="/noark-reddit-bespoke-1080x1350-fr.png?v=charlie-70" alt="La seule IA qui crée des fonctions pour chaque client diamant — sur mesure, rien que pour vous. Dites-nous ce que vous voulez, on le crée pour vous." width="1080" height="1350" loading="eager" style="display: block; width: 270px; max-width: 72vw; height: auto; border-radius: 24px; border: 1px solid var(--hairline); box-shadow: 0 18px 50px rgba(0,0,0,0.28);">
+                        <img src="/charlie-card-bespoke-fr.jpg?v=1" alt="La seule IA qui crée des fonctions pour chaque client diamant — sur mesure, rien que pour vous. Dites-nous ce que vous voulez, on le crée pour vous." width="540" height="675" loading="lazy" style="display: block; width: 270px; max-width: 72vw; height: auto; border-radius: 24px; border: 1px solid var(--hairline); box-shadow: 0 18px 50px rgba(0,0,0,0.28);">
                     </a></div>
                 <button type="button" class="rc-arrow rc-next" aria-label="Next">&#8250;</button>
             </div>
@@ -1190,7 +1192,7 @@
             </div>
             <div style="text-align: center; margin-top: 44px;">
                 <a href="https://apps.apple.com/cn/app/charlie-by-trading-transformer/id6747843100" target="_blank" rel="noopener noreferrer" class="btn-primary">Posez votre première question</a>
-                <p style="margin-top: 18px;"><a href="#mentors" class="btn-link">Découvrez les 70 esprits&nbsp;&rsaquo;</a></p>
+                <p style="margin-top: 18px;"><a href="#mentors" class="btn-link">Découvrez quelques-uns des 70 esprits&nbsp;&rsaquo;</a></p>
             </div>
         </div>
     </section>
@@ -1258,7 +1260,7 @@
                     <div class="cap">À télécharger</div>
                 </div>
                 <div class="stat">
-                    <div class="num">v24.4</div>
+                    <div class="num">v24.4.100</div>
                     <div class="cap">Dernière version</div>
                 </div>
                 <div class="stat">
@@ -1657,7 +1659,7 @@
             </details>
             <details class="faq-item" id="mentors">
                 <summary><h3>Charlie est-elle éducative ? De qui puis-je apprendre ?</h3><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
-                <p>Oui. Au-delà des marchés, Charlie est conçue pour éduquer — particulièrement les jeunes — en vous permettant d'apprendre directement des plus grands esprits de l'histoire. Vous pouvez discuter avec des versions IA de sommités de la science, de l'art, de la philosophie, du leadership et des affaires, chacune prête à explorer les grandes questions auxquelles elle a consacré sa vie. Voici tous ceux que nous prenons en charge à ce jour :</p>
+                <p>Oui. Au-delà des marchés, Charlie est conçue pour éduquer — particulièrement les jeunes — en vous permettant d'apprendre directement des plus grands esprits de l'histoire. Vous pouvez discuter avec des versions IA de sommités de la science, de l'art, de la philosophie, du leadership et des affaires, chacune prête à explorer les grandes questions auxquelles elle a consacré sa vie. Voici quelques-uns des 70 esprits disponibles dans Charlie :</p>
                 <div style="overflow-x: auto;">
                 <table class="mentor-table">
                     <thead>

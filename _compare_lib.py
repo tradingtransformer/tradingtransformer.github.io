@@ -151,11 +151,11 @@ def render(slug, competitor_display, content):
         article = {
             "@context": "https://schema.org", "@type": "Article",
             "headline": c["title"], "description": c["ogdesc"],
-            "image": BASE + "og-image.jpg",
+            "image": BASE + "charlie-og-image.jpg",
             "author": {"@type": "Organization", "name": "TradingTransformer Technologies LLC", "url": BASE},
             "publisher": {"@type": "Organization", "name": "TradingTransformer Technologies LLC",
-                          "logo": {"@type": "ImageObject", "url": BASE + "wswai.jpeg"}},
-            "datePublished": "2026-06-14", "dateModified": "2026-06-14",
+                          "logo": {"@type": "ImageObject", "url": BASE + "charlie-app-icon.jpg"}},
+            "datePublished": "2026-06-14", "dateModified": "2026-12-03",
             "mainEntityOfPage": canon,
         }
         if inlang:
@@ -186,7 +186,7 @@ def render(slug, competitor_display, content):
     <meta property="og:url" content="{canon}">
     <meta property="og:title" content="{c["title"]}">
     <meta property="og:description" content="{c["ogdesc"]}">
-    <meta property="og:image" content="{BASE}og-image.jpg">
+    <meta property="og:image" content="{BASE}charlie-og-image.jpg">
     <meta property="og:site_name" content="TradingTransformer Technologies LLC">
 
     <!-- Twitter -->
@@ -196,13 +196,14 @@ def render(slug, competitor_display, content):
     <meta property="twitter:url" content="{canon}">
     <meta property="twitter:title" content="{c["title"]}">
     <meta property="twitter:description" content="{c["twdesc"]}">
-    <meta property="twitter:image" content="{BASE}og-image.jpg">'''
+    <meta property="twitter:image" content="{BASE}charlie-og-image.jpg">'''
 
         html = f'''<!DOCTYPE html>
 <html lang="{lang}">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="apple-itunes-app" content="app-id=6747843100">
 
 {head_seo}
 

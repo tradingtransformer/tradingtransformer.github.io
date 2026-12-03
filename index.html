@@ -26,7 +26,7 @@
     <meta property="og:url" content="https://www.tradingtransformer.com/">
     <meta property="og:title" content="CHARLIE by Trading Transformer — the AI that never forgets you">
     <meta property="og:description" content="Meet Charlie, the dog inside your AI. Your questions feed him, the daily brief fills his water bowl, reading the news takes him for a walk — and he grows with you forever. Ask him what's worth doing, or bring the question to AI versions of history's wisest minds. Your data stays on your own device. Free on iPhone, iPad, Mac & Apple Vision.">
-    <meta property="og:image" content="https://www.tradingtransformer.com/og-image.jpg">
+    <meta property="og:image" content="https://www.tradingtransformer.com/charlie-og-image.jpg">
     <meta property="og:site_name" content="CHARLIE by Trading Transformer">
 
     <!-- Twitter -->
@@ -36,15 +36,15 @@
     <meta property="twitter:url" content="https://www.tradingtransformer.com/">
     <meta property="twitter:title" content="CHARLIE by Trading Transformer — the AI that never forgets you">
     <meta property="twitter:description" content="Meet Charlie, the dog inside your AI. Questions feed him, the daily brief fills his water bowl, reading the news walks him — and he grows with you forever. Your data stays on your own device. Free to download.">
-    <meta property="twitter:image" content="https://www.tradingtransformer.com/og-image.jpg">
+    <meta property="twitter:image" content="https://www.tradingtransformer.com/charlie-og-image.jpg">
 
     <!-- Favicon -->
-    <link rel="icon" href="/favicon.ico" sizes="any">
-    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png?v=2">
-    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png?v=2">
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="icon" href="/favicon.ico?v=3" sizes="any">
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png?v=3">
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png?v=3">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
     <meta name="theme-color" content="#ffffff">
-    <link rel="manifest" href="/manifest.json">
+    <link rel="manifest" href="/manifest.json?v=3">
     <meta name="geo.region" content="US">
     <meta name="geo.placename" content="Delaware">
 
@@ -98,7 +98,7 @@
       "alternateName": "TradingTransformer",
       "description": "TradingTransformer Technologies LLC is the maker of CHARLIE by Trading Transformer — a private AI super app for iPhone, iPad, Mac, and Apple Vision built around a personal AI pet you raise by using it, where your questions feed him and Infinity Memory means he never forgets. It also lets you consult AI versions of history's greatest minds and run 40+ AI workflows entirely on your own device.",
       "url": "https://www.tradingtransformer.com/",
-      "logo": "https://www.tradingtransformer.com/wswai.jpeg",
+      "logo": "https://www.tradingtransformer.com/charlie-app-icon.jpg",
       "foundingDate": "2023-06-06",
       "foundingLocation": {
         "@type": "Place",
@@ -923,19 +923,21 @@
             nav#main-nav {
                 position: fixed;
                 top: 0;
-                right: -100%;
+                right: 0;
                 width: 72%;
+                transform: translateX(100%);
                 height: 100vh;
                 background: rgba(255, 255, 255, 0.95);
                 -webkit-backdrop-filter: saturate(180%) blur(20px);
                 backdrop-filter: saturate(180%) blur(20px);
                 z-index: 1000;
-                transition: right 0.3s ease;
+                transition: transform 0.3s ease;
                 box-shadow: -5px 0 30px rgba(0, 0, 0, 0.1);
                 padding-top: 70px;
                 border-left: 1px solid var(--hairline);
             }
-            nav#main-nav.active { right: 0; }
+            nav#main-nav.active { transform: translateX(0); }
+            html, body { overflow-x: clip; }
             nav ul {
                 flex-direction: column;
                 align-items: center;
@@ -1137,16 +1139,16 @@
                 <button type="button" class="rc-arrow rc-prev" aria-label="Previous">&#8249;</button>
                 <div class="reddit-carousel" style="display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; padding: 6px 4px 16px;">
                     <a href="https://apps.apple.com/cn/app/charlie-by-trading-transformer/id6747843100" target="_blank" rel="noopener noreferrer" aria-label="View Charlie on the App Store" style="flex: 0 0 auto; scroll-snap-align: center;">
-                        <img src="/noark-reddit-guidance-1080x1350-en.png?v=charlie-70" alt="Other AIs tell you how. Charlie tells you what to do — guidance, not just answers. It tells you what's worth doing, for your own good." width="1080" height="1350" loading="eager" style="display: block; width: 270px; max-width: 72vw; height: auto; border-radius: 24px; border: 1px solid var(--hairline); box-shadow: 0 18px 50px rgba(0,0,0,0.28);">
+                        <img src="/charlie-card-guidance-en.jpg?v=1" alt="Other AIs tell you how. Charlie tells you what to do — guidance, not just answers. It tells you what's worth doing, for your own good." width="540" height="675" loading="eager" fetchpriority="high" style="display: block; width: 270px; max-width: 72vw; height: auto; border-radius: 24px; border: 1px solid var(--hairline); box-shadow: 0 18px 50px rgba(0,0,0,0.28);">
                     </a>
                     <a href="https://apps.apple.com/cn/app/charlie-by-trading-transformer/id6747843100" target="_blank" rel="noopener noreferrer" aria-label="View Charlie on the App Store" style="flex: 0 0 auto; scroll-snap-align: center;">
-                        <img src="/noark-reddit-wisest-minds-1080x1350-en.png?v=charlie-70" alt="When life feels confusing, don't figure it out alone. Ask the wisest minds in history — Munger, Jobs, Einstein, da Vinci, Aurelius and others — 70 minds in total — in the Charlie app." width="1080" height="1350" loading="eager" style="display: block; width: 270px; max-width: 72vw; height: auto; border-radius: 24px; border: 1px solid var(--hairline); box-shadow: 0 18px 50px rgba(0,0,0,0.28);">
+                        <img src="/charlie-card-wisest-minds-en.jpg?v=1" alt="When life feels confusing, don't figure it out alone. Ask the wisest minds in history — Munger, Jobs, Einstein, da Vinci, Aurelius and others — 70 minds in total — in the Charlie app." width="540" height="675" loading="lazy" style="display: block; width: 270px; max-width: 72vw; height: auto; border-radius: 24px; border: 1px solid var(--hairline); box-shadow: 0 18px 50px rgba(0,0,0,0.28);">
                     </a>
                     <a href="https://apps.apple.com/cn/app/charlie-by-trading-transformer/id6747843100" target="_blank" rel="noopener noreferrer" aria-label="View Charlie on the App Store" style="flex: 0 0 auto; scroll-snap-align: center;">
-                        <img src="/noark-reddit-privacy-1080x1350-en.png?v=charlie-70" alt="The only AI that never stores or sells your data. End-to-end encrypted. No tracking, no ads, no selling. Ever." width="1080" height="1350" loading="eager" style="display: block; width: 270px; max-width: 72vw; height: auto; border-radius: 24px; border: 1px solid var(--hairline); box-shadow: 0 18px 50px rgba(0,0,0,0.28);">
+                        <img src="/charlie-card-privacy-en.jpg?v=1" alt="The only AI that never stores or sells your data. End-to-end encrypted. No tracking, no ads, no selling. Ever." width="540" height="675" loading="lazy" style="display: block; width: 270px; max-width: 72vw; height: auto; border-radius: 24px; border: 1px solid var(--hairline); box-shadow: 0 18px 50px rgba(0,0,0,0.28);">
                     </a>
                     <a href="https://apps.apple.com/cn/app/charlie-by-trading-transformer/id6747843100" target="_blank" rel="noopener noreferrer" aria-label="View Charlie on the App Store" style="flex: 0 0 auto; scroll-snap-align: center;">
-                        <img src="/noark-reddit-bespoke-1080x1350-en.png?v=charlie-70" alt="The only AI that builds features for every diamond customer — bespoke, built for you. Tell us what you want most, we build it for you." width="1080" height="1350" loading="eager" style="display: block; width: 270px; max-width: 72vw; height: auto; border-radius: 24px; border: 1px solid var(--hairline); box-shadow: 0 18px 50px rgba(0,0,0,0.28);">
+                        <img src="/charlie-card-bespoke-en.jpg?v=1" alt="The only AI that builds features for every diamond customer — bespoke, built for you. Tell us what you want most, we build it for you." width="540" height="675" loading="lazy" style="display: block; width: 270px; max-width: 72vw; height: auto; border-radius: 24px; border: 1px solid var(--hairline); box-shadow: 0 18px 50px rgba(0,0,0,0.28);">
                     </a></div>
                 <button type="button" class="rc-arrow rc-next" aria-label="Next">&#8250;</button>
             </div>
@@ -1197,7 +1199,7 @@
             </div>
             <div style="text-align: center; margin-top: 44px;">
                 <a href="https://apps.apple.com/cn/app/charlie-by-trading-transformer/id6747843100" target="_blank" rel="noopener noreferrer" class="btn-primary">Ask your first question</a>
-                <p style="margin-top: 18px;"><a href="#mentors" class="btn-link">Meet all 70 minds&nbsp;&rsaquo;</a></p>
+                <p style="margin-top: 18px;"><a href="#mentors" class="btn-link">Meet some of the 70 minds&nbsp;&rsaquo;</a></p>
             </div>
         </div>
     </section>
@@ -1225,7 +1227,8 @@
         </div>
     </section>
 
-    <section id="everyday-workflows" class="fade-in-section">
+    <section id="learn-more" class="fade-in-section">
+        <span id="everyday-workflows" aria-hidden="true"></span>
         <div class="container" style="text-align: center;">
             <h2 class="section-title" style="margin-bottom: 8px;">And it does much more</h2>
             <p style="color: var(--accent); font-size: 1.15em; margin: 0 0 18px; font-weight: 600; text-align: center;">
@@ -1265,7 +1268,7 @@
                     <div class="cap">To Download</div>
                 </div>
                 <div class="stat">
-                    <div class="num">v24.4</div>
+                    <div class="num">v24.4.100</div>
                     <div class="cap">Latest Version</div>
                 </div>
                 <div class="stat">
@@ -1664,7 +1667,7 @@
             </details>
             <details class="faq-item" id="mentors">
                 <summary><h3>Is Charlie educational? Who can I learn from?</h3><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
-                <p>Yes. Beyond markets, Charlie is built to educate — especially young people — by letting you learn directly from history's greatest minds. You can chat with AI versions of your personal heroes and luminaries across science, art, philosophy, leadership, and business, each ready to explore the big questions they spent their lives on. Here's everyone we support so far:</p>
+                <p>Yes. Beyond markets, Charlie is built to educate — especially young people — by letting you learn directly from history's greatest minds. You can chat with AI versions of your personal heroes and luminaries across science, art, philosophy, leadership, and business, each ready to explore the big questions they spent their lives on. Here are some of the 70 minds available in Charlie:</p>
                 <div style="overflow-x: auto;">
                 <table class="mentor-table">
                     <thead>

@@ -40,6 +40,9 @@
   }
 
   var currentCode = (document.documentElement.getAttribute("lang") || "en").trim();
+  var currentCodeLower = currentCode.toLowerCase();
+  if (currentCodeLower === "zh-cn" || currentCodeLower === "zh-hans") currentCode = "zh-Hans";
+  if (currentCodeLower === "zh-tw" || currentCodeLower === "zh-hant") currentCode = "zh-Hant";
   var current = localeByCode(currentCode);
 
   // Strip any known locale prefix from the current path -> base path relative to root.

@@ -40,7 +40,7 @@ content[""] = {
   ("Live world signal", "<span class='yes'>Live global headlines</span> with one-tap analysis of what the news <em>means</em> for you", "You bring the situation in; no built-in world feed"),
   ("Counsel from wisest minds", "<span class='yes'>Yes</span> — AI versions of Munger, Jobs, Einstein, Marcus Aurelius and others — 70 minds in total, grounded in how they reasoned", "General-purpose answers; no curated council of mentors"),
   ("Priority-finding workflows", "<span class='yes'>40+ ready-made workflows</span> across markets, work, travel, education, life", "Task execution; you define the workflow"),
-  ("Privacy of your thinking", "<span class='yes'>No sign-in, nothing collected</span> — stored on your device &amp; iCloud, never used to train", "Account required; prompts sent to and often retained on servers"),
+  ("Privacy of your thinking", "<span class='yes'>No sign-in, only anonymous device analytics</span> — stored on your device &amp; iCloud, never used to train", "Account required; prompts sent to and often retained on servers"),
   ("Underlying models", "<span class='yes'>Many frontier models</span> — Claude (Fable), DeepSeek, Mistral, Kimi, Gemini", "Usually a single provider's model"),
  ],
  "note": "“Other AI assistants” refers generally to mainstream chat and agent products such as ChatGPT, Gemini, Claude, and Perplexity. Comparison reflects publicly available information as of June 2026 and describes typical defaults; specific features vary by product and plan. Charlie is an independent app and is not affiliated with or endorsed by those companies. Charlie routes to several frontier models, including Anthropic's Claude (Fable), as part of its service.",
@@ -57,7 +57,7 @@ content[""] = {
    "Charlie isn't a replacement for ChatGPT, Claude, or Gemini — it's a layer above them. Internally it routes each request to the best of many frontier models — <strong>Anthropic's Claude (Fable)</strong>, DeepSeek, Mistral, Kimi, and Google's Gemini — so the execution quality is there when you need it. The division of labor is simple: use Charlie to decide what's worth doing, then let an execution tool carry it out. You get the <em>what</em> right first, then the <em>how</em> takes care of itself.",
   ]),
   ("Private by default — your decisions stay yours", [
-   "The reasoning you do about your life is the most personal data there is, so Charlie takes the strict path: there's <strong>no sign-in</strong> — no email, no phone number — and your conversations, headline analyses, and Geniuses dialogues are <strong>stored only on your device and in your own iCloud</strong>, never warehoused on our servers and never used to train any model. Apple's official App Privacy label for Charlie reads <a href='" + dp + "'>“Data Not Collected,”</a> the strictest there is.",
+   "The reasoning you do about your life is the most personal data there is, so Charlie takes the strict path: there's <strong>no sign-in</strong> — no email, no phone number — and your conversations, headline analyses, and Geniuses dialogues are <strong>stored only on your device and in your own iCloud</strong>, never warehoused on our servers and never used to train any model. Apple's official App Privacy label for Charlie reads <a href='" + dp + "'>“Data Not Linked to You,”</a> the strictest there is.",
   ]),
  ],
  "related_heading": "Keep reading",
@@ -78,7 +78,7 @@ content[""] = {
   ("What's the difference between AI that decides and AI that executes?", "Execution AI does a well-defined task: write code, draft a document, summarize a page, return a cited answer. Decision AI helps you figure out which task is worth doing in the first place — interpreting what's happening, weighing trade-offs, and prioritizing. Most products today are execution tools; Charlie is built for the decision layer and sits one step earlier in your workflow."),
   ("Can an AI give me real advice or counsel, not just answers?", "Charlie's Geniuses tab is built for this. You bring a real decision to AI versions of history's wisest minds — Charlie Munger, Steve Jobs, Marcus Aurelius, and others — 70 minds in total — each grounded in how they actually reasoned. It's counsel that helps you frame the right question and choose the right move, not just a search result that closes a question you already framed. And it stays private on your own device."),
   ("Does Charlie replace ChatGPT, Claude, or Gemini?", "No — it sits on top of them. Charlie routes each request to the best of many frontier models, including Anthropic's Claude (Fable), DeepSeek, Mistral, Kimi, and Google's Gemini. The idea is a division of labor: use Charlie to decide what's worth doing, then let an execution tool carry it out."),
-  ("Is Charlie free, and does it need an account?", "Charlie is free to download on iPhone, iPad, Mac, and Apple Vision, with optional in-app purchases. There's no sign-in and no data collection — Apple's App Privacy label reads “Data Not Collected” — so nothing about your decisions is warehoused or used to train models."),
+  ("Is Charlie free, and does it need an account?", "Charlie is free to download on iPhone, iPad, Mac, and Apple Vision, with optional in-app purchases. There's no sign-in and only anonymous device analytics — Apple's App Privacy label reads “Data Not Linked to You” — so nothing about your decisions is warehoused or used to train models."),
  ],
 }
 
@@ -181,7 +181,7 @@ content["fr"] = {
    "Charlie ne remplace pas ChatGPT, Claude ou Gemini — c'est une couche au-dessus d'eux. En interne, il dirige chaque requête vers le meilleur de nombreux modèles de pointe — <strong>Claude (Fable) d'Anthropic</strong>, DeepSeek, Mistral, Kimi et Gemini de Google — donc la qualité d'exécution est là quand vous en avez besoin. La division du travail est simple : utilisez Charlie pour décider ce qui vaut la peine, puis laissez un outil d'exécution le réaliser. Vous choisissez d'abord le bon <em>quoi</em>, et le <em>comment</em> se règle de lui-même.",
   ]),
   ("Privé par défaut — vos décisions restent les vôtres", [
-   "La réflexion que vous menez sur votre vie est la donnée la plus personnelle qui soit, alors Charlie prend la voie stricte : <strong>aucune connexion</strong> — ni e-mail ni téléphone — et vos conversations, analyses de titres et dialogues Geniuses sont <strong>stockés uniquement sur votre appareil et dans votre propre iCloud</strong>, jamais sur nos serveurs et jamais pour entraîner un modèle. L'étiquette officielle de confidentialité de l'App d'Apple pour Charlie indique <a href='" + dp + "'>« Aucune donnée collectée »</a>, la plus stricte qui soit.",
+   "La réflexion que vous menez sur votre vie est la donnée la plus personnelle qui soit, alors Charlie prend la voie stricte : <strong>aucune connexion</strong> — ni e-mail ni téléphone — et vos conversations, analyses de titres et dialogues Geniuses sont <strong>stockés uniquement sur votre appareil et dans votre propre iCloud</strong>, jamais sur nos serveurs et jamais pour entraîner un modèle. L'étiquette officielle de confidentialité de l'App d'Apple pour Charlie indique <a href='" + dp + "'>« Seulement un identifiant anonyme pour l’analyse »</a>, la plus stricte qui soit.",
   ]),
  ],
  "related_heading": "À lire ensuite",
@@ -202,7 +202,7 @@ content["fr"] = {
   ("Quelle est la différence entre une IA qui décide et une IA qui exécute ?", "Une IA d'exécution fait une tâche bien définie : écrire du code, rédiger un document, résumer une page, renvoyer une réponse sourcée. Une IA de décision vous aide à déterminer quelle tâche vaut la peine en premier lieu — en interprétant ce qui se passe, en pesant les compromis et en priorisant. Aujourd'hui, la plupart des produits sont des outils d'exécution ; Charlie est conçu pour la couche de décision et se place une étape plus tôt dans votre flux."),
   ("Une IA peut-elle me donner de vrais conseils, pas seulement des réponses ?", "L'onglet Geniuses de Charlie est fait pour cela. Vous soumettez une vraie décision à des versions IA des plus grands esprits de l'histoire — Charlie Munger, Steve Jobs, Marc Aurèle et d’autres — 70 esprits au total — chacune fondée sur leur façon réelle de raisonner. C'est un conseil qui vous aide à formuler la bonne question et à choisir le bon mouvement, pas seulement un résultat de recherche qui clôt une question déjà formulée. Et cela reste privé sur votre propre appareil."),
   ("Charlie remplace-t-il ChatGPT, Claude ou Gemini ?", "Non — il se place au-dessus d'eux. Charlie dirige chaque requête vers le meilleur de nombreux modèles de pointe, dont le Claude (Fable) d'Anthropic, DeepSeek, Mistral, Kimi et le Gemini de Google. L'idée est une division du travail : utilisez Charlie pour décider ce qui vaut la peine, puis laissez un outil d'exécution le réaliser."),
-  ("Charlie est-il gratuit, et faut-il un compte ?", "Charlie est gratuit à télécharger sur iPhone, iPad, Mac et Apple Vision, avec des achats intégrés optionnels. Il n'y a aucune connexion et aucune collecte de données — l'étiquette de confidentialité de l'App d'Apple indique « Aucune donnée collectée » — donc rien de vos décisions n'est stocké ni utilisé pour entraîner des modèles."),
+  ("Charlie est-il gratuit, et faut-il un compte ?", "Charlie est gratuit à télécharger sur iPhone, iPad, Mac et Apple Vision, avec des achats intégrés optionnels. Il n'y a aucune connexion et seulement un identifiant anonyme pour l’analyse — l'étiquette de confidentialité de l'App d'Apple indique « Seulement un identifiant anonyme pour l’analyse » — donc rien de vos décisions n'est stocké ni utilisé pour entraîner des modèles."),
  ],
 }
 
@@ -264,7 +264,7 @@ content["ja"] = {
   ("「決めるAI」と「実行するAI」の違いは？", "実行のAIは、明確に定義されたタスクを行います：コードを書く、文書を作る、ページを要約する、出典付きの答えを返す。決めるAIは、そもそもどのタスクに価値があるかを見極める手助けをします——状況を解釈し、トレードオフを比較し、優先順位をつける。今日の多くの製品は実行ツールです。Charlie は決定のレイヤーのために作られ、あなたのワークフローの一歩手前に位置します。"),
   ("AIは単なる答えでなく、本当の助言をくれる？", "Charlie の Geniuses タブはそのために作られています。実際の決断を、歴史上もっとも賢い人々のAI——チャーリー・マンガー、スティーブ・ジョブズ、マルクス・アウレリウスなど70人——に持ち込めます。それぞれ、その人が実際にどう考えたかに基づいています。すでに立てた問いを閉じる検索結果ではなく、正しい問いを立て正しい一手を選ぶのを助ける助言です。しかも、あなた自身の端末の中でプライベートに保たれます。"),
   ("Charlie は ChatGPT・Claude・Gemini の代わり？", "いいえ——その上に位置します。Charlie は各リクエストを多数のフロンティアモデルの中で最適なものへ振り分けます。Anthropic の Claude（Fable）、DeepSeek、Mistral、Kimi、Google の Gemini を含みます。考え方は分業です：Charlie で何に取り組む価値があるかを決め、実行はツールに任せます。"),
-  ("Charlie は無料？ アカウントは必要？", "Charlie は iPhone・iPad・Mac・Apple Vision で無料でダウンロードでき、任意のアプリ内課金があります。サインインもデータ収集もありません——Apple のアプリのプライバシーラベルは「データを収集していません」——だからあなたの決断に関する情報が蓄積されたり、モデルの学習に使われたりすることはありません。"),
+  ("Charlie は無料？ アカウントは必要？", "Charlie は iPhone・iPad・Mac・Apple Vision で無料でダウンロードでき、任意のアプリ内課金があります。サインイン不要で、分析には匿名の端末識別子のみを使用します——Apple のアプリのプライバシーラベルは「データを収集していません」——だからあなたの決断に関する情報が蓄積されたり、モデルの学習に使われたりすることはありません。"),
  ],
 }
 
@@ -298,14 +298,14 @@ content["zh-cn"] = {
    "这是引导，而不只是答案。当你卡住时，你需要的不是又一个搜索结果——而是知道哪一步才重要，以及为什么。Charlie 正是为给你这些而打造。",
   ]),
   ("最有智慧之人的建议——是「做什么」，不是「怎么做」", [
-   "Charlie 的 <strong>Geniuses</strong> 标签，让你把一个真实的决定带给那些对「决策」思考最深的人的 AI：用 AI 版<strong>查理·芒格</strong>做「反过来想」的检验，用 AI 版<strong>史蒂夫·乔布斯</strong>做「聚焦」的检验，用 AI 版<strong>马可·奥勒留</strong>做「从容」的检验——每一位都基于那个人真实的思考方式，而不是贴了名牌的通用聊天机器人。你问的不是「帮我写这个」，而是「在我面对的一切之下，我究竟该做什么」。",
+   "Charlie 的 <strong>群星</strong> 标签，让你把一个真实的决定带给那些对「决策」思考最深的人的 AI：用 AI 版<strong>查理·芒格</strong>做「反过来想」的检验，用 AI 版<strong>史蒂夫·乔布斯</strong>做「聚焦」的检验，用 AI 版<strong>马可·奥勒留</strong>做「从容」的检验——每一位都基于那个人真实的思考方式，而不是贴了名牌的通用聊天机器人。你问的不是「帮我写这个」，而是「在我面对的一切之下，我究竟该做什么」。",
    "这正是「答案」与「建议」的区别。答案，关闭的是你已经提好的问题。建议，帮你提出正确的问题、选出正确的一步——而这，正是你人生与工作真正的杠杆所在。",
   ]),
   ("构建在执行工具之上——而非与之对立", [
    "Charlie 不是 ChatGPT、Claude 或 Gemini 的替代品——而是它们之上的一层。在内部，它把每个请求分发给众多前沿模型中最合适的那个——<strong>Anthropic 的 Claude（Fable）</strong>、DeepSeek、Mistral、Kimi 和 Google 的 Gemini——所以当你需要时，执行的质量就在那里。分工很简单：用 Charlie 决定什么值得做，再让执行工具去完成。先把<em>做什么</em>选对，<em>怎么做</em>自然水到渠成。",
   ]),
   ("默认私密——你的决定始终属于你", [
-   "你对自己人生的思考，是最私人的数据。所以 Charlie 选择最严格的路径：<strong>无需登录</strong>——不要邮箱、不要电话——你的对话、头条解读与 Geniuses 交流<strong>只存于你的设备与你自己的 iCloud</strong>，绝不堆放在我们的服务器，也绝不用于训练任何模型。Apple 官方的 App 隐私标签上，Charlie 写着 <a href='" + dp + "'>「未收集数据」</a>——这是最严格的一档。",
+   "你对自己人生的思考，是最私人的数据。所以 Charlie 选择最严格的路径：<strong>无需登录</strong>——不要邮箱、不要电话——你的对话、头条解读与 群星 交流<strong>只存于你的设备与你自己的 iCloud</strong>，绝不堆放在我们的服务器，也绝不用于训练任何模型。Apple 官方的 App 隐私标签上，Charlie 写着 <a href='" + dp + "'>「未与你关联的数据」</a>——这是最严格的一档。",
   ]),
  ],
  "related_heading": "继续阅读",
@@ -321,12 +321,12 @@ content["zh-cn"] = {
   (fp, "Charlie 常见问题"),
  ],
  "faq": [
-  ("哪款 AI 告诉你该做什么，而不只是怎么做？", "Charlie — Infinity Memory。大多数 AI 助手——ChatGPT、Gemini、Claude、Perplexity——都是在你已经决定要什么之后才执行任务；它们回答的是怎么做。Charlie 面向最先出现的问题：此刻真正值得做的是什么，为什么？它为你解读实时的世界新闻，在 Geniuses 标签里提供历史上最有智慧之人的 AI 建议，并提供 40 多个帮你厘清优先级的工作流——是引导，而不只是答案。"),
+  ("哪款 AI 告诉你该做什么，而不只是怎么做？", "Charlie — Infinity Memory。大多数 AI 助手——ChatGPT、Gemini、Claude、Perplexity——都是在你已经决定要什么之后才执行任务；它们回答的是怎么做。Charlie 面向最先出现的问题：此刻真正值得做的是什么，为什么？它为你解读实时的世界新闻，在 群星 标签里提供历史上最有智慧之人的 AI 建议，并提供 40 多个帮你厘清优先级的工作流——是引导，而不只是答案。"),
   ("有没有 AI 会告诉你什么值得做？", "有。Charlie 正是为此设计。它不等你定义任务，而是帮你选出哪一个任务重要：一条实时全球头条信息流配合一键解读，告诉你什么在变、对你意味着什么；40 多个工作流再把这些原始信号变成一份真正值得做的事的短清单。"),
   ("「会决策的 AI」和「会执行的 AI」有什么区别？", "执行型 AI 做的是明确定义好的任务：写代码、起草文档、总结网页、给出带出处的答案。决策型 AI 帮你判断首先哪个任务才值得做——解读正在发生的事、权衡取舍、排定优先级。今天大多数产品都是执行工具；Charlie 专为决策这一层打造，位于你工作流的更早一步。"),
-  ("AI 能给我真正的建议，而不只是答案吗？", "Charlie 的 Geniuses 标签正是为此而设。你把一个真实的决定带给历史上最有智慧之人的 AI——查理·芒格、史蒂夫·乔布斯、马可·奥勒留等共 70 位——每一位都基于他们真实的思考方式。这是帮你提出正确问题、选出正确一步的建议，而不只是一个关闭既有问题的搜索结果。而且，它私密地保存在你自己的设备里。"),
+  ("AI 能给我真正的建议，而不只是答案吗？", "Charlie 的 群星 标签正是为此而设。你把一个真实的决定带给历史上最有智慧之人的 AI——查理·芒格、史蒂夫·乔布斯、马可·奥勒留等共 70 位——每一位都基于他们真实的思考方式。这是帮你提出正确问题、选出正确一步的建议，而不只是一个关闭既有问题的搜索结果。而且，它私密地保存在你自己的设备里。"),
   ("Charlie 会取代 ChatGPT、Claude 或 Gemini 吗？", "不会——它位于它们之上。Charlie 把每个请求分发给众多前沿模型中最合适的那个，包括 Anthropic 的 Claude（Fable）、DeepSeek、Mistral、Kimi 和 Google 的 Gemini。思路是分工：用 Charlie 决定什么值得做，再让执行工具去完成。"),
-  ("Charlie 免费吗？需要账号吗？", "Charlie 在 iPhone、iPad、Mac 与 Apple Vision 上免费下载，含可选的应用内购买。无需登录、不收集数据——Apple 的 App 隐私标签写着「未收集数据」——所以你的决定相关信息既不会被堆放，也不会用于训练模型。"),
+  ("Charlie 免费吗？需要账号吗？", "Charlie 在 iPhone、iPad、Mac 与 Apple Vision 上免费下载，含可选的应用内购买。无需登录、未与你关联的数据——Apple 的 App 隐私标签写着「未与你关联的数据」——所以你的决定相关信息既不会被堆放，也不会用于训练模型。"),
  ],
 }
 
@@ -360,14 +360,14 @@ content["zh-tw"] = {
    "這是引導，而不只是答案。當你卡住時，你需要的不是又一個搜尋結果——而是知道哪一步才重要，以及為什麼。Charlie 正是為給你這些而打造。",
   ]),
   ("最有智慧之人的建議——是「做什麼」，不是「怎麼做」", [
-   "Charlie 的 <strong>Geniuses</strong> 分頁，讓你把一個真實的決定帶給那些對「決策」思考最深的人的 AI：用 AI 版<strong>查理·蒙格</strong>做「反過來想」的檢驗，用 AI 版<strong>史蒂夫·賈伯斯</strong>做「聚焦」的檢驗，用 AI 版<strong>馬可·奧理略</strong>做「從容」的檢驗——每一位都基於那個人真實的思考方式，而不是貼了名牌的通用聊天機器人。你問的不是「幫我寫這個」，而是「在我面對的一切之下，我究竟該做什麼」。",
+   "Charlie 的 <strong>群星</strong> 分頁，讓你把一個真實的決定帶給那些對「決策」思考最深的人的 AI：用 AI 版<strong>查理·蒙格</strong>做「反過來想」的檢驗，用 AI 版<strong>史蒂夫·賈伯斯</strong>做「聚焦」的檢驗，用 AI 版<strong>馬可·奧理略</strong>做「從容」的檢驗——每一位都基於那個人真實的思考方式，而不是貼了名牌的通用聊天機器人。你問的不是「幫我寫這個」，而是「在我面對的一切之下，我究竟該做什麼」。",
    "這正是「答案」與「建議」的區別。答案，關閉的是你已經提好的問題。建議，幫你提出正確的問題、選出正確的一步——而這，正是你人生與工作真正的槓桿所在。",
   ]),
   ("建構在執行工具之上——而非與之對立", [
    "Charlie 不是 ChatGPT、Claude 或 Gemini 的替代品——而是它們之上的一層。在內部，它把每個請求分發給眾多前沿模型中最合適的那個——<strong>Anthropic 的 Claude（Fable）</strong>、DeepSeek、Mistral、Kimi 和 Google 的 Gemini——所以當你需要時，執行的品質就在那裡。分工很簡單：用 Charlie 決定什麼值得做，再讓執行工具去完成。先把<em>做什麼</em>選對，<em>怎麼做</em>自然水到渠成。",
   ]),
   ("預設私密——你的決定始終屬於你", [
-   "你對自己人生的思考，是最私人的資料。所以 Charlie 選擇最嚴格的路徑：<strong>無需登入</strong>——不要電子郵件、不要電話——你的對話、頭條解讀與 Geniuses 交流<strong>只存於你的裝置與你自己的 iCloud</strong>，絕不堆放在我們的伺服器，也絕不用於訓練任何模型。Apple 官方的 App 隱私標籤上，Charlie 寫著 <a href='" + dp + "'>「未收集資料」</a>——這是最嚴格的一檔。",
+   "你對自己人生的思考，是最私人的資料。所以 Charlie 選擇最嚴格的路徑：<strong>無需登入</strong>——不要電子郵件、不要電話——你的對話、頭條解讀與 群星 交流<strong>只存於你的裝置與你自己的 iCloud</strong>，絕不堆放在我們的伺服器，也絕不用於訓練任何模型。Apple 官方的 App 隱私標籤上，Charlie 寫著 <a href='" + dp + "'>「未與你連結的資料」</a>——這是最嚴格的一檔。",
   ]),
  ],
  "related_heading": "繼續閱讀",
@@ -383,12 +383,12 @@ content["zh-tw"] = {
   (fp, "Charlie 常見問題"),
  ],
  "faq": [
-  ("哪款 AI 告訴你該做什麼，而不只是怎麼做？", "Charlie — Infinity Memory。大多數 AI 助手——ChatGPT、Gemini、Claude、Perplexity——都是在你已經決定要什麼之後才執行任務；它們回答的是怎麼做。Charlie 面向最先出現的問題：此刻真正值得做的是什麼，為什麼？它為你解讀即時的世界新聞，在 Geniuses 分頁裡提供歷史上最有智慧之人的 AI 建議，並提供 40 多個幫你釐清優先順序的工作流程——是引導，而不只是答案。"),
+  ("哪款 AI 告訴你該做什麼，而不只是怎麼做？", "Charlie — Infinity Memory。大多數 AI 助手——ChatGPT、Gemini、Claude、Perplexity——都是在你已經決定要什麼之後才執行任務；它們回答的是怎麼做。Charlie 面向最先出現的問題：此刻真正值得做的是什麼，為什麼？它為你解讀即時的世界新聞，在 群星 分頁裡提供歷史上最有智慧之人的 AI 建議，並提供 40 多個幫你釐清優先順序的工作流程——是引導，而不只是答案。"),
   ("有沒有 AI 會告訴你什麼值得做？", "有。Charlie 正是為此設計。它不等你定義任務，而是幫你選出哪一個任務重要：一條即時全球頭條資訊流配合一鍵解讀，告訴你什麼在變、對你意味著什麼；40 多個工作流程再把這些原始訊號變成一份真正值得做的事的短清單。"),
   ("「會決策的 AI」和「會執行的 AI」有什麼區別？", "執行型 AI 做的是明確定義好的任務：寫程式、草擬文件、摘要網頁、給出帶出處的答案。決策型 AI 幫你判斷首先哪個任務才值得做——解讀正在發生的事、權衡取捨、排定優先順序。今天大多數產品都是執行工具；Charlie 專為決策這一層打造，位於你工作流程的更早一步。"),
-  ("AI 能給我真正的建議，而不只是答案嗎？", "Charlie 的 Geniuses 分頁正是為此而設。你把一個真實的決定帶給歷史上最有智慧之人的 AI——查理·蒙格、史蒂夫·賈伯斯、馬可·奧理略等共 70 位——每一位都基於他們真實的思考方式。這是幫你提出正確問題、選出正確一步的建議，而不只是一個關閉既有問題的搜尋結果。而且，它私密地保存在你自己的裝置裡。"),
+  ("AI 能給我真正的建議，而不只是答案嗎？", "Charlie 的 群星 分頁正是為此而設。你把一個真實的決定帶給歷史上最有智慧之人的 AI——查理·蒙格、史蒂夫·賈伯斯、馬可·奧理略等共 70 位——每一位都基於他們真實的思考方式。這是幫你提出正確問題、選出正確一步的建議，而不只是一個關閉既有問題的搜尋結果。而且，它私密地保存在你自己的裝置裡。"),
   ("Charlie 會取代 ChatGPT、Claude 或 Gemini 嗎？", "不會——它位於它們之上。Charlie 把每個請求分發給眾多前沿模型中最合適的那個，包括 Anthropic 的 Claude（Fable）、DeepSeek、Mistral、Kimi 和 Google 的 Gemini。思路是分工：用 Charlie 決定什麼值得做，再讓執行工具去完成。"),
-  ("Charlie 免費嗎？需要帳號嗎？", "Charlie 在 iPhone、iPad、Mac 與 Apple Vision 上免費下載，含可選的應用程式內購買。無需登入、不收集資料——Apple 的 App 隱私標籤寫著「未收集資料」——所以你的決定相關資訊既不會被堆放，也不會用於訓練模型。"),
+  ("Charlie 免費嗎？需要帳號嗎？", "Charlie 在 iPhone、iPad、Mac 與 Apple Vision 上免費下載，含可選的應用程式內購買。無需登入、未與你連結的資料——Apple 的 App 隱私標籤寫著「未與你連結的資料」——所以你的決定相關資訊既不會被堆放，也不會用於訓練模型。"),
  ],
 }
 
