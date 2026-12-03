@@ -106,7 +106,7 @@
       ".ttx-banner button.ttx-x{background:transparent;border:1px solid rgba(255,255,255,0.4);color:#f5f5f7;" +
         "padding:8px 16px;border-radius:980px;cursor:pointer;font:inherit;}" +
       ".ttx-banner button.ttx-x:hover{border-color:rgba(255,255,255,0.8);}" +
-      "@media(max-width:768px){.ttx-lang{top:auto;bottom:74px;right:10px;}}";
+      "@media(max-width:1100px){.ttx-lang{top:auto;bottom:74px;right:10px;}}";
     var s = document.createElement("style");
     s.textContent = css;
     document.head.appendChild(s);

@@ -2,7 +2,7 @@
 # Replaces the single wisest-minds screenshot in the #wisest-minds section with a
 # thumb-swipeable carousel of the 4 Reddit covers, on all 6 localized homepages.
 
-APPSTORE = "https://apps.apple.com/us/app/noark-infinity-memory/id6747843100"
+APPSTORE = "https://apps.apple.com/cn/app/charlie-by-trading-transformer/id6747843100"
 
 FILES = {
  "en":    "index.html",
