@@ -1,6 +1,6 @@
-"""Generator for 'NoArk vs <competitor>' comparison pages.
+"""Generator for 'Charlie vs <competitor>' comparison pages.
 
-Reuses each locale's existing noark-vs-apple-intelligence.html for all shared,
+Reuses each locale's existing charlie-vs-apple-intelligence.html for all shared,
 already-localized chrome (style, nav, gtag, favicon, CTA, footer, tracking scripts)
 so new pages are byte-for-byte consistent. Only the SEO head, JSON-LD, and the
 article body are authored per competitor.
@@ -11,12 +11,12 @@ BASE = "https://www.tradingtransformer.com/"
 
 # prefix -> (html lang attr, JSON-LD inLanguage, breadcrumb home name)
 LOC = {
-    "":      ("en",    None,      "NoArk — Infinity Memory"),
-    "es":    ("es",    "es",      "NoArk — Infinity Memory"),
-    "fr":    ("fr",    "fr",      "NoArk — Infinity Memory"),
-    "ja":    ("ja",    "ja",      "NoArk — Infinity Memory"),
-    "zh-cn": ("zh-CN", "zh-CN",   "NoArk — 无限记忆"),
-    "zh-tw": ("zh-TW", "zh-TW",   "NoArk — 無限記憶"),
+    "":      ("en",    None,      "Charlie — Infinity Memory"),
+    "es":    ("es",    "es",      "Charlie — Infinity Memory"),
+    "fr":    ("fr",    "fr",      "Charlie — Infinity Memory"),
+    "ja":    ("ja",    "ja",      "Charlie — Infinity Memory"),
+    "zh-cn": ("zh-CN", "zh-CN",   "Charlie — 无限记忆"),
+    "zh-tw": ("zh-TW", "zh-TW",   "Charlie — 無限記憶"),
 }
 HREFLANG = [("en",""),("es","es"),("zh-Hans","zh-cn"),("zh-Hant","zh-tw"),("fr","fr"),("ja","ja")]
 
@@ -58,7 +58,7 @@ FAQ_STYLE = '''<style>
 
 def _extract(prefix):
     """Pull reusable blocks from the locale's Apple Intelligence page."""
-    path = (prefix + "/" if prefix else "") + "noark-vs-apple-intelligence.html"
+    path = (prefix + "/" if prefix else "") + "charlie-vs-apple-intelligence.html"
     s = open(path, encoding="utf-8").read()
     def grab(pat):
         m = re.search(pat, s, re.S)

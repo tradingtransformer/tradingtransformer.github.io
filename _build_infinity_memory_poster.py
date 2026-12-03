@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-# Apple-Music-style promo poster for NoArk, in two formats:
+# Apple-Music-style promo poster for Charlie, in two formats:
 #   Reddit     1080x1350
 #   App Store  1242x2688
-# The wswai cloud "A.I." logo (real photo) sits as an app-icon tile dead-centre
-# with the "NOARK" wordmark below it; promo slogan up top, price + guarantee at
+# The current Charlie dog app icon sits as an app-icon tile dead-centre
+# with the "CHARLIE" wordmark below it; promo slogan up top, price + guarantee at
 # the foot. Same blue brand gradient + starfield as the other covers.
 #
 # Each poster is authored on a W==H square with the art in a centre column; the
@@ -16,7 +16,7 @@
 import base64
 
 FONT = "-apple-system,'SF Pro Display','Helvetica Neue',Arial,sans-serif"
-LOGO_B64 = base64.b64encode(open("wswai.jpeg", "rb").read()).decode()
+LOGO_B64 = base64.b64encode(open("charlie-app-icon.jpg", "rb").read()).decode()
 
 def esc(s):
     return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
@@ -67,7 +67,7 @@ def icon_group(cx, cy, scale):
   <rect x="-150" y="-150" width="300" height="300" rx="66" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2"/>
 </g>'''
 
-# wordmark "NOARK" + "∞  MEMORY" identity line stay Latin across locales (logotype).
+# wordmark "CHARLIE" + "∞  MEMORY" identity line stay Latin across locales (logotype).
 COPY = {
  "en": dict(slogan="Infinity Memory. Zero exposure.", eyebrow="PREMIUM AI",
             price="Starts at $49.99", cta="Download on the App Store",
@@ -94,7 +94,7 @@ COPY = {
             guarantee="7 天內不滿意，全額退款。",
             philan="應用程式利潤的 50% 用於慈善公益。"),
 }
-WORDMARK = "NOARK"
+WORDMARK = "CHARLIE"
 BRAND = "∞  MEMORY"
 CJK = {"ja", "zh-cn", "zh-tw"}
 
@@ -139,9 +139,10 @@ def poster(L, C, cjk):
     bt_y, bt_w, bt_h, bt_r, bt_dy, bt_fs = L["btn"]
     g_y, g_fs = L["guar"]
     ph_y, ph_fs = L["phil"]
-    wls = -4 if w_fs < 200 else -7
     lat = 0.55
-    # shrink variable-length strings to the column so nothing clips
+    # Shrink every variable-width line, including the wordmark, to the visible column.
+    w_fs = fit(WORDMARK, w_fs, L["W"] - 160, 0.60)
+    wls = -4 if w_fs < 200 else -7
     sl_fs = fit(C["slogan"], sl_fs, L["W"] - 90, lat)
     e_fs  = fit(C["eyebrow"], e_fs, L["W"] - 120, lat)
     p_fs  = fit(C["price"], p_fs, L["W"] * 0.6, lat)

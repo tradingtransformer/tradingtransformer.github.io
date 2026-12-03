@@ -14,12 +14,12 @@ FILES = {
 }
 
 ARIA = {
- "en": "View NoArk — Infinity Memory on the App Store",
- "es": "Ver NoArk — Infinity Memory en el App Store",
- "fr": "Voir NoArk — Infinity Memory sur l'App Store",
- "ja": "App Store で NoArk — Infinity Memory を見る",
- "zh-cn": "在 App Store 查看 NoArk — 无限记忆",
- "zh-tw": "在 App Store 查看 NoArk — 無限記憶",
+ "en": "View Charlie — Infinity Memory on the App Store",
+ "es": "Ver Charlie — Infinity Memory en el App Store",
+ "fr": "Voir Charlie — Infinity Memory sur l'App Store",
+ "ja": "App Store で Charlie — Infinity Memory を見る",
+ "zh-cn": "在 App Store 查看 Charlie — 无限记忆",
+ "zh-tw": "在 App Store 查看 Charlie — 無限記憶",
 }
 
 HINT = {
@@ -34,12 +34,12 @@ HINT = {
 # alt text per theme per locale
 ALT = {
  "wisest-minds": {
-  "en": "When life feels confusing, don't figure it out alone. Ask the wisest minds in history — Munger, Jobs, Einstein, da Vinci, Aurelius and 30+ more — in the NoArk app.",
-  "es": "Cuando la vida se vuelve confusa, no lo afrontes a solas. Pregunta a las mentes más sabias de la historia — Munger, Jobs, Einstein, da Vinci, Aurelio y 30+ más — en la app NoArk.",
-  "fr": "Quand la vie devient confuse, ne restez pas seul face à ça. Demandez aux plus grands esprits de l'histoire — Munger, Jobs, Einstein, de Vinci, Aurèle et 30+ autres — dans l'app NoArk.",
-  "ja": "人生に迷ったとき、ひとりで抱え込まないで。歴史上の賢人たち（マンガー、ジョブズ、アインシュタイン、他30名以上）に、NoArkアプリで聞いてみよう。",
-  "zh-cn": "当生活陷入迷茫，别一个人去面对。在 NoArk 应用中请教历史上最智慧的人——芒格、乔布斯、爱因斯坦、达·芬奇等 30+ 位。",
-  "zh-tw": "當生活陷入迷惘，別獨自面對。在 NoArk 應用程式中請教歷史上最有智慧的人——蒙格、賈伯斯、愛因斯坦、達文西、奧理略等 30+ 位。",
+  "en": "When life feels confusing, don't figure it out alone. Ask the wisest minds in history — Munger, Jobs, Einstein, da Vinci, Aurelius and others — 70 minds in total — in the Charlie app.",
+  "es": "Cuando la vida se vuelve confusa, no lo afrontes a solas. Pregunta a las mentes más sabias de la historia — Munger, Jobs, Einstein, da Vinci, Aurelio · 70 mentes en total — en la app Charlie.",
+  "fr": "Quand la vie devient confuse, ne restez pas seul face à ça. Demandez aux plus grands esprits de l'histoire — Munger, Jobs, Einstein, de Vinci, Aurèle · 70 esprits au total — dans l'app Charlie.",
+  "ja": "人生に迷ったとき、ひとりで抱え込まないで。歴史上の賢人たち（マンガー、ジョブズ、アインシュタイン、全70人）に、Charlieアプリで聞いてみよう。",
+  "zh-cn": "当生活陷入迷茫，别一个人去面对。在 Charlie 应用中请教历史上最智慧的人——芒格、乔布斯、爱因斯坦、达·芬奇共 70 位。",
+  "zh-tw": "當生活陷入迷惘，別獨自面對。在 Charlie 應用程式中請教歷史上最有智慧的人——蒙格、賈伯斯、愛因斯坦、達文西、奧理略共 70 位。",
  },
  "privacy": {
   "en": "The only AI that never stores or sells your data. End-to-end encrypted. No tracking, no ads, no selling. Ever.",
@@ -50,12 +50,12 @@ ALT = {
   "zh-tw": "唯一不儲存也不出售你資料的 AI。端到端加密。不追蹤、無廣告、絕不出售。",
  },
  "guidance": {
-  "en": "Other AIs tell you how. NoArk tells you what to do — guidance, not just answers. It tells you what's worth doing, for your own good.",
-  "es": "Otras IA te dicen cómo. NoArk te dice qué hacer — orientación, no solo respuestas. Te dice qué vale la pena hacer, por tu propio bien.",
-  "fr": "Les autres IA disent comment. NoArk vous dit quoi faire — des conseils, pas que des réponses. Il vous dit ce qui compte, pour votre bien.",
-  "ja": "他のAIはやり方を教える。NoArkは進む道を教える——答えだけでなく、導きを。本当にすべきことを、あなたのために。",
-  "zh-cn": "别的 AI 只教你怎么做。NoArk 告诉你该做什么——不止给答案，更给方向。告诉你什么值得做，为你好。",
-  "zh-tw": "別的 AI 只教你怎麼做。NoArk 告訴你該做什麼——不只給答案，更給方向。告訴你什麼值得做，為你好。",
+  "en": "Other AIs tell you how. Charlie tells you what to do — guidance, not just answers. It tells you what's worth doing, for your own good.",
+  "es": "Otras IA te dicen cómo. Charlie te dice qué hacer — orientación, no solo respuestas. Te dice qué vale la pena hacer, por tu propio bien.",
+  "fr": "Les autres IA disent comment. Charlie vous dit quoi faire — des conseils, pas que des réponses. Il vous dit ce qui compte, pour votre bien.",
+  "ja": "他のAIはやり方を教える。Charlieは進む道を教える——答えだけでなく、導きを。本当にすべきことを、あなたのために。",
+  "zh-cn": "别的 AI 只教你怎么做。Charlie 告诉你该做什么——不止给答案，更给方向。告诉你什么值得做，为你好。",
+  "zh-tw": "別的 AI 只教你怎麼做。Charlie 告訴你該做什麼——不只給答案，更給方向。告訴你什麼值得做，為你好。",
  },
  "bespoke": {
   "en": "The only AI that builds features for every diamond customer — bespoke, built for you. Tell us what you want most, we build it for you.",

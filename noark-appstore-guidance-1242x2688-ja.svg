@@ -33,7 +33,7 @@
 </g>
 <text x="110" y="460" font-family="-apple-system,'SF Pro Display','Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="102" fill="#9aa1b2" letter-spacing="-1">他のAIは</text>
 <text x="110" y="600" font-family="-apple-system,'SF Pro Display','Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="102" fill="#c7cdda" letter-spacing="-1" font-style="italic">やり方を教える。</text>
-<text x="110" y="776" font-family="-apple-system,'SF Pro Display','Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="102" fill="#ffffff" letter-spacing="-1">NoArkは</text>
+<text x="110" y="776" font-family="-apple-system,'SF Pro Display','Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="102" fill="#ffffff" letter-spacing="-1">Charlieは</text>
 <text x="110" y="916" font-family="-apple-system,'SF Pro Display','Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="102" fill="#ffd98a" letter-spacing="-1" font-style="italic">進む道を教える。</text>
 <g transform="translate(621,1560)">
   <circle cx="0" cy="0" r="430" fill="none" stroke="url(#rim)" stroke-width="2.5" opacity="0.4"/>
@@ -61,5 +61,5 @@
 </g>
 <text x="621" y="2150" text-anchor="middle" font-family="-apple-system,'SF Pro Display','Helvetica Neue',Arial,sans-serif" font-weight="500" font-size="44" fill="#aeb6c4">本当にすべきことを、あなたのために。</text>
 <text x="621" y="2400" text-anchor="middle" font-family="-apple-system,'SF Pro Display','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="38" fill="#cfd5e0">20か国以上のiOSユーザーに信頼されています</text>
-<text x="110" y="2620" font-family="-apple-system,'SF Pro Display','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="34" fill="#7a8294">NoArk — 無限の記憶</text>
+<text x="110" y="2620" font-family="-apple-system,'SF Pro Display','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="34" fill="#7a8294">Charlie — 無限の記憶</text>
 </svg>

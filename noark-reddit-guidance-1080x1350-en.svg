@@ -32,7 +32,7 @@
 
 <text x="70" y="145" font-family="-apple-system,'SF Pro Display','Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="74" fill="#9aa1b2" letter-spacing="-2">Other AIs tell</text>
 <text x="70" y="231" font-family="-apple-system,'SF Pro Display','Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="74" fill="#c7cdda" letter-spacing="-2" font-style="italic">you how.</text>
-<text x="70" y="353" font-family="-apple-system,'SF Pro Display','Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="74" fill="#ffffff" letter-spacing="-2">NoArk tells you</text>
+<text x="70" y="353" font-family="-apple-system,'SF Pro Display','Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="74" fill="#ffffff" letter-spacing="-2">Charlie tells you</text>
 <text x="70" y="439" font-family="-apple-system,'SF Pro Display','Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="74" fill="#ffd98a" letter-spacing="-2" font-style="italic">what to do.</text>
 
 <g transform="translate(540,770) scale(0.64)">
@@ -62,5 +62,5 @@
 
 <text x="540" y="1115" text-anchor="middle" font-family="-apple-system,'SF Pro Display','Helvetica Neue',Arial,sans-serif" font-weight="500" font-size="38" fill="#aeb6c4">It tells you what's worth doing — for your own good.</text>
 <text x="540" y="1190" text-anchor="middle" font-family="-apple-system,'SF Pro Display','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="40" fill="#cfd5e0">Trusted by iOS users in 20+ countries</text>
-<text x="50" y="1305" font-family="-apple-system,'SF Pro Display','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="32" fill="#ffffff">NoArk — Infinity Memory</text>
+<text x="50" y="1305" font-family="-apple-system,'SF Pro Display','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="32" fill="#ffffff">Charlie — Infinity Memory</text>
 </svg>

@@ -38,7 +38,7 @@
 <!-- headline -->
 <text x="110" y="468" font-family="-apple-system,'SF Pro Display','Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="112" fill="#9aa1b2" letter-spacing="-3">Other AIs tell</text>
 <text x="110" y="592" font-family="-apple-system,'SF Pro Display','Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="112" fill="#9aa1b2" letter-spacing="-3">you <tspan font-style="italic" fill="#c7cdda">how.</tspan></text>
-<text x="110" y="760" font-family="-apple-system,'SF Pro Display','Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="112" fill="#ffffff" letter-spacing="-3">NoArk tells you</text>
+<text x="110" y="760" font-family="-apple-system,'SF Pro Display','Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="112" fill="#ffffff" letter-spacing="-3">Charlie tells you</text>
 <text x="110" y="884" font-family="-apple-system,'SF Pro Display','Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="112" fill="#ffd98a" letter-spacing="-3" font-style="italic">what to do.</text>
 
 <!-- compass emblem -->
@@ -77,5 +77,5 @@
 <text x="621" y="2400" text-anchor="middle" font-family="-apple-system,'SF Pro Display','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="48" fill="#cfd5e0">Trusted by iOS users in 20+ countries</text>
 
 <!-- brand mark -->
-<text x="110" y="2620" font-family="-apple-system,'SF Pro Display','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="34" fill="#7a8294">NoArk — Infinity Memory</text>
+<text x="110" y="2620" font-family="-apple-system,'SF Pro Display','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="34" fill="#7a8294">Charlie — Infinity Memory</text>
 </svg>

@@ -11,7 +11,7 @@ CTA. Idempotent: re-running replaces the previously injected block.
 import re, json
 from _compare_lib import FAQ_STYLE, FAQ_HEADING
 
-SLUG = "noark-vs-apple-intelligence.html"
+SLUG = "charlie-vs-apple-intelligence.html"
 MARK_START = "<!-- visible-faq:start -->"
 MARK_END = "<!-- visible-faq:end -->"
 

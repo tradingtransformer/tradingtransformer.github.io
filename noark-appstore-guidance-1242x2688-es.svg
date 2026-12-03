@@ -33,7 +33,7 @@
 </g>
 <text x="110" y="450" font-family="-apple-system,'SF Pro Display','Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="106" fill="#9aa1b2" letter-spacing="-3">Otras IA te dicen</text>
 <text x="110" y="576" font-family="-apple-system,'SF Pro Display','Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="106" fill="#c7cdda" letter-spacing="-3" font-style="italic">cómo.</text>
-<text x="110" y="740" font-family="-apple-system,'SF Pro Display','Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="106" fill="#ffffff" letter-spacing="-3">NoArk te dice</text>
+<text x="110" y="740" font-family="-apple-system,'SF Pro Display','Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="106" fill="#ffffff" letter-spacing="-3">Charlie te dice</text>
 <text x="110" y="866" font-family="-apple-system,'SF Pro Display','Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="106" fill="#ffd98a" letter-spacing="-3" font-style="italic">qué hacer.</text>
 <g transform="translate(621,1560)">
   <circle cx="0" cy="0" r="430" fill="none" stroke="url(#rim)" stroke-width="2.5" opacity="0.4"/>
@@ -61,5 +61,5 @@
 </g>
 <text x="621" y="2150" text-anchor="middle" font-family="-apple-system,'SF Pro Display','Helvetica Neue',Arial,sans-serif" font-weight="500" font-size="40" fill="#aeb6c4">Te dice qué vale la pena hacer — por tu propio bien.</text>
 <text x="621" y="2400" text-anchor="middle" font-family="-apple-system,'SF Pro Display','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="44" fill="#cfd5e0">La eligen usuarios de iOS en 20+ países</text>
-<text x="110" y="2620" font-family="-apple-system,'SF Pro Display','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="34" fill="#7a8294">NoArk — Memoria Infinita</text>
+<text x="110" y="2620" font-family="-apple-system,'SF Pro Display','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="34" fill="#7a8294">Charlie — Memoria Infinita</text>
 </svg>

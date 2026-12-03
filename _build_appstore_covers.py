@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Generates localized NoArk App Store covers (privacy + guidance) at 1242x2688.
+# Generates localized Charlie App Store covers (privacy + guidance) at 1242x2688.
 # Geometry matches the approved English SVGs; only text/sizes change per locale.
 
 FONT = "-apple-system,'SF Pro Display','Helvetica Neue',Arial,sans-serif"
@@ -227,23 +227,23 @@ PRIV = {
 
 # ---- GUIDANCE data per locale ----
 GUID = {
- "es": dict(hl=[("Otras IA te dicen",MUTE,0),("cómo.",MUTE2,1),("NoArk te dice",W,0),("qué hacer.",ACC_G,1)],
+ "es": dict(hl=[("Otras IA te dicen",MUTE,0),("cómo.",MUTE2,1),("Charlie te dice",W,0),("qué hacer.",ACC_G,1)],
             y0=450, lh=126, ls=LATg, gap=38, cap="ORIENTACIÓN, NO SOLO RESPUESTAS", cap_fs=36,
             sup="Te dice qué vale la pena hacer — por tu propio bien.", sup_fs=40,
             trust="La eligen usuarios de iOS en 20+ países", trust_fs=44),
- "fr": dict(hl=[("Les autres IA",MUTE,0),("disent comment.",MUTE2,1),("NoArk vous dit",W,0),("quoi faire.",ACC_G,1)],
+ "fr": dict(hl=[("Les autres IA",MUTE,0),("disent comment.",MUTE2,1),("Charlie vous dit",W,0),("quoi faire.",ACC_G,1)],
             y0=450, lh=126, ls=LATg, gap=38, cap="DES CONSEILS, PAS QUE DES RÉPONSES", cap_fs=33,
             sup="Il vous dit ce qui compte — pour votre bien.", sup_fs=42,
             trust="Adoptée par des utilisateurs iOS dans 20+ pays", trust_fs=38),
- "ja": dict(hl=[("他のAIは",MUTE,0),("やり方を教える。",MUTE2,1),("NoArkは",W,0),("進む道を教える。",ACC_G,1)],
+ "ja": dict(hl=[("他のAIは",MUTE,0),("やり方を教える。",MUTE2,1),("Charlieは",W,0),("進む道を教える。",ACC_G,1)],
             y0=460, lh=140, ls=CJKg, gap=36, cap="答えだけでなく、導きを", cap_fs=40,
             sup="本当にすべきことを、あなたのために。", sup_fs=44,
             trust="20か国以上のiOSユーザーに信頼されています", trust_fs=38),
- "zh-cn": dict(hl=[("别的 AI 只教你",MUTE,0),("怎么做。",MUTE2,1),("NoArk 告诉你",W,0),("该做什么。",ACC_G,1)],
+ "zh-cn": dict(hl=[("别的 AI 只教你",MUTE,0),("怎么做。",MUTE2,1),("Charlie 告诉你",W,0),("该做什么。",ACC_G,1)],
             y0=460, lh=140, ls=CJKg, gap=36, cap="不止给答案，更给方向", cap_fs=42,
             sup="告诉你什么值得做——为你好。", sup_fs=46,
             trust="20+ 国家的 iOS 用户信赖之选", trust_fs=44),
- "zh-tw": dict(hl=[("別的 AI 只教你",MUTE,0),("怎麼做。",MUTE2,1),("NoArk 告訴你",W,0),("該做什麼。",ACC_G,1)],
+ "zh-tw": dict(hl=[("別的 AI 只教你",MUTE,0),("怎麼做。",MUTE2,1),("Charlie 告訴你",W,0),("該做什麼。",ACC_G,1)],
             y0=460, lh=140, ls=CJKg, gap=36, cap="不只給答案，更給方向", cap_fs=42,
             sup="告訴你什麼值得做——為你好。", sup_fs=46,
             trust="20+ 國家的 iOS 使用者信賴之選", trust_fs=44),
@@ -273,9 +273,9 @@ BESP = {
             trust="20+ 國家的 iOS 使用者信賴之選", trust_fs=44),
 }
 
-BRAND = {"es": "NoArk — Memoria Infinita", "fr": "NoArk — Mémoire Infinie",
-         "ja": "NoArk — 無限の記憶", "zh-cn": "NoArk — 无限记忆",
-         "zh-tw": "NoArk — 無限記憶"}
+BRAND = {"es": "Charlie — Memoria Infinita", "fr": "Charlie — Mémoire Infinie",
+         "ja": "Charlie — 無限の記憶", "zh-cn": "Charlie — 无限记忆",
+         "zh-tw": "Charlie — 無限記憶"}
 
 for loc, d in PRIV.items():
     d["brand"] = BRAND[loc]
