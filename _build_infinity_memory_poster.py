@@ -85,18 +85,10 @@ COPY = {
             price="$49.99から", cta="App Storeでダウンロード",
             guarantee="ご満足いただけない場合、7日間返金保証。",
             philan="アプリ収益の50%を慈善活動に寄付します。"),
- "zh-cn": dict(slogan="无限记忆。零曝光。", eyebrow="高级 AI",
-            price="$49.99 起", cta="在 App Store 下载",
-            guarantee="7 天内不满意，全额退款。",
-            philan="应用利润的 50% 用于慈善公益。"),
- "zh-tw": dict(slogan="無限記憶。零曝光。", eyebrow="進階 AI",
-            price="$49.99 起", cta="在 App Store 下載",
-            guarantee="7 天內不滿意，全額退款。",
-            philan="應用程式利潤的 50% 用於慈善公益。"),
 }
 WORDMARK = "CHARLIE"
 BRAND = "∞  MEMORY"
-CJK = {"ja", "zh-cn", "zh-tw"}
+CJK = {"ja"}
 
 def text_units(s, latin):
     u = 0.0

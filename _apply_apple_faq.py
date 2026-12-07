@@ -37,7 +37,7 @@ def build_block(prefix, pairs):
     out += ['            </div>', f"            {MARK_END}", ""]
     return "\n".join(out)
 
-for prefix in ["", "es", "fr", "ja", "zh-cn", "zh-tw"]:
+for prefix in ["", "es", "fr", "ja"]:
     path = (prefix + "/" if prefix else "") + SLUG
     html = open(path, encoding="utf-8").read()
     pairs = faq_pairs(html)

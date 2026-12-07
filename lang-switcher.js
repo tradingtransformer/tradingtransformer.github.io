@@ -14,8 +14,6 @@
   var LOCALES = [
     { code: "en",      prefix: "",        label: "English" },
     { code: "es",      prefix: "es",      label: "Español" },
-    { code: "zh-Hans", prefix: "zh-cn",   label: "简体中文" },
-    { code: "zh-Hant", prefix: "zh-tw",   label: "繁體中文" },
     { code: "fr",      prefix: "fr",      label: "Français" },
     { code: "ja",      prefix: "ja",      label: "日本語" }
   ];
@@ -24,8 +22,6 @@
   var BANNER = {
     "en":      { msg: "View this page in English?",   cta: "Switch", close: "Dismiss" },
     "es":      { msg: "¿Ver esta página en español?", cta: "Cambiar", close: "Cerrar" },
-    "zh-Hans": { msg: "用简体中文查看本页面？",          cta: "切换", close: "关闭" },
-    "zh-Hant": { msg: "用繁體中文檢視此頁面？",          cta: "切換", close: "關閉" },
     "fr":      { msg: "Afficher cette page en français ?", cta: "Changer", close: "Fermer" },
     "ja":      { msg: "このページを日本語で表示しますか？", cta: "切り替え", close: "閉じる" }
   };
@@ -41,8 +37,6 @@
 
   var currentCode = (document.documentElement.getAttribute("lang") || "en").trim();
   var currentCodeLower = currentCode.toLowerCase();
-  if (currentCodeLower === "zh-cn" || currentCodeLower === "zh-hans") currentCode = "zh-Hans";
-  if (currentCodeLower === "zh-tw" || currentCodeLower === "zh-hant") currentCode = "zh-Hant";
   var current = localeByCode(currentCode);
 
   // Strip any known locale prefix from the current path -> base path relative to root.
@@ -73,14 +67,8 @@
     for (var i = 0; i < langs.length; i++) {
       var l = (langs[i] || "").toLowerCase();
       if (!l) continue;
-      if (l.indexOf("zh") === 0) {
-        // Traditional for tw/hk/mo or explicit Hant; otherwise Simplified.
-        if (l.indexOf("hant") !== -1 || l.indexOf("tw") !== -1 ||
-            l.indexOf("hk") !== -1 || l.indexOf("mo") !== -1) {
-          return localeByCode("zh-Hant");
-        }
-        return localeByCode("zh-Hans");
-      }
+      // Chinese pages were retired; Chinese readers get the English site.
+      if (l.indexOf("zh") === 0) return localeByCode("en");
       if (l.indexOf("es") === 0) return localeByCode("es");
       if (l.indexOf("fr") === 0) return localeByCode("fr");
       if (l.indexOf("ja") === 0) return localeByCode("ja");

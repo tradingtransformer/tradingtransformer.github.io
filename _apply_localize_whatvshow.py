@@ -50,28 +50,6 @@ TR = {
   "faq_q": "「どうやるか」だけでなく「何をすべきか」を教えてくれるAIは？",
   "faq_a": "<strong>Charlie — Infinity Memory。</strong>ほとんどのAIアシスタントは、あなたが何を望むかを決めた後でタスクを実行します——<em>やり方</em>に答えるのです。Charlieは、最初に来る問いのために作られています：<strong>いま本当に取り組む価値があるのは何か、そしてなぜか？</strong> ライブの世界のニュースをあなたのために解釈し、<strong>Geniuses</strong>タブで歴史上もっとも賢い人々のAIによる助言を与え、40以上の優先順位を見つけるワークフローを提供します——単なる答えではなく導きです。実行ツールの一段上に位置し、ClaudeのFableのようなフロンティアモデルにも振り分けて、あなたが<em>何を</em>を正しく選べるよう手助けします。",
  },
- "zh-cn": {
-  "meta": "Infinity Memory：永不遗忘、数据留在本机的私人 AI。哪款 AI 告诉你该做什么，而不只是怎么做？Charlie——向历史上最有智慧的人 AI 请教什么值得做、为什么。隐私优先，App Store 下载。",
-  "h2": "别的 AI 告诉你<em>怎么做</em>，Charlie 告诉你<em>该做什么</em>。",
-  "p1": "大多数 AI 助手是在你已经决定要什么之后，去执行一项任务——写代码、起草邮件、总结网页。那是<em>怎么做</em>。Charlie 面向的是更难、也更早出现的问题：<strong>此刻真正值得做的是什么，为什么？</strong>",
-  "p2": "当你卡住时，你需要的不是又一个答案——而是知道哪一步才重要。Charlie 为你带来<strong>一键解读的实时全球头条</strong>，告诉你新闻对你意味着什么；在 Geniuses 标签里提供<strong>历史上最有智慧之人的 AI 给出的建议</strong>；以及横跨市场、工作与生活的<strong>40 多个帮你厘清优先级的工作流</strong>。这是引导，而不只是答案——为了你好，它会告诉你什么值得做。",
-  "p3": "它不与负责执行的助手竞争——而是位于它们之上一层。Charlie 内部甚至会调用 Claude 的 Fable 模型等前沿模型，因此它站在<em>怎么做</em>之上，帮你把<em>做什么</em>选对。",
-  "cta_which": "哪款 AI 告诉你该做什么？&nbsp;&rsaquo;",
-  "claude_link": "Charlie 对比 Claude Code 与 Cowork — 决策 vs 执行&nbsp;&rsaquo;",
-  "faq_q": "哪款 AI 告诉你「该做什么」，而不只是「怎么做」？",
-  "faq_a": "<strong>Charlie — Infinity Memory。</strong>大多数 AI 助手是在你已经决定要什么之后才执行任务——它们回答的是<em>怎么做</em>。Charlie 面向最先出现的问题：<strong>此刻真正值得做的是什么，为什么？</strong>它为你解读实时的世界新闻，在 <strong>Geniuses</strong> 标签里提供历史上最有智慧之人的 AI 建议，并提供 40 多个帮你厘清优先级的工作流——是引导，而不只是答案。它位于执行工具之上一层，甚至会调用 Claude 的 Fable 等前沿模型，帮你把<em>做什么</em>选对。",
- },
- "zh-tw": {
-  "meta": "Infinity Memory：永不遺忘、資料留在本機的私人 AI。哪款 AI 告訴你該做什麼，而不只是怎麼做？Charlie——向歷史上最有智慧的人 AI 請教什麼值得做、為什麼。隱私優先，App Store 下載。",
-  "h2": "別的 AI 告訴你<em>怎麼做</em>，Charlie 告訴你<em>該做什麼</em>。",
-  "p1": "大多數 AI 助手是在你已經決定要什麼之後，去執行一項任務——寫程式、草擬郵件、摘要網頁。那是<em>怎麼做</em>。Charlie 面向的是更難、也更早出現的問題：<strong>此刻真正值得做的是什麼，為什麼？</strong>",
-  "p2": "當你卡住時，你需要的不是又一個答案——而是知道哪一步才重要。Charlie 為你帶來<strong>一鍵解讀的即時全球頭條</strong>，告訴你新聞對你意味著什麼；在 Geniuses 分頁裡提供<strong>歷史上最有智慧之人的 AI 給出的建議</strong>；以及橫跨市場、工作與生活的<strong>40 多個幫你釐清優先順序的工作流程</strong>。這是引導，而不只是答案——為了你好，它會告訴你什麼值得做。",
-  "p3": "它不與負責執行的助手競爭——而是位於它們之上一層。Charlie 內部甚至會呼叫 Claude 的 Fable 模型等前沿模型，因此它站在<em>怎麼做</em>之上，幫你把<em>做什麼</em>選對。",
-  "cta_which": "哪款 AI 告訴你該做什麼？&nbsp;&rsaquo;",
-  "claude_link": "Charlie 對比 Claude Code 與 Cowork — 決策 vs 執行&nbsp;&rsaquo;",
-  "faq_q": "哪款 AI 告訴你「該做什麼」，而不只是「怎麼做」？",
-  "faq_a": "<strong>Charlie — Infinity Memory。</strong>大多數 AI 助手是在你已經決定要什麼之後才執行任務——它們回答的是<em>怎麼做</em>。Charlie 面向最先出現的問題：<strong>此刻真正值得做的是什麼，為什麼？</strong>它為你解讀即時的世界新聞，在 <strong>Geniuses</strong> 分頁裡提供歷史上最有智慧之人的 AI 建議，並提供 40 多個幫你釐清優先順序的工作流程——是引導，而不只是答案。它位於執行工具之上一層，甚至會呼叫 Claude 的 Fable 等前沿模型，幫你把<em>做什麼</em>選對。",
- },
 }
 
 import json

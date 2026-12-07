@@ -215,14 +215,6 @@ PRIV = {
             y0=470, lh=146, ls=CJK, cap="エンドツーエンド暗号化", cap_fs=40,
             sup="追跡なし。広告なし。販売なし。", sup_fs=44,
             trust="20か国以上のiOSユーザーに信頼されています", trust_fs=38),
- "zh-cn": dict(hl=[("唯一不存储",W,0),("也不出售你",W,0),("数据的 AI。",ACC_P,0)],
-            y0=500, lh=146, ls=CJK, cap="端到端加密", cap_fs=44,
-            sup="不追踪。无广告。绝不出售。", sup_fs=46,
-            trust="20+ 国家的 iOS 用户信赖之选", trust_fs=44),
- "zh-tw": dict(hl=[("唯一不儲存",W,0),("也不出售你",W,0),("資料的 AI。",ACC_P,0)],
-            y0=500, lh=146, ls=CJK, cap="端到端加密", cap_fs=44,
-            sup="不追蹤。無廣告。絕不出售。", sup_fs=46,
-            trust="20+ 國家的 iOS 使用者信賴之選", trust_fs=44),
 }
 
 # ---- GUIDANCE data per locale ----
@@ -239,14 +231,6 @@ GUID = {
             y0=460, lh=140, ls=CJKg, gap=36, cap="答えだけでなく、導きを", cap_fs=40,
             sup="本当にすべきことを、あなたのために。", sup_fs=44,
             trust="20か国以上のiOSユーザーに信頼されています", trust_fs=38),
- "zh-cn": dict(hl=[("别的 AI 只教你",MUTE,0),("怎么做。",MUTE2,1),("Charlie 告诉你",W,0),("该做什么。",ACC_G,1)],
-            y0=460, lh=140, ls=CJKg, gap=36, cap="不止给答案，更给方向", cap_fs=42,
-            sup="告诉你什么值得做——为你好。", sup_fs=46,
-            trust="20+ 国家的 iOS 用户信赖之选", trust_fs=44),
- "zh-tw": dict(hl=[("別的 AI 只教你",MUTE,0),("怎麼做。",MUTE2,1),("Charlie 告訴你",W,0),("該做什麼。",ACC_G,1)],
-            y0=460, lh=140, ls=CJKg, gap=36, cap="不只給答案，更給方向", cap_fs=42,
-            sup="告訴你什麼值得做——為你好。", sup_fs=46,
-            trust="20+ 國家的 iOS 使用者信賴之選", trust_fs=44),
 }
 
 # ---- BESPOKE data per locale ----
@@ -263,19 +247,10 @@ BESP = {
             y0=470, lh=146, ls=CJK, cap="あなただけのために", cap_fs=44,
             sup="欲しい機能を、私たちが形にします。", sup_fs=42,
             trust="20か国以上のiOSユーザーに信頼されています", trust_fs=38),
- "zh-cn": dict(hl=[("唯一为每位",W,0),("钻石客户定制",W,0),("功能的 AI。",ACC_B,0)],
-            y0=500, lh=146, ls=CJK, cap="为你量身打造", cap_fs=44,
-            sup="告诉我们你最想要的，我们为你打造。", sup_fs=46,
-            trust="20+ 国家的 iOS 用户信赖之选", trust_fs=44),
- "zh-tw": dict(hl=[("唯一為每位",W,0),("鑽石客戶訂製",W,0),("功能的 AI。",ACC_B,0)],
-            y0=500, lh=146, ls=CJK, cap="為你量身打造", cap_fs=44,
-            sup="告訴我們你最想要的，我們為你打造。", sup_fs=46,
-            trust="20+ 國家的 iOS 使用者信賴之選", trust_fs=44),
 }
 
 BRAND = {"es": "Charlie — Memoria Infinita", "fr": "Charlie — Mémoire Infinie",
-         "ja": "Charlie — 無限の記憶", "zh-cn": "Charlie — 无限记忆",
-         "zh-tw": "Charlie — 無限記憶"}
+         "ja": "Charlie — 無限の記憶"}
 
 for loc, d in PRIV.items():
     d["brand"] = BRAND[loc]

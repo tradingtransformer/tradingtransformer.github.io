@@ -15,10 +15,8 @@ LOC = {
     "es":    ("es",    "es",      "Charlie — Infinity Memory"),
     "fr":    ("fr",    "fr",      "Charlie — Infinity Memory"),
     "ja":    ("ja",    "ja",      "Charlie — Infinity Memory"),
-    "zh-cn": ("zh-CN", "zh-CN",   "Charlie — 无限记忆"),
-    "zh-tw": ("zh-TW", "zh-TW",   "Charlie — 無限記憶"),
 }
-HREFLANG = [("en",""),("es","es"),("zh-Hans","zh-cn"),("zh-Hant","zh-tw"),("fr","fr"),("ja","ja")]
+HREFLANG = [("en",""),("es","es"),("fr","fr"),("ja","ja")]
 
 # Localized "Keep reading" cross-link to the question-shaped GEO page, injected
 # into every comparison page's related list (except that page itself).
@@ -28,8 +26,6 @@ WHATTODO_LINK = {
     "es":    ("/es/which-ai-tells-you-what-to-do.html", "¿Qué IA te dice qué hacer, no solo cómo?"),
     "fr":    ("/fr/which-ai-tells-you-what-to-do.html", "Quelle IA vous dit quoi faire, pas seulement comment ?"),
     "ja":    ("/ja/which-ai-tells-you-what-to-do.html", "「どうやるか」でなく「何をすべきか」を教えるAIは？"),
-    "zh-cn": ("/zh-cn/which-ai-tells-you-what-to-do.html", "哪款 AI 告诉你该做什么，而不只是怎么做？"),
-    "zh-tw": ("/zh-tw/which-ai-tells-you-what-to-do.html", "哪款 AI 告訴你該做什麼，而不只是怎麼做？"),
 }
 
 # Localized heading for the visible FAQ section (keyed by prefix)
@@ -38,8 +34,6 @@ FAQ_HEADING = {
     "es":    "Preguntas frecuentes",
     "fr":    "Questions fréquentes",
     "ja":    "よくある質問",
-    "zh-cn": "常见问题",
-    "zh-tw": "常見問題",
 }
 
 # Self-contained styling for the visible FAQ accordions (uses page CSS vars).

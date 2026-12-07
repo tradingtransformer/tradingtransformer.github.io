@@ -3,8 +3,7 @@
   - the "Ask the wisest people in history" cards (6), and
   - the educational mentor-table (~38).
 
-Links point to each locale's own-language Wikipedia (en/es/fr/ja + shared zh for
-zh-cn/zh-tw), using titles resolved from /tmp/mentor_urls.json (built + verified by
+Links point to each locale's own-language Wikipedia (en/es/fr/ja), using titles resolved from /tmp/mentor_urls.json (built + verified by
 the langlink step). Anchor text keeps each page's existing (localized) display name;
 mapping is by position, since all locales share the same row/card order.
 
@@ -13,7 +12,7 @@ Idempotent: skips a file whose mentor-table already contains anchors.
 import re, json
 
 URLS = json.load(open("/tmp/mentor_urls.json"))   # {EN name: {en,es,fr,ja,zh: url}}
-WIKI = {"": "en", "es": "es", "fr": "fr", "ja": "ja", "zh-cn": "zh", "zh-tw": "zh"}
+WIKI = {"": "en", "es": "es", "fr": "fr", "ja": "ja"}
 
 # EN ordered table names (canonical key + position) — read from the EN page once
 _en = open("index.html", encoding="utf-8").read()

@@ -91,8 +91,9 @@ To update content:
 
 ## 🌐 Multilingual SEO (Bing & others)
 
-The site ships in six languages — English (root), `es/`, `fr/`, `ja/`, `zh-cn/`
-(Simplified), `zh-tw/` (Traditional). Each locale page has correct on-page SEO
+The site ships in four languages — English (root), `es/`, `fr/`, `ja/`. The former
+`zh-cn/` and `zh-tw/` folders now hold noindex redirect stubs to the English pages
+(see `_apply_remove_chinese.py`). Each locale page has correct on-page SEO
 (self-referencing `canonical`, full `hreflang` block, localized title/description) and
 is listed in `sitemap.xml`.
 
@@ -101,7 +102,7 @@ inbound `<a href>` links — the only way to reach them was the JavaScript langu
 (`lang-switcher.js`). Bing barely executes JS and uses `hreflang`/sitemaps only as weak
 discovery hints, so it treated the locale pages as orphans and never indexed them. The
 fix: a static **footer language switcher** (`nav.ttx-lang-links`) with real anchor links
-to all six languages now lives on every content page. Keep adding it to any new page.
+to all four languages now lives on every content page. Keep adding it to any new page.
 
 ### After each deploy — push URLs to Bing instantly
 
@@ -125,9 +126,9 @@ The public `robots.txt` `Sitemap:` line alone is not enough for a new low-author
    `<meta name="msvalidate.01" content="…">` into the root `index.html` `<head>`, or
    upload their `BingSiteAuth.xml` to the repo root.
 2. **Sitemaps → Submit** `https://tradingtransformer.github.io/sitemap.xml`.
-3. **URL Inspection → Submit** the six locale homepages to force a first crawl.
+3. **URL Inspection → Submit** the four locale homepages to force a first crawl.
 
-Then confirm: `site:tradingtransformer.github.io/zh-cn/` in Bing returns the page, and
+Then confirm: `site:tradingtransformer.github.io/ja/` in Bing returns the page, and
 the localized hero snippet becomes searchable. Indexing latency after this is on Bing's
 side — the repo-side changes above are what unblock discovery.
 
