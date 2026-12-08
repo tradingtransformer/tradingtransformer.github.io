@@ -303,8 +303,7 @@ BESP = {
             trust="20か国以上のiOSユーザーに信頼されています"),
 }
 
-BRAND = {"es": "Charlie — Memoria Infinita", "fr": "Charlie — Mémoire Infinie",
-         "ja": "Charlie — 無限の記憶"}
+BRAND = {loc: "CHARLIE by Trading Transformer" for loc in ("es", "fr", "ja")}
 
 CJK_LOCALES = {"ja"}
 n = 0
