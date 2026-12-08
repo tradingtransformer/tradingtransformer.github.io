@@ -1678,14 +1678,50 @@
                 document.body.classList.toggle('menu-open');
             });
 
+            function closeMenu() {
+                menuBtn.classList.remove('active');
+                mainNav.classList.remove('active');
+                document.body.classList.remove('menu-open');
+            }
+
             // Close menu when clicking on a link
             document.querySelectorAll('#main-nav a').forEach(link => {
-                link.addEventListener('click', function() {
-                    menuBtn.classList.remove('active');
-                    mainNav.classList.remove('active');
-                    document.body.classList.remove('menu-open');
-                });
+                link.addEventListener('click', closeMenu);
             });
+
+            // Swipe right on the panel to close it; the panel follows the finger
+            let startX = 0, startY = 0, startT = 0, dx = 0, dragging = false, decided = false;
+            mainNav.addEventListener('touchstart', function(e) {
+                if (!mainNav.classList.contains('active') || e.touches.length !== 1) return;
+                startX = e.touches[0].clientX;
+                startY = e.touches[0].clientY;
+                startT = Date.now();
+                dx = 0; dragging = false; decided = false;
+            }, { passive: true });
+            mainNav.addEventListener('touchmove', function(e) {
+                if (!mainNav.classList.contains('active') || e.touches.length !== 1) return;
+                const mx = e.touches[0].clientX - startX;
+                const my = e.touches[0].clientY - startY;
+                if (!decided) {
+                    if (Math.abs(mx) < 8 && Math.abs(my) < 8) return;
+                    decided = true;
+                    dragging = mx > 0 && Math.abs(mx) > Math.abs(my);
+                    if (dragging) mainNav.style.transition = 'none';
+                }
+                if (!dragging) return;
+                dx = Math.max(0, mx);
+                mainNav.style.transform = 'translateX(' + dx + 'px)';
+            }, { passive: true });
+            function endSwipe() {
+                if (!dragging) return;
+                dragging = false;
+                mainNav.style.transition = '';
+                mainNav.style.transform = '';
+                const fast = dx / Math.max(1, Date.now() - startT) > 0.5;
+                if (dx > mainNav.offsetWidth * 0.3 || (fast && dx > 30)) closeMenu();
+            }
+            mainNav.addEventListener('touchend', endSwipe);
+            mainNav.addEventListener('touchcancel', endSwipe);
         }
 
         // Optional: Smooth scroll for anchor links
