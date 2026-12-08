@@ -1,0 +1,34 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face { font-family: NY; src: url('file:///System/Library/Fonts/NewYork.ttf'); font-style: normal; font-weight: 100 900; }
+@font-face { font-family: NY; src: url('file:///System/Library/Fonts/NewYorkItalic.ttf'); font-style: italic; font-weight: 100 900; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1350px; overflow: hidden; }
+body { -webkit-font-smoothing: antialiased; font-feature-settings: 'lnum' 1, 'kern' 1; }
+.sans { font-family: -apple-system, 'SF Pro Display', 'Helvetica Neue', sans-serif; }
+.serif { font-family: NY, 'New York', Georgia, serif; }
+
+body { background: #f2ede3; color: #16130f; position: relative; }
+.wrap { position: absolute; inset: 0; padding: 96px 96px 80px; display: flex; flex-direction: column; }
+.label { font-size: 24px; font-weight: 600; letter-spacing: 0.22em; color: #8a8174; display: flex; align-items: center; gap: 22px; }
+.label::before { content: ''; width: 56px; height: 3px; background: #d4471b; }
+.kicker { margin-top: 96px; font-size: 40px; line-height: 1.3; font-style: italic; color: #6d6458; max-width: 860px; text-wrap: balance; }
+.quote { margin-top: 36px; font-size: 100px; line-height: 1.02; font-weight: 500; letter-spacing: -0.025em; text-indent: -0.42em; }
+.quote em { font-style: italic; color: #d4471b; }
+.cta { margin-top: 44px; font-size: 46px; font-weight: 700; letter-spacing: -0.02em; }
+.foot { margin-top: auto; border-top: 2px solid #16130f; padding-top: 36px; display: flex; align-items: center; gap: 30px; }
+.icon { width: 150px; height: 150px; border-radius: 34px; box-shadow: 0 12px 34px rgba(40,30,10,.2); }
+.brand { font-size: 72px; font-weight: 800; letter-spacing: -0.03em; line-height: 1; }
+.by { margin-top: 8px; font-size: 34px; font-weight: 600; color: #3d362d; letter-spacing: -0.01em; }
+.store { margin-left: auto; align-self: center; font-size: 26px; font-weight: 600; color: #16130f; border: 2px solid #16130f; border-radius: 999px; padding: 14px 26px; white-space: nowrap; }
+.src { position: absolute; left: 96px; bottom: 34px; font-size: 19px; color: #a39a8c; }
+</style></head><body><div class="wrap">
+  <div class="label sans">CLAUDE SHANNON &middot; 1984</div>
+  <div class="kicker serif">He set four goals for AI, from a world-champion chess program to a proof of the Riemann hypothesis. One he called &ldquo;most&nbsp;important&rdquo;:</div>
+  <div class="quote serif">&ldquo;A stock-picking program that outperformed the prime rate by <em>50&nbsp;percent.</em>&rdquo;</div>
+  <div class="cta sans">We&rsquo;re building it.</div>
+  <div class="foot">
+    <img class="icon" src="charlie-app-icon.jpg">
+    <div><div class="brand sans">Charlie</div><div class="by sans">by Trading Transformer</div></div>
+    <div class="store sans">On the App Store</div>
+  </div>
+</div><div class="src sans">Quoted in <i>A Mind at Play</i>, Soni &amp; Goodman, 2017</div></body></html>
