@@ -56,7 +56,7 @@ content[""] = {
    "Claude Code and Claude Cowork require an Anthropic account, and your prompts and code are sent to Anthropic's servers. Charlie takes the opposite path on the privacy of your <em>thinking</em>: there's <strong>no sign-in</strong> — no email, no phone number — and your conversations, headline analyses, and Geniuses dialogues are <strong>stored only on your device and in your own iCloud</strong>, never warehoused on our servers and never used to train any model. Apple's official App Privacy label for Charlie reads <a href='" + dp + "'>“Data Not Linked to You”</a>, the strictest there is. The reasoning you do about your life stays yours.",
   ]),
   ("More than a model — a full Apple super app", [
-   "Beyond the headlines and Geniuses, Charlie is a <strong>full Apple super app</strong> for iPhone, iPad, Mac, and Apple Vision: 40+ ready-made workflows across markets, productivity, travel, education, and life admin, with an investing brain built by the team behind TradingTransformer, inspired by Claude Shannon's vision of AI stock-picking. Claude Code &amp; Cowork are powerful in a developer's terminal and a knowledge worker's browser; Charlie is what you reach for in the moments <em>between</em> — when you're trying to figure out what to do next.",
+   "Beyond the headlines and Geniuses, Charlie is a <strong>full Apple super app</strong> for iPhone, iPad, and Apple Watch: 40+ ready-made workflows across markets, productivity, travel, education, and life admin, with an investing brain built by the team behind TradingTransformer, inspired by Claude Shannon's vision of AI stock-picking. Claude Code &amp; Cowork are powerful in a developer's terminal and a knowledge worker's browser; Charlie is what you reach for in the moments <em>between</em> — when you're trying to figure out what to do next.",
   ]),
  ],
  "related_heading": "Keep reading",
@@ -77,7 +77,7 @@ content[""] = {
   ("Does Charlie use Claude?", "Yes. Charlie routes each request to the best of many frontier models, and Anthropic's Claude (Fable) is one of them — alongside DeepSeek, Mistral, Kimi, and Google's Gemini. So when you tap one-touch analysis on a headline or ask a Geniuses mentor a question, the underlying answer is often Claude-powered."),
   ("Why focus on “what to do” instead of “how to do it”?", "Because for most people, most days, the bottleneck isn't execution — it's choosing what deserves attention. Markets move, headlines break, calendars fill up, and the cost of working hard on the wrong task is far greater than the cost of working slightly slower on the right one. Charlie's design assumes that helping you reason and prioritize before you act is more valuable than shaving minutes off the act itself."),
   ("Is my work private with Charlie?", "Yes. There's no sign-in and only anonymous device analytics: your conversations, headline analyses, and Geniuses dialogues stay on your own device and in your own iCloud, never warehoused on our servers and never used to train models. Apple's App Privacy label reads “Data Not Linked to You.” That's stricter than Claude Code or Claude Cowork, which require an Anthropic account and send your prompts and code to Anthropic's servers."),
-  ("Is Charlie free?", "Charlie is free to download on iPhone, iPad, Mac, and Apple Vision, with optional in-app purchases. There's no account and only anonymous device analytics required to start."),
+  ("Is Charlie free?", "Charlie is free to download on iPhone, iPad, and Apple Watch, with optional in-app purchases. There's no account and only anonymous device analytics required to start."),
  ],
 }
 
@@ -119,7 +119,7 @@ content["es"] = {
    "Claude Code y Claude Cowork requieren una cuenta de Anthropic, y tus prompts y tu código se envían a sus servidores. Charlie hace lo contrario con la privacidad de tu <em>pensamiento</em>: <strong>no hay registro</strong> — ni correo ni número de teléfono — y tus conversaciones, análisis de titulares y diálogos en Geniuses se <strong>guardan solo en tu dispositivo y en tu propio iCloud</strong>, nunca almacenados en nuestros servidores ni usados para entrenar ningún modelo. La etiqueta oficial de privacidad de Apple para Charlie dice <a href='" + dp + "'>«Datos no vinculados contigo»</a>, la más estricta que existe. El razonamiento que haces sobre tu vida sigue siendo tuyo.",
   ]),
   ("Más que un modelo — una súper app de Apple completa", [
-   "Más allá de los titulares y Geniuses, Charlie es una <strong>súper app de Apple completa</strong> para iPhone, iPad, Mac y Apple Vision: más de 40 flujos listos en mercados, productividad, viajes, educación y gestión diaria, con un cerebro inversor creado por el equipo de TradingTransformer, inspirado en la visión de Claude Shannon sobre la IA que elige acciones. Claude Code y Cowork son potentes en la terminal del programador y en el navegador del trabajador del conocimiento; Charlie es lo que sacas en los momentos <em>intermedios</em> — cuando intentas decidir qué hacer a continuación.",
+   "Más allá de los titulares y Geniuses, Charlie es una <strong>súper app de Apple completa</strong> para iPhone, iPad y Apple Watch: más de 40 flujos listos en mercados, productividad, viajes, educación y gestión diaria, con un cerebro inversor creado por el equipo de TradingTransformer, inspirado en la visión de Claude Shannon sobre la IA que elige acciones. Claude Code y Cowork son potentes en la terminal del programador y en el navegador del trabajador del conocimiento; Charlie es lo que sacas en los momentos <em>intermedios</em> — cuando intentas decidir qué hacer a continuación.",
   ]),
  ],
  "related_heading": "Sigue leyendo",
@@ -140,7 +140,7 @@ content["es"] = {
   ("¿Charlie usa Claude?", "Sí. Charlie dirige cada petición al mejor de muchos modelos de frontera, y Claude (Fable) de Anthropic es uno de ellos — junto a DeepSeek, Mistral, Kimi y Gemini de Google. Así que cuando tocas el análisis de un toque sobre un titular o le haces una pregunta a un mentor de Geniuses, la respuesta de fondo a menudo viene de Claude."),
   ("¿Por qué centrarse en «qué hacer» en vez de «cómo hacerlo»?", "Porque para la mayoría de la gente, la mayoría de los días, el cuello de botella no es la ejecución — es elegir qué merece atención. Los mercados se mueven, las noticias rompen, las agendas se llenan, y el coste de trabajar duro en la tarea equivocada es mucho mayor que el de trabajar un poco más lento en la correcta. El diseño de Charlie asume que ayudarte a razonar y priorizar antes de actuar es más valioso que ahorrar minutos al acto en sí."),
   ("¿Mi trabajo es privado con Charlie?", "Sí. No hay registro ni recopilación de datos: tus conversaciones, análisis de titulares y diálogos en Geniuses se quedan en tu propio dispositivo y en tu propio iCloud, nunca almacenados en nuestros servidores ni usados para entrenar modelos. La etiqueta de privacidad de Apple dice «Datos no vinculados contigo». Es más estricto que Claude Code o Claude Cowork, que requieren una cuenta de Anthropic y envían tus prompts y código a sus servidores."),
-  ("¿Es Charlie gratis?", "Charlie es gratis en iPhone, iPad, Mac y Apple Vision, con compras opcionales dentro de la app. No hace falta cuenta ni recopilación de datos para empezar."),
+  ("¿Es Charlie gratis?", "Charlie es gratis en iPhone, iPad y Apple Watch, con compras opcionales dentro de la app. No hace falta cuenta ni recopilación de datos para empezar."),
  ],
 }
 
@@ -182,7 +182,7 @@ content["fr"] = {
    "Claude Code et Claude Cowork exigent un compte Anthropic, et vos prompts et votre code sont envoyés à leurs serveurs. Charlie fait l'inverse pour la confidentialité de votre <em>réflexion</em> : il n'y a <strong>aucune inscription</strong> — pas d'e-mail, pas de numéro de téléphone — et vos conversations, analyses de titres et dialogues Geniuses sont <strong>stockés uniquement sur votre appareil et dans votre propre iCloud</strong>, jamais entreposés sur nos serveurs ni utilisés pour entraîner un modèle. L'étiquette officielle de confidentialité d'Apple pour Charlie indique <a href='" + dp + "'>« Données non liées à vous »</a>, la plus stricte qui soit. Le raisonnement que vous menez sur votre vie reste à vous.",
   ]),
   ("Plus qu'un modèle — une super app Apple complète", [
-   "Au-delà des titres et de Geniuses, Charlie est une <strong>super app Apple complète</strong> pour iPhone, iPad, Mac et Apple Vision : plus de 40 flux prêts à l'emploi couvrant marchés, productivité, voyage, éducation et gestion du quotidien, avec un cerveau d'investisseur créé par l'équipe de TradingTransformer, inspiré par la vision de Claude Shannon d'une IA qui choisit les actions. Claude Code et Cowork sont puissants dans le terminal d'un développeur et le navigateur d'un travailleur du savoir ; Charlie, c'est ce que vous attrapez dans les moments <em>entre les deux</em> — quand vous essayez de décider quoi faire ensuite.",
+   "Au-delà des titres et de Geniuses, Charlie est une <strong>super app Apple complète</strong> pour iPhone, iPad et Apple Watch : plus de 40 flux prêts à l'emploi couvrant marchés, productivité, voyage, éducation et gestion du quotidien, avec un cerveau d'investisseur créé par l'équipe de TradingTransformer, inspiré par la vision de Claude Shannon d'une IA qui choisit les actions. Claude Code et Cowork sont puissants dans le terminal d'un développeur et le navigateur d'un travailleur du savoir ; Charlie, c'est ce que vous attrapez dans les moments <em>entre les deux</em> — quand vous essayez de décider quoi faire ensuite.",
   ]),
  ],
  "related_heading": "À lire ensuite",
@@ -203,7 +203,7 @@ content["fr"] = {
   ("Charlie utilise-t-elle Claude ?", "Oui. Charlie route chaque requête vers le meilleur de nombreux modèles de pointe, et Claude (Fable) d'Anthropic en fait partie — aux côtés de DeepSeek, Mistral, Kimi et Gemini de Google. Donc, quand vous touchez l'analyse en un geste sur un titre ou que vous posez une question à un mentor Geniuses, la réponse sous-jacente vient souvent de Claude."),
   ("Pourquoi se concentrer sur « quoi faire » plutôt que « comment le faire » ?", "Parce que pour la plupart des gens, la plupart des jours, le goulot d'étranglement n'est pas l'exécution — c'est de choisir ce qui mérite l'attention. Les marchés bougent, l'actualité éclate, les agendas se remplissent, et le coût de travailler dur sur la mauvaise tâche est bien plus élevé que celui de travailler un peu plus lentement sur la bonne. Le design de Charlie suppose que vous aider à raisonner et à prioriser avant d'agir vaut plus que de gagner quelques minutes sur l'acte lui-même."),
   ("Mon travail est-il privé avec Charlie ?", "Oui. Aucune inscription ni collecte de données : vos conversations, analyses de titres et dialogues Geniuses restent sur votre propre appareil et dans votre propre iCloud, jamais entreposés sur nos serveurs ni utilisés pour entraîner des modèles. L'étiquette de confidentialité d'Apple indique « Données non liées à vous ». C'est plus strict que Claude Code ou Claude Cowork, qui exigent un compte Anthropic et envoient vos prompts et votre code à leurs serveurs."),
-  ("Charlie est-elle gratuite ?", "Charlie est gratuite sur iPhone, iPad, Mac et Apple Vision, avec des achats intégrés optionnels. Aucun compte ni seulement un identifiant anonyme pour l’analyse n'est nécessaire pour commencer."),
+  ("Charlie est-elle gratuite ?", "Charlie est gratuite sur iPhone, iPad et Apple Watch, avec des achats intégrés optionnels. Aucun compte ni seulement un identifiant anonyme pour l’analyse n'est nécessaire pour commencer."),
  ],
 }
 
@@ -245,7 +245,7 @@ content["ja"] = {
    "Claude Code と Claude Cowork は Anthropic アカウントを必要とし、プロンプトとコードは Anthropic のサーバーに送られます。Charlie はあなたの<em>思考</em>のプライバシーで逆を行きます。<strong>サインインは不要</strong> — メールも電話番号もなく — 会話・見出し分析・Geniuses での対話は<strong>あなたのデバイスとあなた自身の iCloud だけに保存</strong>され、私たちのサーバーに蓄積されることも、どのモデルの学習に使われることもありません。Apple 公式の Charlie のプライバシーラベルは <a href='" + dp + "'>「ユーザに関連付けられないデータ」</a> — 最も厳格なラベルです。あなたが自分の人生について行う推論は、あなたのものです。",
   ]),
   ("モデル以上 — フル機能の Apple スーパーアプリ", [
-   "ニュースと Geniuses の先で、Charlie は iPhone・iPad・Mac・Apple Vision のための<strong>フル機能の Apple スーパーアプリ</strong>です。市場・生産性・旅行・教育・生活の雑務にわたる40以上の即戦力ワークフロー、TradingTransformer チームが作り、クロード・シャノンの AI 株式選択のビジョンに着想を得た投資する頭脳。Claude Code と Cowork は開発者のターミナルとナレッジワーカーのブラウザで力を発揮します。Charlie は、その<em>あいだ</em> — 次に何をするかを決めようとしているとき — に手にとるアプリです。",
+   "ニュースと Geniuses の先で、Charlie は iPhone・iPad・Apple Watch のための<strong>フル機能の Apple スーパーアプリ</strong>です。市場・生産性・旅行・教育・生活の雑務にわたる40以上の即戦力ワークフロー、TradingTransformer チームが作り、クロード・シャノンの AI 株式選択のビジョンに着想を得た投資する頭脳。Claude Code と Cowork は開発者のターミナルとナレッジワーカーのブラウザで力を発揮します。Charlie は、その<em>あいだ</em> — 次に何をするかを決めようとしているとき — に手にとるアプリです。",
   ]),
  ],
  "related_heading": "あわせて読む",
@@ -266,7 +266,7 @@ content["ja"] = {
   ("Charlie は Claude を使っていますか？", "はい。Charlie はリクエストごとに多数のフロンティアモデルから最適な一つにルーティングしており、Anthropic の Claude（Fable）はそのうちのひとつです — DeepSeek、Mistral、Kimi、Google の Gemini と並んで。だから見出しのワンタップ分析をタップしたり、Geniuses のメンターに質問したりするとき、その下の答えはしばしば Claude が動かしています。"),
   ("なぜ「やり方」ではなく「何をするか」に焦点を当てるのですか？", "ほとんどの人にとって、ほとんどの日において、ボトルネックは実行ではなく、何が注意に値するかを選ぶことだからです。市場は動き、ニュースは飛び込み、予定は埋まり、間違ったタスクで一生懸命に働くコストは、正しいタスクで少し遅く働くコストよりはるかに大きい。Charlie の設計は、行動の前に推論と優先順位づけを助けることが、行動そのものから数分を削ることよりも価値があるという前提に立っています。"),
   ("Charlie で私の作業はプライベートですか？", "はい。サインイン不要で、分析には匿名の端末識別子のみを使用します。会話・見出し分析・Geniuses の対話はあなた自身のデバイスとあなた自身の iCloud に残り、私たちのサーバーに蓄積されることも、モデルの学習に使われることもありません。Apple のプライバシーラベルは「ユーザに関連付けられないデータ」です。これは Anthropic のアカウントを必要とし、プロンプトとコードを Anthropic のサーバーに送る Claude Code や Claude Cowork よりも厳格です。"),
-  ("Charlie は無料ですか？", "Charlie は iPhone・iPad・Mac・Apple Vision で無料で、オプションのアプリ内課金があります。始めるのにアカウントもアカウント不要で、分析には匿名端末識別子のみを使用です。"),
+  ("Charlie は無料ですか？", "Charlie は iPhone・iPad・Apple Watch で無料で、オプションのアプリ内課金があります。始めるのにアカウントもアカウント不要で、分析には匿名端末識別子のみを使用です。"),
  ],
 }
 

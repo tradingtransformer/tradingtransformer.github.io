@@ -33,7 +33,7 @@ content[""] = {
   ("Data collection", "<span class='yes'>Limited</span> — anonymous device identifier for analytics; Apple: “Data Not Linked to You”", "Collects account, usage, and conversation data"),
   ("AI models", "<span class='yes'>Many frontier models</span> — Claude's Fable, DeepSeek, Mistral, Kimi, Gemini — the best picked per task", "OpenAI's own GPT models only"),
   ("History's wisest minds", "<span class='yes'>Yes</span> — Geniuses: AI versions of Charlie Munger, Steve Jobs, Einstein, Marcus Aurelius and others — 70 minds in total, grounded in how they actually reasoned", "A single general-purpose assistant"),
-  ("Beyond chat", "A full Apple super app — live headlines with one-tap analysis, markets, productivity, travel, education &amp; 40+ workflows, on iPhone, iPad, Mac &amp; Vision", "Chat plus built-in tools"),
+  ("Beyond chat", "A full Apple super app — live headlines with one-tap analysis, markets, productivity, travel, education &amp; 40+ workflows, on iPhone, iPad &amp; Apple Watch", "Chat plus built-in tools"),
   ("Business model", "Serves only you — never monetizes your attention or data; 50% of app profits pledged to education", "Subscription and a free tier, plus a growing agent &amp; enterprise business"),
   ("Price", "<span class='yes'>Free</span> to download (optional in-app purchases)", "Free tier; paid plans for more"),
  ],
@@ -47,7 +47,7 @@ content[""] = {
    "ChatGPT can only ever be as good as OpenAI's own GPT models. Charlie isn't tied to a single provider: it routes each request to the best of <strong>many frontier models</strong> — Anthropic's Claude (Fable), DeepSeek, Mistral, Kimi, and Google's Gemini among them — so the thinking behind each answer is the strongest available for that task, not whatever one lab shipped last.",
   ]),
   ("More than a chatbox: a native Apple super app", [
-   "ChatGPT is, at heart, a chat window. Charlie is a <strong>full Apple super app</strong> built for iPhone, iPad, Mac, and Apple Vision: live global headlines with one-tap analysis, 40+ ready-made workflows across markets, productivity, travel, education, and life admin, and an investing brain built by the team behind TradingTransformer, inspired by Claude Shannon's vision of AI stock-picking. Its <strong>Geniuses</strong> tab lets you bring real questions to AI versions of history's wisest minds — Charlie Munger, Steve Jobs, Marcus Aurelius, and others — 70 minds in total — grounded in how they actually reasoned.",
+   "ChatGPT is, at heart, a chat window. Charlie is a <strong>full Apple super app</strong> built for iPhone, iPad, and Apple Watch: live global headlines with one-tap analysis, 40+ ready-made workflows across markets, productivity, travel, education, and life admin, and an investing brain built by the team behind TradingTransformer, inspired by Claude Shannon's vision of AI stock-picking. Its <strong>Geniuses</strong> tab lets you bring real questions to AI versions of history's wisest minds — Charlie Munger, Steve Jobs, Marcus Aurelius, and others — 70 minds in total — grounded in how they actually reasoned.",
    "It's part of the same shift toward proactive, autonomous AI agents that products like Manus point to — but kept private, on your own device, and woven into the apps you already use.",
   ]),
  ],
@@ -66,7 +66,7 @@ content[""] = {
   ("Does Charlie need a login like ChatGPT?", "No. There's no sign-in — no email, no phone number, no account at all. You can download Charlie and start immediately, and nothing ties what you ask to who you are."),
   ("Which AI models does Charlie use vs ChatGPT?", "ChatGPT uses OpenAI's own GPT models. Charlie isn't locked to one provider — it routes each request to the best of many frontier models, including Anthropic's Claude (Fable), DeepSeek, Mistral, Kimi, and Google's Gemini."),
   ("Does Charlie train on my conversations?", "No. Your conversations are stored only on your device and in your own iCloud — never warehoused on our servers and never used to train models. When Charlie calls frontier models through their APIs, your content isn't stored or used to train them either."),
-  ("Is Charlie free?", "Charlie is free to download on iPhone, iPad, Mac, and Apple Vision, with optional in-app purchases. There's no account and only anonymous device analytics required to start."),
+  ("Is Charlie free?", "Charlie is free to download on iPhone, iPad, and Apple Watch, with optional in-app purchases. There's no account and only anonymous device analytics required to start."),
  ],
 }
 
@@ -89,7 +89,7 @@ content["es"] = {
   ("Recopilación de datos", "<span class='yes'>Limitada</span> — identificador anónimo para análisis; Apple: «Datos no vinculados contigo»", "Recopila datos de cuenta, uso y conversaciones"),
   ("Modelos de IA", "<span class='yes'>Muchos modelos de frontera</span> — Claude Fable, DeepSeek, Mistral, Kimi, Gemini — el mejor para cada tarea", "Solo los modelos GPT propios de OpenAI"),
   ("Las mentes más sabias de la historia", "<span class='yes'>Sí</span> — Geniuses: versiones de IA de Charlie Munger, Steve Jobs, Einstein, Marco Aurelio y otras — 70 mentes en total, basadas en cómo razonaban de verdad", "Un único asistente de uso general"),
-  ("Más allá del chat", "Una súper app de Apple completa — titulares en directo con análisis de un toque, mercados, productividad, viajes, educación y más de 40 flujos de trabajo, en iPhone, iPad, Mac y Vision", "Chat más herramientas integradas"),
+  ("Más allá del chat", "Una súper app de Apple completa — titulares en directo con análisis de un toque, mercados, productividad, viajes, educación y más de 40 flujos de trabajo, en iPhone, iPad y Apple Watch", "Chat más herramientas integradas"),
   ("Modelo de negocio", "Te sirve solo a ti — nunca monetiza tu atención ni tus datos; el 50% de los beneficios se destina a educación", "Suscripción y un nivel gratuito, además de un creciente negocio de agentes y empresas"),
   ("Precio", "<span class='yes'>Gratis</span> (compras opcionales dentro de la app)", "Nivel gratuito; planes de pago para más"),
  ],
@@ -103,7 +103,7 @@ content["es"] = {
    "ChatGPT solo puede ser tan bueno como los propios modelos GPT de OpenAI. Charlie no está atado a un único proveedor: dirige cada petición al mejor de <strong>muchos modelos de frontera</strong> — Claude (Fable) de Anthropic, DeepSeek, Mistral, Kimi y Gemini de Google entre ellos — para que el razonamiento detrás de cada respuesta sea el más fuerte disponible para esa tarea, no lo último que lanzó un solo laboratorio.",
   ]),
   ("Más que un chat: una súper app nativa de Apple", [
-   "ChatGPT es, en esencia, una ventana de chat. Charlie es una <strong>súper app de Apple completa</strong> para iPhone, iPad, Mac y Apple Vision: titulares globales en directo con análisis de un toque, más de 40 flujos de trabajo listos que abarcan mercados, productividad, viajes, educación y gestión diaria, y un cerebro inversor creado por el equipo de TradingTransformer, inspirado en la visión de Claude Shannon sobre la IA que elige acciones. Su pestaña <strong>Geniuses</strong> te deja llevar preguntas reales a versiones de IA de las mentes más sabias de la historia — Charlie Munger, Steve Jobs, Marco Aurelio y otras — 70 mentes en total — basadas en cómo razonaban de verdad.",
+   "ChatGPT es, en esencia, una ventana de chat. Charlie es una <strong>súper app de Apple completa</strong> para iPhone, iPad y Apple Watch: titulares globales en directo con análisis de un toque, más de 40 flujos de trabajo listos que abarcan mercados, productividad, viajes, educación y gestión diaria, y un cerebro inversor creado por el equipo de TradingTransformer, inspirado en la visión de Claude Shannon sobre la IA que elige acciones. Su pestaña <strong>Geniuses</strong> te deja llevar preguntas reales a versiones de IA de las mentes más sabias de la historia — Charlie Munger, Steve Jobs, Marco Aurelio y otras — 70 mentes en total — basadas en cómo razonaban de verdad.",
    "Forma parte del mismo giro hacia agentes de IA proactivos y autónomos que apuntan productos como Manus — pero mantenido en privado, en tu propio dispositivo, e integrado en las apps que ya usas.",
   ]),
  ],
@@ -122,7 +122,7 @@ content["es"] = {
   ("¿Charlie necesita iniciar sesión como ChatGPT?", "No. No hay registro — ni correo, ni número de teléfono, ni cuenta alguna. Puedes descargar Charlie y empezar de inmediato, y nada vincula lo que preguntas con quién eres."),
   ("¿Qué modelos de IA usa Charlie frente a ChatGPT?", "ChatGPT usa los propios modelos GPT de OpenAI. Charlie no está atado a un único proveedor — dirige cada petición al mejor de muchos modelos de frontera, incluidos Claude (Fable) de Anthropic, DeepSeek, Mistral, Kimi y Gemini de Google."),
   ("¿Charlie entrena con mis conversaciones?", "No. Tus conversaciones se guardan solo en tu dispositivo y en tu propio iCloud — nunca almacenadas en nuestros servidores ni usadas para entrenar modelos. Cuando Charlie llama a modelos de frontera por sus API, tu contenido tampoco se almacena ni se usa para entrenarlos."),
-  ("¿Es Charlie gratis?", "Charlie es gratis en iPhone, iPad, Mac y Apple Vision, con compras opcionales dentro de la app. No hace falta cuenta ni recopilación de datos para empezar."),
+  ("¿Es Charlie gratis?", "Charlie es gratis en iPhone, iPad y Apple Watch, con compras opcionales dentro de la app. No hace falta cuenta ni recopilación de datos para empezar."),
  ],
 }
 
@@ -145,7 +145,7 @@ content["fr"] = {
   ("Collecte de données", "<span class='yes'>Limitée</span> — identifiant anonyme pour l’analyse ; Apple : « Données non liées à vous »", "Collecte des données de compte, d'usage et de conversation"),
   ("Modèles d'IA", "<span class='yes'>De nombreux modèles de pointe</span> — Claude Fable, DeepSeek, Mistral, Kimi, Gemini — le meilleur pour chaque tâche", "Uniquement les modèles GPT maison d'OpenAI"),
   ("Les plus grands esprits de l'histoire", "<span class='yes'>Oui</span> — Geniuses : des versions IA de Charlie Munger, Steve Jobs, Einstein, Marc Aurèle et d’autres — 70 esprits au total, ancrées dans leur vraie façon de raisonner", "Un unique assistant généraliste"),
-  ("Au-delà du chat", "Une super app Apple complète — actualité en direct avec analyse en un geste, marchés, productivité, voyage, éducation et plus de 40 flux de travail, sur iPhone, iPad, Mac et Vision", "Chat et outils intégrés"),
+  ("Au-delà du chat", "Une super app Apple complète — actualité en direct avec analyse en un geste, marchés, productivité, voyage, éducation et plus de 40 flux de travail, sur iPhone, iPad et Apple Watch", "Chat et outils intégrés"),
   ("Modèle économique", "Ne sert que vous — ne monétise jamais votre attention ni vos données ; 50 % des profits promis à l'éducation", "Abonnement et offre gratuite, plus un business croissant d'agents et d'entreprises"),
   ("Prix", "<span class='yes'>Gratuit</span> (achats intégrés optionnels)", "Offre gratuite ; forfaits payants pour plus"),
  ],
@@ -159,7 +159,7 @@ content["fr"] = {
    "ChatGPT ne peut jamais être meilleur que les propres modèles GPT d'OpenAI. Charlie n'est pas lié à un seul fournisseur : il route chaque requête vers le meilleur de <strong>nombreux modèles de pointe</strong> — Claude (Fable) d'Anthropic, DeepSeek, Mistral, Kimi et Gemini de Google notamment — pour que le raisonnement derrière chaque réponse soit le plus solide disponible pour cette tâche, et non ce qu'un seul laboratoire a livré en dernier.",
   ]),
   ("Plus qu'un chat : une super app Apple native", [
-   "ChatGPT est, au fond, une fenêtre de chat. Charlie est une <strong>super app Apple complète</strong> pour iPhone, iPad, Mac et Apple Vision : actualité mondiale en direct avec analyse en un geste, plus de 40 flux de travail prêts à l'emploi couvrant marchés, productivité, voyage, éducation et gestion du quotidien, et un cerveau d'investisseur créé par l'équipe de TradingTransformer, inspiré par la vision de Claude Shannon d'une IA qui choisit les actions. Son onglet <strong>Geniuses</strong> vous laisse apporter de vraies questions à des versions IA des plus grands esprits de l'histoire — Charlie Munger, Steve Jobs, Marc Aurèle et d’autres — 70 esprits au total — ancrées dans leur vraie façon de raisonner.",
+   "ChatGPT est, au fond, une fenêtre de chat. Charlie est une <strong>super app Apple complète</strong> pour iPhone, iPad et Apple Watch : actualité mondiale en direct avec analyse en un geste, plus de 40 flux de travail prêts à l'emploi couvrant marchés, productivité, voyage, éducation et gestion du quotidien, et un cerveau d'investisseur créé par l'équipe de TradingTransformer, inspiré par la vision de Claude Shannon d'une IA qui choisit les actions. Son onglet <strong>Geniuses</strong> vous laisse apporter de vraies questions à des versions IA des plus grands esprits de l'histoire — Charlie Munger, Steve Jobs, Marc Aurèle et d’autres — 70 esprits au total — ancrées dans leur vraie façon de raisonner.",
    "Cela s'inscrit dans le même tournant vers des agents IA proactifs et autonomes que pointent des produits comme Manus — mais en restant privé, sur votre propre appareil, et intégré aux apps que vous utilisez déjà.",
   ]),
  ],
@@ -178,7 +178,7 @@ content["fr"] = {
   ("Charlie nécessite-t-elle une connexion comme ChatGPT ?", "Non. Il n'y a aucune inscription — pas d'e-mail, pas de numéro de téléphone, aucun compte. Vous pouvez télécharger Charlie et commencer immédiatement, et rien ne relie ce que vous demandez à qui vous êtes."),
   ("Quels modèles d'IA Charlie utilise-t-elle face à ChatGPT ?", "ChatGPT utilise les propres modèles GPT d'OpenAI. Charlie n'est pas lié à un seul fournisseur — il route chaque requête vers le meilleur de nombreux modèles de pointe, dont Claude (Fable) d'Anthropic, DeepSeek, Mistral, Kimi et Gemini de Google."),
   ("Charlie s'entraîne-t-elle sur mes conversations ?", "Non. Vos conversations sont stockées uniquement sur votre appareil et dans votre propre iCloud — jamais entreposées sur nos serveurs ni utilisées pour entraîner des modèles. Quand Charlie appelle des modèles de pointe via leurs API, votre contenu n'est pas non plus stocké ni utilisé pour les entraîner."),
-  ("Charlie est-elle gratuite ?", "Charlie est gratuite sur iPhone, iPad, Mac et Apple Vision, avec des achats intégrés optionnels. Aucun compte ni seulement un identifiant anonyme pour l’analyse n'est nécessaire pour commencer."),
+  ("Charlie est-elle gratuite ?", "Charlie est gratuite sur iPhone, iPad et Apple Watch, avec des achats intégrés optionnels. Aucun compte ni seulement un identifiant anonyme pour l’analyse n'est nécessaire pour commencer."),
  ],
 }
 
@@ -201,7 +201,7 @@ content["ja"] = {
   ("データ収集", "<span class='yes'>限定的</span> — 分析用の匿名端末識別子のみ。Apple：「ユーザに関連付けられないデータ」", "アカウント・利用状況・会話のデータを収集"),
   ("AIモデル", "<span class='yes'>多数のフロンティアモデル</span> — Claude Fable、DeepSeek、Mistral、Kimi、Gemini — タスクごとに最適なものを選択", "OpenAI 独自の GPT モデルのみ"),
   ("歴史上の賢人", "<span class='yes'>あり</span> — Geniuses：チャーリー・マンガー、スティーブ・ジョブズ、アインシュタイン、マルクス・アウレリウスなど70人のAI版。実際の考え方に基づく", "単一の汎用アシスタント"),
-  ("チャットの先", "フル機能の Apple スーパーアプリ — ワンタップ分析つきライブニュース、市場、生産性、旅行、教育、40以上のワークフロー。iPhone・iPad・Mac・Vision 対応", "チャットと内蔵ツール"),
+  ("チャットの先", "フル機能の Apple スーパーアプリ — ワンタップ分析つきライブニュース、市場、生産性、旅行、教育、40以上のワークフロー。iPhone・iPad・Apple Watch 対応", "チャットと内蔵ツール"),
   ("ビジネスモデル", "あなただけに仕える — 注意もデータも収益化しません。利益の50%を教育に寄付", "サブスクと無料プラン、さらに拡大するエージェント・法人事業"),
   ("価格", "<span class='yes'>無料</span>（オプションのアプリ内課金あり）", "無料プラン。さらに使うには有料プラン"),
  ],
@@ -215,7 +215,7 @@ content["ja"] = {
    "ChatGPT は、OpenAI 自身の GPT モデルの良さ以上にはなれません。Charlie は単一のプロバイダーに縛られません。各リクエストを<strong>多数のフロンティアモデル</strong> — Anthropic の Claude（Fable）、DeepSeek、Mistral、Kimi、Google の Gemini など — の中で最適なものへ振り分けるため、各回答の背後にある思考は、ある研究所が最後に出したものではなく、そのタスクに対して利用できる最も強いものです。",
   ]),
   ("チャット画面以上：ネイティブな Apple スーパーアプリ", [
-   "ChatGPT は本質的にチャット画面です。Charlie は iPhone・iPad・Mac・Apple Vision のための<strong>フル機能の Apple スーパーアプリ</strong>です。ワンタップ分析つきのライブ世界ニュース、市場・生産性・旅行・教育・生活の雑務にわたる40以上の即戦力ワークフロー、そして TradingTransformer チームが作り、クロード・シャノンのAI株式選択のビジョンに着想を得た投資する頭脳。<strong>Geniuses</strong> タブでは、本当の問いを歴史上の賢人のAI版 — チャーリー・マンガー、スティーブ・ジョブズ、マルクス・アウレリウスなど70人 — に持ち込めます。いずれも実際の考え方に基づいています。",
+   "ChatGPT は本質的にチャット画面です。Charlie は iPhone・iPad・Apple Watch のための<strong>フル機能の Apple スーパーアプリ</strong>です。ワンタップ分析つきのライブ世界ニュース、市場・生産性・旅行・教育・生活の雑務にわたる40以上の即戦力ワークフロー、そして TradingTransformer チームが作り、クロード・シャノンのAI株式選択のビジョンに着想を得た投資する頭脳。<strong>Geniuses</strong> タブでは、本当の問いを歴史上の賢人のAI版 — チャーリー・マンガー、スティーブ・ジョブズ、マルクス・アウレリウスなど70人 — に持ち込めます。いずれも実際の考え方に基づいています。",
    "これは Manus のような製品が示す、能動的で自律的なAIエージェントへの同じ流れの一部です — ただしプライベートに、あなた自身のデバイスで、すでに使っているアプリに織り込まれています。",
   ]),
  ],
@@ -234,7 +234,7 @@ content["ja"] = {
   ("Charlie は ChatGPT のようにログインが必要ですか？", "いいえ。サインインはありません — メールも電話番号も、アカウントも一切不要です。Charlie をダウンロードしてすぐに始められ、あなたの尋ねることとあなたの身元を結び付けるものは何もありません。"),
   ("Charlie は ChatGPT と比べてどのAIモデルを使いますか？", "ChatGPT は OpenAI 自身の GPT モデルを使います。Charlie は単一のプロバイダーに縛られず、各リクエストを多数のフロンティアモデル — Anthropic の Claude（Fable）、DeepSeek、Mistral、Kimi、Google の Gemini を含む — の中で最適なものへ振り分けます。"),
   ("Charlie は私の会話で学習しますか？", "いいえ。あなたの会話はあなたのデバイスとあなた自身の iCloud だけに保存され、私たちのサーバーに蓄積されることも、モデルの学習に使われることもありません。Charlie が API 経由でフロンティアモデルを呼び出すときも、あなたのコンテンツは保存も学習利用もされません。"),
-  ("Charlie は無料ですか？", "Charlie は iPhone・iPad・Mac・Apple Vision で無料で、オプションのアプリ内課金があります。始めるのにアカウントもアカウント不要で、分析には匿名端末識別子のみを使用です。"),
+  ("Charlie は無料ですか？", "Charlie は iPhone・iPad・Apple Watch で無料で、オプションのアプリ内課金があります。始めるのにアカウントもアカウント不要で、分析には匿名端末識別子のみを使用です。"),
  ],
 }
 

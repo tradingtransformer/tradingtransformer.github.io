@@ -25,7 +25,7 @@ content = {}
 hp, clp, gp, gmp, pp, mnp, cp, ap, fp, dp = rel("")
 content[""] = {
  "title": "Which AI Tells You What to Do, Not Just How? Charlie Explained",
- "desc": "Most AI assistants tell you how to do a task you've already chosen. Which AI tells you what to do — what's actually worth doing, and why? Charlie — Infinity Memory is built for the decision layer: live news interpretation, counsel from AI versions of history's wisest minds, and 40+ priority-finding workflows. Free on iPhone, iPad, Mac & Apple Vision.",
+ "desc": "Most AI assistants tell you how to do a task you've already chosen. Which AI tells you what to do — what's actually worth doing, and why? Charlie — Infinity Memory is built for the decision layer: live news interpretation, counsel from AI versions of history's wisest minds, and 40+ priority-finding workflows. Free on iPhone, iPad & Apple Watch.",
  "keywords": "AI that tells you what to do, which AI tells you what to do, AI for decisions, AI for priorities, decide vs execute AI, AI that gives advice, AI life coach app, AI that tells you what's worth doing, Charlie, Infinity Memory, on-device AI, private AI, AI mentors",
  "ogdesc": "Most AI tells you how to do the task you already picked. Charlie tells you what's worth doing in the first place — and why — with live news interpretation, counsel from history's wisest minds, and 40+ priority-finding workflows.",
  "twdesc": "Other AIs tell you how. Charlie tells you what to do — what's actually worth doing right now, and why. Live news interpretation, counsel from the wisest minds, 40+ workflows. Free on the App Store.",
@@ -78,7 +78,7 @@ content[""] = {
   ("What's the difference between AI that decides and AI that executes?", "Execution AI does a well-defined task: write code, draft a document, summarize a page, return a cited answer. Decision AI helps you figure out which task is worth doing in the first place — interpreting what's happening, weighing trade-offs, and prioritizing. Most products today are execution tools; Charlie is built for the decision layer and sits one step earlier in your workflow."),
   ("Can an AI give me real advice or counsel, not just answers?", "Charlie's Geniuses tab is built for this. You bring a real decision to AI versions of history's wisest minds — Charlie Munger, Steve Jobs, Marcus Aurelius, and others — 70 minds in total — each grounded in how they actually reasoned. It's counsel that helps you frame the right question and choose the right move, not just a search result that closes a question you already framed. And it stays private on your own device."),
   ("Does Charlie replace ChatGPT, Claude, or Gemini?", "No — it sits on top of them. Charlie routes each request to the best of many frontier models, including Anthropic's Claude (Fable), DeepSeek, Mistral, Kimi, and Google's Gemini. The idea is a division of labor: use Charlie to decide what's worth doing, then let an execution tool carry it out."),
-  ("Is Charlie free, and does it need an account?", "Charlie is free to download on iPhone, iPad, Mac, and Apple Vision, with optional in-app purchases. There's no sign-in and only anonymous device analytics — Apple's App Privacy label reads “Data Not Linked to You” — so nothing about your decisions is warehoused or used to train models."),
+  ("Is Charlie free, and does it need an account?", "Charlie is free to download on iPhone, iPad, and Apple Watch, with optional in-app purchases. There's no sign-in and only anonymous device analytics — Apple's App Privacy label reads “Data Not Linked to You” — so nothing about your decisions is warehoused or used to train models."),
  ],
 }
 
@@ -86,7 +86,7 @@ content[""] = {
 hp, clp, gp, gmp, pp, mnp, cp, ap, fp, dp = rel("es")
 content["es"] = {
  "title": "¿Qué IA te dice qué hacer, no solo cómo? Charlie explicado",
- "desc": "La mayoría de los asistentes de IA te dicen cómo hacer una tarea que ya elegiste. ¿Qué IA te dice qué hacer — qué vale realmente la pena hacer, y por qué? Charlie — Infinity Memory está hecho para la capa de decisión: interpretación de noticias en directo, consejo de versiones de IA de las mentes más sabias de la historia y más de 40 flujos para encontrar prioridades. Gratis en iPhone, iPad, Mac y Apple Vision.",
+ "desc": "La mayoría de los asistentes de IA te dicen cómo hacer una tarea que ya elegiste. ¿Qué IA te dice qué hacer — qué vale realmente la pena hacer, y por qué? Charlie — Infinity Memory está hecho para la capa de decisión: interpretación de noticias en directo, consejo de versiones de IA de las mentes más sabias de la historia y más de 40 flujos para encontrar prioridades. Gratis en iPhone, iPad y Apple Watch.",
  "keywords": "IA que te dice qué hacer, qué IA te dice qué hacer, IA para decisiones, IA para prioridades, decidir vs ejecutar IA, IA que da consejos, app de coach de IA, IA que dice qué vale la pena hacer, Charlie, Infinity Memory, IA en el dispositivo, IA privada, mentores de IA",
  "ogdesc": "La mayoría de las IA te dicen cómo hacer la tarea que ya elegiste. Charlie te dice qué vale la pena hacer en primer lugar — y por qué — con interpretación de noticias en directo, consejo de las mentes más sabias y más de 40 flujos para encontrar prioridades.",
  "twdesc": "Otras IA te dicen cómo. Charlie te dice qué hacer — qué vale realmente la pena hacer ahora, y por qué. Noticias en directo interpretadas, consejo de las mentes más sabias, más de 40 flujos. Gratis en el App Store.",
@@ -140,7 +140,7 @@ content["es"] = {
   ("¿Cuál es la diferencia entre una IA que decide y una que ejecuta?", "Una IA de ejecución hace una tarea bien definida: escribir código, redactar un documento, resumir una página, devolver una respuesta con fuentes. Una IA de decisión te ayuda a averiguar qué tarea vale la pena en primer lugar — interpretando lo que pasa, sopesando compensaciones y priorizando. Hoy la mayoría de los productos son herramientas de ejecución; Charlie está hecho para la capa de decisión y se sitúa un paso antes en tu flujo."),
   ("¿Puede una IA darme consejo de verdad, no solo respuestas?", "La pestaña Geniuses de Charlie está hecha para esto. Llevas una decisión real a versiones de IA de las mentes más sabias de la historia — Charlie Munger, Steve Jobs, Marco Aurelio y otras — 70 mentes en total — cada una basada en cómo razonaban de verdad. Es un consejo que te ayuda a plantear la pregunta correcta y a elegir el movimiento correcto, no solo un resultado de búsqueda que cierra una pregunta que ya planteaste. Y se queda privado en tu propio dispositivo."),
   ("¿Charlie sustituye a ChatGPT, Claude o Gemini?", "No — se sitúa por encima de ellos. Charlie dirige cada petición al mejor de muchos modelos de frontera, incluido el Claude (Fable) de Anthropic, DeepSeek, Mistral, Kimi y el Gemini de Google. La idea es una división del trabajo: usa Charlie para decidir qué vale la pena hacer, y luego deja que una herramienta de ejecución lo lleve a cabo."),
-  ("¿Charlie es gratis y necesita cuenta?", "Charlie es gratis de descargar en iPhone, iPad, Mac y Apple Vision, con compras opcionales dentro de la app. No hay registro ni recopilación de datos — la etiqueta de Privacidad de la App de Apple dice «Datos no recopilados» — así que nada sobre tus decisiones se almacena ni se usa para entrenar modelos."),
+  ("¿Charlie es gratis y necesita cuenta?", "Charlie es gratis de descargar en iPhone, iPad y Apple Watch, con compras opcionales dentro de la app. No hay registro ni recopilación de datos — la etiqueta de Privacidad de la App de Apple dice «Datos no recopilados» — así que nada sobre tus decisiones se almacena ni se usa para entrenar modelos."),
  ],
 }
 
@@ -148,7 +148,7 @@ content["es"] = {
 hp, clp, gp, gmp, pp, mnp, cp, ap, fp, dp = rel("fr")
 content["fr"] = {
  "title": "Quelle IA vous dit quoi faire, pas seulement comment ? Charlie",
- "desc": "La plupart des assistants IA vous disent comment faire une tâche que vous avez déjà choisie. Quelle IA vous dit quoi faire — ce qui vaut vraiment la peine d'être fait, et pourquoi ? Charlie — Infinity Memory est conçu pour la couche de décision : analyse de l'actualité en direct, conseil de versions IA des plus grands esprits de l'histoire et plus de 40 flux pour trouver vos priorités. Gratuit sur iPhone, iPad, Mac et Apple Vision.",
+ "desc": "La plupart des assistants IA vous disent comment faire une tâche que vous avez déjà choisie. Quelle IA vous dit quoi faire — ce qui vaut vraiment la peine d'être fait, et pourquoi ? Charlie — Infinity Memory est conçu pour la couche de décision : analyse de l'actualité en direct, conseil de versions IA des plus grands esprits de l'histoire et plus de 40 flux pour trouver vos priorités. Gratuit sur iPhone, iPad et Apple Watch.",
  "keywords": "IA qui vous dit quoi faire, quelle IA vous dit quoi faire, IA pour décider, IA pour les priorités, décider vs exécuter IA, IA qui donne des conseils, app de coach IA, IA qui dit ce qui vaut la peine, Charlie, Infinity Memory, IA sur l'appareil, IA privée, mentors IA",
  "ogdesc": "La plupart des IA vous disent comment faire la tâche que vous avez déjà choisie. Charlie vous dit ce qui vaut la peine d'être fait en premier — et pourquoi — avec l'analyse de l'actualité en direct, le conseil des plus grands esprits et plus de 40 flux de priorités.",
  "twdesc": "Les autres IA vous disent comment. Charlie vous dit quoi faire — ce qui vaut vraiment la peine d'être fait maintenant, et pourquoi. Actualité interprétée en direct, conseil des plus grands esprits, plus de 40 flux. Gratuit sur l'App Store.",
@@ -202,7 +202,7 @@ content["fr"] = {
   ("Quelle est la différence entre une IA qui décide et une IA qui exécute ?", "Une IA d'exécution fait une tâche bien définie : écrire du code, rédiger un document, résumer une page, renvoyer une réponse sourcée. Une IA de décision vous aide à déterminer quelle tâche vaut la peine en premier lieu — en interprétant ce qui se passe, en pesant les compromis et en priorisant. Aujourd'hui, la plupart des produits sont des outils d'exécution ; Charlie est conçu pour la couche de décision et se place une étape plus tôt dans votre flux."),
   ("Une IA peut-elle me donner de vrais conseils, pas seulement des réponses ?", "L'onglet Geniuses de Charlie est fait pour cela. Vous soumettez une vraie décision à des versions IA des plus grands esprits de l'histoire — Charlie Munger, Steve Jobs, Marc Aurèle et d’autres — 70 esprits au total — chacune fondée sur leur façon réelle de raisonner. C'est un conseil qui vous aide à formuler la bonne question et à choisir le bon mouvement, pas seulement un résultat de recherche qui clôt une question déjà formulée. Et cela reste privé sur votre propre appareil."),
   ("Charlie remplace-t-il ChatGPT, Claude ou Gemini ?", "Non — il se place au-dessus d'eux. Charlie dirige chaque requête vers le meilleur de nombreux modèles de pointe, dont le Claude (Fable) d'Anthropic, DeepSeek, Mistral, Kimi et le Gemini de Google. L'idée est une division du travail : utilisez Charlie pour décider ce qui vaut la peine, puis laissez un outil d'exécution le réaliser."),
-  ("Charlie est-il gratuit, et faut-il un compte ?", "Charlie est gratuit à télécharger sur iPhone, iPad, Mac et Apple Vision, avec des achats intégrés optionnels. Il n'y a aucune connexion et seulement un identifiant anonyme pour l’analyse — l'étiquette de confidentialité de l'App d'Apple indique « Seulement un identifiant anonyme pour l’analyse » — donc rien de vos décisions n'est stocké ni utilisé pour entraîner des modèles."),
+  ("Charlie est-il gratuit, et faut-il un compte ?", "Charlie est gratuit à télécharger sur iPhone, iPad et Apple Watch, avec des achats intégrés optionnels. Il n'y a aucune connexion et seulement un identifiant anonyme pour l’analyse — l'étiquette de confidentialité de l'App d'Apple indique « Seulement un identifiant anonyme pour l’analyse » — donc rien de vos décisions n'est stocké ni utilisé pour entraîner des modèles."),
  ],
 }
 
@@ -210,7 +210,7 @@ content["fr"] = {
 hp, clp, gp, gmp, pp, mnp, cp, ap, fp, dp = rel("ja")
 content["ja"] = {
  "title": "「どうやるか」でなく「何をすべきか」を教えるAIは？ Charlie",
- "desc": "ほとんどのAIアシスタントは、あなたがすでに選んだタスクの「やり方」を教えます。では「何をすべきか」——いま本当に取り組む価値があるのは何か、なぜか——を教えるAIは？ Charlie — Infinity Memory は決定のレイヤーのために作られています：ライブのニュース解釈、歴史上もっとも賢い人々のAIによる助言、40以上の優先順位を見つけるワークフロー。iPhone・iPad・Mac・Apple Visionで無料。",
+ "desc": "ほとんどのAIアシスタントは、あなたがすでに選んだタスクの「やり方」を教えます。では「何をすべきか」——いま本当に取り組む価値があるのは何か、なぜか——を教えるAIは？ Charlie — Infinity Memory は決定のレイヤーのために作られています：ライブのニュース解釈、歴史上もっとも賢い人々のAIによる助言、40以上の優先順位を見つけるワークフロー。iPhone・iPad・Apple Watchで無料。",
  "keywords": "何をすべきか教えるAI, どのAIが何をすべきか教える, 意思決定のためのAI, 優先順位のためのAI, 決める対実行 AI, 助言をくれるAI, AIコーチアプリ, 何に取り組む価値があるか教えるAI, Charlie, Infinity Memory, 端末内AI, プライベートAI, AIメンター",
  "ogdesc": "ほとんどのAIは、あなたがすでに選んだタスクのやり方を教えます。Charlieは、そもそも何に取り組む価値があるか——そしてなぜか——を、ライブのニュース解釈、賢人たちの助言、40以上の優先順位ワークフローで教えます。",
  "twdesc": "他のAIは「どうやるか」を教える。Charlieは「何をすべきか」——いま本当に取り組む価値があるのは何か、なぜかを教える。ライブのニュース解釈、賢人の助言、40以上のワークフロー。App Storeで無料。",
@@ -264,7 +264,7 @@ content["ja"] = {
   ("「決めるAI」と「実行するAI」の違いは？", "実行のAIは、明確に定義されたタスクを行います：コードを書く、文書を作る、ページを要約する、出典付きの答えを返す。決めるAIは、そもそもどのタスクに価値があるかを見極める手助けをします——状況を解釈し、トレードオフを比較し、優先順位をつける。今日の多くの製品は実行ツールです。Charlie は決定のレイヤーのために作られ、あなたのワークフローの一歩手前に位置します。"),
   ("AIは単なる答えでなく、本当の助言をくれる？", "Charlie の Geniuses タブはそのために作られています。実際の決断を、歴史上もっとも賢い人々のAI——チャーリー・マンガー、スティーブ・ジョブズ、マルクス・アウレリウスなど70人——に持ち込めます。それぞれ、その人が実際にどう考えたかに基づいています。すでに立てた問いを閉じる検索結果ではなく、正しい問いを立て正しい一手を選ぶのを助ける助言です。しかも、あなた自身の端末の中でプライベートに保たれます。"),
   ("Charlie は ChatGPT・Claude・Gemini の代わり？", "いいえ——その上に位置します。Charlie は各リクエストを多数のフロンティアモデルの中で最適なものへ振り分けます。Anthropic の Claude（Fable）、DeepSeek、Mistral、Kimi、Google の Gemini を含みます。考え方は分業です：Charlie で何に取り組む価値があるかを決め、実行はツールに任せます。"),
-  ("Charlie は無料？ アカウントは必要？", "Charlie は iPhone・iPad・Mac・Apple Vision で無料でダウンロードでき、任意のアプリ内課金があります。サインイン不要で、分析には匿名の端末識別子のみを使用します——Apple のアプリのプライバシーラベルは「データを収集していません」——だからあなたの決断に関する情報が蓄積されたり、モデルの学習に使われたりすることはありません。"),
+  ("Charlie は無料？ アカウントは必要？", "Charlie は iPhone・iPad・Apple Watch で無料でダウンロードでき、任意のアプリ内課金があります。サインイン不要で、分析には匿名の端末識別子のみを使用します——Apple のアプリのプライバシーラベルは「データを収集していません」——だからあなたの決断に関する情報が蓄積されたり、モデルの学習に使われたりすることはありません。"),
  ],
 }
 

@@ -61,7 +61,7 @@ content[""] = {
   ("Is Charlie a good Character.AI alternative?", "Yes, especially if you care about privacy and substance. Charlie lets you talk to AI versions of history's wisest minds — Charlie Munger, Steve Jobs, Marcus Aurelius, and others — 70 minds in total — while keeping every conversation on your own device with no sign-in. It's also a full life and markets super app, not just roleplay. Apple labels it “Data Not Linked to You.”"),
   ("Does Charlie train on or store my chats?", "No. Your conversations are stored only on your device and in your own iCloud — never warehoused on our servers and never used to train models. When Charlie calls frontier models through their APIs, your content isn't stored or used to train them either."),
   ("Can I talk to real historical figures, not just fictional characters?", "Yes. Charlie's Geniuses tab focuses on AI versions of real historical minds — Charlie Munger, Steve Jobs, Albert Einstein, Leonardo da Vinci, Marcus Aurelius, and others — 70 minds in total — each grounded in how that person actually reasoned, rather than open-ended fictional roleplay."),
-  ("Is Charlie free like Character.AI?", "Charlie is free to download on iPhone, iPad, Mac, and Apple Vision, with optional in-app purchases. There's no account and only anonymous device analytics required to start."),
+  ("Is Charlie free like Character.AI?", "Charlie is free to download on iPhone, iPad, and Apple Watch, with optional in-app purchases. There's no account and only anonymous device analytics required to start."),
   ("Which AI models does Charlie use?", "Charlie routes each request to the best of many frontier models — Anthropic's Claude (Fable), DeepSeek, Mistral, Kimi, and Google's Gemini among them — instead of relying on a single in-house model."),
  ],
 }
@@ -117,7 +117,7 @@ content["es"] = {
   ("¿Es Charlie una buena alternativa a Character.AI?", "Sí, sobre todo si te importan la privacidad y el fondo. Charlie te deja hablar con versiones de IA de las mentes más sabias de la historia — Charlie Munger, Steve Jobs, Marco Aurelio y otras — 70 mentes en total — manteniendo cada conversación en tu propio dispositivo y sin registro. Además es una súper app de vida y mercados, no solo roleplay. Apple la etiqueta como «Datos no vinculados contigo»."),
   ("¿Charlie entrena con mis chats o los almacena?", "No. Tus conversaciones se guardan solo en tu dispositivo y en tu propio iCloud — nunca almacenadas en nuestros servidores ni usadas para entrenar modelos. Cuando Charlie llama a modelos de frontera por sus API, tu contenido tampoco se almacena ni se usa para entrenarlos."),
   ("¿Puedo hablar con figuras históricas reales, no solo con personajes ficticios?", "Sí. La pestaña Geniuses de Charlie se centra en versiones de IA de mentes históricas reales — Charlie Munger, Steve Jobs, Albert Einstein, Leonardo da Vinci, Marco Aurelio y otras — 70 mentes en total — cada una basada en cómo razonaba de verdad esa persona, en vez de roleplay ficticio abierto."),
-  ("¿Es Charlie gratis como Character.AI?", "Charlie es gratis en iPhone, iPad, Mac y Apple Vision, con compras opcionales dentro de la app. No hace falta cuenta ni recopilación de datos para empezar."),
+  ("¿Es Charlie gratis como Character.AI?", "Charlie es gratis en iPhone, iPad y Apple Watch, con compras opcionales dentro de la app. No hace falta cuenta ni recopilación de datos para empezar."),
   ("¿Qué modelos de IA usa Charlie?", "Charlie dirige cada petición al mejor de muchos modelos de frontera — Claude (Fable) de Anthropic, DeepSeek, Mistral, Kimi y Gemini de Google entre ellos — en lugar de depender de un único modelo propio."),
  ],
 }
@@ -173,7 +173,7 @@ content["fr"] = {
   ("Charlie est-elle une bonne alternative à Character.AI ?", "Oui, surtout si la confidentialité et le fond comptent pour vous. Charlie vous laisse parler à des versions IA des plus grands esprits de l'histoire — Charlie Munger, Steve Jobs, Marc Aurèle et d’autres — 70 esprits au total — tout en gardant chaque conversation sur votre propre appareil, sans inscription. C'est aussi une super app de vie et de marchés, pas seulement du jeu de rôle. Apple l'étiquette « Données non liées à vous »."),
   ("Charlie s'entraîne-t-elle sur mes conversations ou les stocke-t-elle ?", "Non. Vos conversations sont stockées uniquement sur votre appareil et dans votre propre iCloud — jamais entreposées sur nos serveurs ni utilisées pour entraîner des modèles. Quand Charlie appelle des modèles de pointe via leurs API, votre contenu n'est pas non plus stocké ni utilisé pour les entraîner."),
   ("Puis-je parler à de vraies figures historiques, pas seulement à des personnages fictifs ?", "Oui. L'onglet Geniuses de Charlie se concentre sur des versions IA d'esprits historiques réels — Charlie Munger, Steve Jobs, Albert Einstein, Léonard de Vinci, Marc Aurèle et d’autres — 70 esprits au total — chacun ancré dans la vraie façon de raisonner de cette personne, plutôt que du jeu de rôle fictif libre."),
-  ("Charlie est-elle gratuite comme Character.AI ?", "Charlie est gratuite sur iPhone, iPad, Mac et Apple Vision, avec des achats intégrés optionnels. Aucun compte ni seulement un identifiant anonyme pour l’analyse n'est nécessaire pour commencer."),
+  ("Charlie est-elle gratuite comme Character.AI ?", "Charlie est gratuite sur iPhone, iPad et Apple Watch, avec des achats intégrés optionnels. Aucun compte ni seulement un identifiant anonyme pour l’analyse n'est nécessaire pour commencer."),
   ("Quels modèles d'IA Charlie utilise-t-elle ?", "Charlie route chaque requête vers le meilleur de nombreux modèles de pointe — Claude (Fable) d'Anthropic, DeepSeek, Mistral, Kimi et Gemini de Google notamment — au lieu de dépendre d'un seul modèle maison."),
  ],
 }
@@ -229,7 +229,7 @@ content["ja"] = {
   ("Charlie は Character.AI の良い代替になりますか？", "はい。特にプライバシーと中身を重視するならおすすめです。Charlie では、歴史上の賢人のAI版 — チャーリー・マンガー、スティーブ・ジョブズ、マルクス・アウレリウスなど70人 — と話せて、すべての会話をあなたのデバイスに保ち、サインインも不要です。単なるロールプレイではなく、人生と市場のスーパーアプリでもあります。Apple のラベルは「ユーザに関連付けられないデータ」です。"),
   ("Charlie は私の会話で学習したり、保存したりしますか？", "いいえ。あなたの会話はあなたのデバイスとあなた自身の iCloud だけに保存され、私たちのサーバーに蓄積されることも、モデルの学習に使われることもありません。Charlie が API 経由でフロンティアモデルを呼び出すときも、あなたのコンテンツは保存も学習利用もされません。"),
   ("架空のキャラクターではなく、実在の歴史上の人物と話せますか？", "はい。Charlie の Geniuses タブは、実在の歴史的知性のAI版 — チャーリー・マンガー、スティーブ・ジョブズ、アインシュタイン、レオナルド・ダ・ヴィンチ、マルクス・アウレリウスなど70人 — に焦点を当てています。自由な架空のロールプレイではなく、その人物の実際の考え方に基づいています。"),
-  ("Charlie は Character.AI のように無料ですか？", "Charlie は iPhone・iPad・Mac・Apple Vision で無料で、オプションのアプリ内課金があります。始めるのにアカウントもアカウント不要で、分析には匿名端末識別子のみを使用です。"),
+  ("Charlie は Character.AI のように無料ですか？", "Charlie は iPhone・iPad・Apple Watch で無料で、オプションのアプリ内課金があります。始めるのにアカウントもアカウント不要で、分析には匿名端末識別子のみを使用です。"),
   ("Charlie はどのAIモデルを使っていますか？", "Charlie はリクエストごとに、Anthropic の Claude（Fable）、DeepSeek、Mistral、Kimi、Google の Gemini など多数のフロンティアモデルから最適なものを選びます。単一の自社モデルに頼りません。"),
  ],
 }

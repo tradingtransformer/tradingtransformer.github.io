@@ -38,7 +38,7 @@ content[""] = {
   ("Sign-in required", "<span class='yes'>No</span> — no account, email, or phone number", "Account required"),
   ("Your conversations", "<span class='yes'>Stored only on your device</span> and your own iCloud — never warehoused or used to train", "Sent to the company's servers"),
   ("Data collection", "<span class='yes'>Limited</span> — anonymous device identifier for analytics; Apple: “Data Not Linked to You”", "Collects account, usage, and task data"),
-  ("Beyond agents", "A full Apple super app — live news with one-tap analysis, counsel from history's wisest minds, 40+ workflows on iPhone, iPad, Mac &amp; Vision", "Primarily a single autonomous agent in a browser tab"),
+  ("Beyond agents", "A full Apple super app — live news with one-tap analysis, counsel from history's wisest minds, 40+ workflows on iPhone, iPad &amp; Apple Watch", "Primarily a single autonomous agent in a browser tab"),
  ],
  "note": "Comparison reflects publicly available information as of June 2026. Manus is a trademark of its respective owner; Charlie is an independent app and is not affiliated with or endorsed by it. Heavy-user cost figures for Manus reflect publicly reported user experience with credit consumption and add-on packs; your actual bill will vary with usage.",
  "sections": [
@@ -50,7 +50,7 @@ content[""] = {
    "Manus requires you to sign in, and your tasks and data are sent to the company's servers. Charlie takes the opposite path: there is <strong>no sign-in</strong> — no email, no phone number — and your conversations are <strong>stored only on your device and in your own iCloud</strong>, never warehoused on our servers and never used to train any model. Apple's official App Privacy label for Charlie reads <a href='" + dp + "'>“Data Not Linked to You”</a>, the strictest there is. The work your agents do for you stays yours.",
   ]),
   ("More than an agent: a full Apple super app", [
-   "Manus is one thing — an autonomous agent in a browser tab. Charlie is a <strong>full Apple super app</strong> for iPhone, iPad, Mac, and Apple Vision: <strong>live global headlines with one-tap analysis</strong>, the <strong>Geniuses</strong> tab where you bring real questions to AI versions of history's wisest minds (Charlie Munger, Steve Jobs, Marcus Aurelius, and others — 70 minds in total), and <strong>40+ ready-made workflows</strong> across markets, productivity, travel, education, and life admin — with an investing brain built by the team behind TradingTransformer, inspired by Claude Shannon's vision of AI stock-picking. All powered by many frontier models — Claude Fable, DeepSeek, Mistral, Kimi, and Gemini.",
+   "Manus is one thing — an autonomous agent in a browser tab. Charlie is a <strong>full Apple super app</strong> for iPhone, iPad, and Apple Watch: <strong>live global headlines with one-tap analysis</strong>, the <strong>Geniuses</strong> tab where you bring real questions to AI versions of history's wisest minds (Charlie Munger, Steve Jobs, Marcus Aurelius, and others — 70 minds in total), and <strong>40+ ready-made workflows</strong> across markets, productivity, travel, education, and life admin — with an investing brain built by the team behind TradingTransformer, inspired by Claude Shannon's vision of AI stock-picking. All powered by many frontier models — Claude Fable, DeepSeek, Mistral, Kimi, and Gemini.",
   ]),
  ],
  "related_heading": "Keep reading",
@@ -69,7 +69,7 @@ content[""] = {
   ("Why is Manus so expensive for heavy users?", "Manus runs on credits, and the published tiers cap monthly credits at 4,000, 8,000, or 40,000. Once a complex agentic task can burn 500–1,000+ credits — and looping tasks have been reported consuming 88,000 in one run — heavy users have to buy add-on credit packs to keep working, which is how monthly bills routinely reach $1,000–$5,000+."),
   ("Is my work private with Charlie?", "Yes. There's no sign-in and only anonymous device analytics: your conversations and agent runs stay on your own device and in your own iCloud, never warehoused on our servers and never used to train models. Apple's App Privacy label reads “Data Not Linked to You.”"),
   ("Which AI models does Charlie use?", "Charlie routes each request to the best of many frontier models — Anthropic's Claude (Fable), DeepSeek, Mistral, Kimi, and Google's Gemini — instead of relying on a single one."),
-  ("Is Charlie free?", "Charlie is free to download on iPhone, iPad, Mac, and Apple Vision, with optional in-app purchases. There's no account and only anonymous device analytics required to start. The Diamond unlimited tier is $99.99/month; Gold from $49.99/month early-bird."),
+  ("Is Charlie free?", "Charlie is free to download on iPhone, iPad, and Apple Watch, with optional in-app purchases. There's no account and only anonymous device analytics required to start. The Diamond unlimited tier is $99.99/month; Gold from $49.99/month early-bird."),
  ],
 }
 
@@ -94,7 +94,7 @@ content["es"] = {
   ("Registro obligatorio", "<span class='yes'>No</span> — sin cuenta, correo ni número de teléfono", "Cuenta obligatoria"),
   ("Tus conversaciones", "<span class='yes'>Guardadas solo en tu dispositivo</span> y en tu propio iCloud — nunca almacenadas ni usadas para entrenar", "Enviadas a los servidores de la empresa"),
   ("Recopilación de datos", "<span class='yes'>Limitada</span> — identificador anónimo para análisis; Apple: «Datos no vinculados contigo»", "Recopila datos de cuenta, uso y tareas"),
-  ("Más allá de los agentes", "Una súper app de Apple completa — noticias en directo con análisis de un toque, consejo de las mentes más sabias, más de 40 flujos en iPhone, iPad, Mac y Vision", "Sobre todo un único agente autónomo en una pestaña del navegador"),
+  ("Más allá de los agentes", "Una súper app de Apple completa — noticias en directo con análisis de un toque, consejo de las mentes más sabias, más de 40 flujos en iPhone, iPad y Apple Watch", "Sobre todo un único agente autónomo en una pestaña del navegador"),
  ],
  "note": "Comparativa basada en información pública a junio de 2026. Manus es una marca de su titular; Charlie es una app independiente, no afiliada ni respaldada por aquella. Las cifras de coste para usuario intensivo de Manus reflejan la experiencia pública reportada con consumo de créditos y paquetes adicionales; tu factura real variará según el uso.",
  "sections": [
@@ -106,7 +106,7 @@ content["es"] = {
    "Manus exige iniciar sesión, y tus tareas y datos se envían a sus servidores. Charlie hace lo contrario: <strong>no hay registro</strong> — ni correo ni número de teléfono — y tus conversaciones se <strong>guardan solo en tu dispositivo y en tu propio iCloud</strong>, nunca almacenadas en nuestros servidores ni usadas para entrenar ningún modelo. La etiqueta oficial de privacidad de Apple para Charlie dice <a href='" + dp + "'>«Datos no vinculados contigo»</a>, la más estricta que existe. El trabajo que tus agentes hacen por ti sigue siendo tuyo.",
   ]),
   ("Más que un agente: una súper app de Apple completa", [
-   "Manus es una sola cosa — un agente autónomo en una pestaña del navegador. Charlie es una <strong>súper app de Apple completa</strong> para iPhone, iPad, Mac y Apple Vision: <strong>titulares globales en directo con análisis de un toque</strong>, la pestaña <strong>Geniuses</strong> donde llevas preguntas reales a versiones de IA de las mentes más sabias (Charlie Munger, Steve Jobs, Marco Aurelio y otras — 70 mentes en total), y <strong>más de 40 flujos de trabajo</strong> listos para usar en mercados, productividad, viajes, educación y gestión diaria — con un cerebro inversor creado por el equipo de TradingTransformer, inspirado en la visión de Claude Shannon sobre la IA que elige acciones. Todo impulsado por muchos modelos de frontera — Claude Fable, DeepSeek, Mistral, Kimi y Gemini.",
+   "Manus es una sola cosa — un agente autónomo en una pestaña del navegador. Charlie es una <strong>súper app de Apple completa</strong> para iPhone, iPad y Apple Watch: <strong>titulares globales en directo con análisis de un toque</strong>, la pestaña <strong>Geniuses</strong> donde llevas preguntas reales a versiones de IA de las mentes más sabias (Charlie Munger, Steve Jobs, Marco Aurelio y otras — 70 mentes en total), y <strong>más de 40 flujos de trabajo</strong> listos para usar en mercados, productividad, viajes, educación y gestión diaria — con un cerebro inversor creado por el equipo de TradingTransformer, inspirado en la visión de Claude Shannon sobre la IA que elige acciones. Todo impulsado por muchos modelos de frontera — Claude Fable, DeepSeek, Mistral, Kimi y Gemini.",
   ]),
  ],
  "related_heading": "Sigue leyendo",
@@ -125,7 +125,7 @@ content["es"] = {
   ("¿Por qué es Manus tan caro para usuarios intensivos?", "Manus funciona con créditos, y los planes publicados topan los créditos mensuales en 4.000, 8.000 o 40.000. Cuando una tarea agéntica compleja puede consumir 500–1.000+ créditos — y se han reportado bucles que consumen 88.000 en una sola ejecución —, los usuarios intensivos tienen que comprar paquetes adicionales para seguir trabajando, y por eso las facturas mensuales llegan habitualmente a $1.000–$5.000+."),
   ("¿Mi trabajo es privado con Charlie?", "Sí. No hay registro ni recopilación de datos: tus conversaciones y ejecuciones de agentes se quedan en tu propio dispositivo y en tu propio iCloud, nunca almacenadas en nuestros servidores ni usadas para entrenar modelos. La etiqueta de privacidad de Apple dice «Datos no vinculados contigo»."),
   ("¿Qué modelos de IA usa Charlie?", "Charlie dirige cada petición al mejor de muchos modelos de frontera — Claude (Fable) de Anthropic, DeepSeek, Mistral, Kimi y Gemini de Google — en lugar de depender de uno solo."),
-  ("¿Es Charlie gratis?", "Charlie es gratis en iPhone, iPad, Mac y Apple Vision, con compras opcionales dentro de la app. No hace falta cuenta ni recopilación de datos para empezar. El nivel Diamond ilimitado cuesta $99,99/mes; Gold desde $49,99/mes early-bird."),
+  ("¿Es Charlie gratis?", "Charlie es gratis en iPhone, iPad y Apple Watch, con compras opcionales dentro de la app. No hace falta cuenta ni recopilación de datos para empezar. El nivel Diamond ilimitado cuesta $99,99/mes; Gold desde $49,99/mes early-bird."),
  ],
 }
 
@@ -150,7 +150,7 @@ content["fr"] = {
   ("Inscription requise", "<span class='yes'>Non</span> — pas de compte, d'e-mail ni de numéro de téléphone", "Compte requis"),
   ("Vos conversations", "<span class='yes'>Stockées uniquement sur votre appareil</span> et dans votre propre iCloud — jamais entreposées ni utilisées pour entraîner", "Envoyées aux serveurs de l'entreprise"),
   ("Collecte de données", "<span class='yes'>Limitée</span> — identifiant anonyme pour l’analyse ; Apple : « Données non liées à vous »", "Collecte des données de compte, d'usage et de tâches"),
-  ("Au-delà des agents", "Une super app Apple complète — actualité en direct avec analyse en un geste, conseil des plus grands esprits, plus de 40 flux sur iPhone, iPad, Mac et Vision", "Surtout un seul agent autonome dans un onglet de navigateur"),
+  ("Au-delà des agents", "Une super app Apple complète — actualité en direct avec analyse en un geste, conseil des plus grands esprits, plus de 40 flux sur iPhone, iPad et Apple Watch", "Surtout un seul agent autonome dans un onglet de navigateur"),
  ],
  "note": "Comparaison fondée sur des informations publiques en juin 2026. Manus est une marque de son détenteur respectif ; Charlie est une app indépendante, ni affiliée ni approuvée par celle-ci. Les chiffres de coût utilisateur intensif pour Manus reflètent l'expérience publique rapportée avec la consommation de crédits et les packs supplémentaires ; votre facture réelle variera selon votre usage.",
  "sections": [
@@ -162,7 +162,7 @@ content["fr"] = {
    "Manus exige une connexion, et vos tâches et données sont envoyées à ses serveurs. Charlie fait l'inverse : il n'y a <strong>aucune inscription</strong> — pas d'e-mail, pas de numéro de téléphone — et vos conversations sont <strong>stockées uniquement sur votre appareil et dans votre propre iCloud</strong>, jamais entreposées sur nos serveurs ni utilisées pour entraîner un modèle. L'étiquette officielle de confidentialité d'Apple pour Charlie indique <a href='" + dp + "'>« Données non liées à vous »</a>, la plus stricte qui soit. Le travail que vos agents font pour vous reste à vous.",
   ]),
   ("Plus qu'un agent : une super app Apple complète", [
-   "Manus, c'est une seule chose — un agent autonome dans un onglet de navigateur. Charlie est une <strong>super app Apple complète</strong> pour iPhone, iPad, Mac et Apple Vision : <strong>actualité mondiale en direct avec analyse en un geste</strong>, l'onglet <strong>Geniuses</strong> où vous apportez de vraies questions à des versions IA des plus grands esprits (Charlie Munger, Steve Jobs, Marc Aurèle et d’autres — 70 esprits au total) et <strong>plus de 40 flux de travail</strong> prêts à l'emploi couvrant marchés, productivité, voyage, éducation et gestion du quotidien — avec un cerveau d'investisseur créé par l'équipe de TradingTransformer, inspiré par la vision de Claude Shannon d'une IA qui choisit les actions. Le tout propulsé par de nombreux modèles de pointe — Claude Fable, DeepSeek, Mistral, Kimi et Gemini.",
+   "Manus, c'est une seule chose — un agent autonome dans un onglet de navigateur. Charlie est une <strong>super app Apple complète</strong> pour iPhone, iPad et Apple Watch : <strong>actualité mondiale en direct avec analyse en un geste</strong>, l'onglet <strong>Geniuses</strong> où vous apportez de vraies questions à des versions IA des plus grands esprits (Charlie Munger, Steve Jobs, Marc Aurèle et d’autres — 70 esprits au total) et <strong>plus de 40 flux de travail</strong> prêts à l'emploi couvrant marchés, productivité, voyage, éducation et gestion du quotidien — avec un cerveau d'investisseur créé par l'équipe de TradingTransformer, inspiré par la vision de Claude Shannon d'une IA qui choisit les actions. Le tout propulsé par de nombreux modèles de pointe — Claude Fable, DeepSeek, Mistral, Kimi et Gemini.",
   ]),
  ],
  "related_heading": "À lire ensuite",
@@ -181,7 +181,7 @@ content["fr"] = {
   ("Pourquoi Manus est-il si cher pour les utilisateurs intensifs ?", "Manus fonctionne aux crédits, et les paliers publiés plafonnent à 4 000, 8 000 ou 40 000 crédits par mois. Quand une tâche agentique complexe peut consommer 500 à 1 000+ crédits — et que des boucles ont été rapportées consommant 88 000 en une seule exécution —, les utilisateurs intensifs doivent acheter des packs supplémentaires pour continuer, et c'est ainsi que les factures mensuelles atteignent couramment 1 000 à 5 000+ $."),
   ("Mon travail est-il privé avec Charlie ?", "Oui. Aucune inscription ni collecte de données : vos conversations et exécutions d'agents restent sur votre propre appareil et dans votre propre iCloud, jamais entreposées sur nos serveurs ni utilisées pour entraîner des modèles. L'étiquette de confidentialité d'Apple indique « Données non liées à vous »."),
   ("Quels modèles d'IA Charlie utilise-t-elle ?", "Charlie route chaque requête vers le meilleur de nombreux modèles de pointe — Claude (Fable) d'Anthropic, DeepSeek, Mistral, Kimi et Gemini de Google — au lieu de dépendre d'un seul."),
-  ("Charlie est-elle gratuite ?", "Charlie est gratuite sur iPhone, iPad, Mac et Apple Vision, avec des achats intégrés optionnels. Aucun compte ni seulement un identifiant anonyme pour l’analyse n'est nécessaire pour commencer. Le palier Diamond illimité est à 99,99 $/mois ; Gold à partir de 49,99 $/mois early-bird."),
+  ("Charlie est-elle gratuite ?", "Charlie est gratuite sur iPhone, iPad et Apple Watch, avec des achats intégrés optionnels. Aucun compte ni seulement un identifiant anonyme pour l’analyse n'est nécessaire pour commencer. Le palier Diamond illimité est à 99,99 $/mois ; Gold à partir de 49,99 $/mois early-bird."),
  ],
 }
 
@@ -206,7 +206,7 @@ content["ja"] = {
   ("サインイン", "<span class='yes'>不要</span> — アカウントもメールも電話番号も不要", "アカウントが必要"),
   ("あなたの会話", "<span class='yes'>あなたのデバイス</span>とあなた自身の iCloud だけに保存 — 蓄積も学習利用もされません", "企業のサーバーに送信"),
   ("データ収集", "<span class='yes'>限定的</span> — 分析用の匿名端末識別子のみ。Apple：「ユーザに関連付けられないデータ」", "アカウント・利用状況・タスクのデータを収集"),
-  ("エージェントの先", "フル機能の Apple スーパーアプリ — ライブニュース＋ワンタップ分析、歴史上の賢人の助言、iPhone・iPad・Mac・Vision で40以上のワークフロー", "主にブラウザタブで動く単一の自律エージェント"),
+  ("エージェントの先", "フル機能の Apple スーパーアプリ — ライブニュース＋ワンタップ分析、歴史上の賢人の助言、iPhone・iPad・Apple Watch で40以上のワークフロー", "主にブラウザタブで動く単一の自律エージェント"),
  ],
  "note": "本比較は2026年6月時点の公開情報に基づきます。Manus は各権利者の商標です。Charlie は独立したアプリであり、提携や承認はありません。Manus のヘビーユーザーのコスト数値は、クレジット消費と追加パックに関して公開報告されたユーザー体験を反映したものです。実際の請求額は利用状況により変動します。",
  "sections": [
@@ -218,7 +218,7 @@ content["ja"] = {
    "Manus はサインインを必須とし、タスクとデータは企業のサーバーに送られます。Charlie は逆です。<strong>サインインは不要</strong> — メールも電話番号もなく — あなたの会話は<strong>あなたのデバイスとあなた自身の iCloud だけに保存</strong>され、私たちのサーバーに蓄積されることも、どのモデルの学習に使われることもありません。Apple 公式の Charlie のプライバシーラベルは <a href='" + dp + "'>「ユーザに関連付けられないデータ」</a> — 最も厳格なラベルです。エージェントがあなたのために行った仕事は、あなたのものです。",
   ]),
   ("エージェント以上：フル機能の Apple スーパーアプリ", [
-   "Manus はひとつのこと — ブラウザタブの中の自律エージェント — です。Charlie は iPhone・iPad・Mac・Apple Vision のための<strong>フル機能の Apple スーパーアプリ</strong>です。<strong>ライブ世界ニュース＋ワンタップ分析</strong>、本物の問いを歴史上の賢人のAI版（チャーリー・マンガー、スティーブ・ジョブズ、マルクス・アウレリウスなど70人）に持ち込める <strong>Geniuses</strong> タブ、市場・生産性・旅行・教育・生活の雑務にわたる<strong>40以上の即戦力ワークフロー</strong>、そして TradingTransformer チームが作り、クロード・シャノンのAI株式選択のビジョンに着想を得た投資する頭脳。すべてが多数のフロンティアモデル — Claude Fable、DeepSeek、Mistral、Kimi、Gemini — で動きます。",
+   "Manus はひとつのこと — ブラウザタブの中の自律エージェント — です。Charlie は iPhone・iPad・Apple Watch のための<strong>フル機能の Apple スーパーアプリ</strong>です。<strong>ライブ世界ニュース＋ワンタップ分析</strong>、本物の問いを歴史上の賢人のAI版（チャーリー・マンガー、スティーブ・ジョブズ、マルクス・アウレリウスなど70人）に持ち込める <strong>Geniuses</strong> タブ、市場・生産性・旅行・教育・生活の雑務にわたる<strong>40以上の即戦力ワークフロー</strong>、そして TradingTransformer チームが作り、クロード・シャノンのAI株式選択のビジョンに着想を得た投資する頭脳。すべてが多数のフロンティアモデル — Claude Fable、DeepSeek、Mistral、Kimi、Gemini — で動きます。",
   ]),
  ],
  "related_heading": "あわせて読む",
@@ -237,7 +237,7 @@ content["ja"] = {
   ("なぜ Manus はヘビーユーザーにとって高くつくのですか？", "Manus はクレジットで動き、公開ティアは月4,000・8,000・40,000クレジットでキャップされます。複雑なエージェント型タスク1件で500～1,000クレジット超を消費しうること、そして1回の実行で88,000クレジットを消費したループの報告もあることから、ヘビーユーザーは追加パックを買って続行するしかなく、月の請求が1,000～5,000ドル超に達するのが通例になります。"),
   ("Charlie で私の作業はプライベートですか？", "はい。サインイン不要で、分析には匿名の端末識別子のみを使用します。会話とエージェントの実行はあなた自身のデバイスとあなた自身の iCloud に残り、私たちのサーバーに蓄積されることも、モデルの学習に使われることもありません。Apple のプライバシーラベルは「ユーザに関連付けられないデータ」です。"),
   ("Charlie はどの AI モデルを使いますか？", "Charlie はリクエストごとに、Anthropic の Claude（Fable）、DeepSeek、Mistral、Kimi、Google の Gemini など多数のフロンティアモデルから最適なものを選びます。単一のモデルに頼りません。"),
-  ("Charlie は無料ですか？", "Charlie は iPhone・iPad・Mac・Apple Vision で無料で、オプションのアプリ内課金があります。始めるのにアカウントもアカウント不要で、分析には匿名端末識別子のみを使用です。Diamond の無制限ティアは月額99.99ドル、Gold は早期割で月額49.99ドルから。"),
+  ("Charlie は無料ですか？", "Charlie は iPhone・iPad・Apple Watch で無料で、オプションのアプリ内課金があります。始めるのにアカウントもアカウント不要で、分析には匿名端末識別子のみを使用です。Diamond の無制限ティアは月額99.99ドル、Gold は早期割で月額49.99ドルから。"),
  ],
 }
 

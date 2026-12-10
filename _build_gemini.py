@@ -35,7 +35,7 @@ content[""] = {
   ("Sign-in required", "<span class='yes'>No</span> — no account, email, or phone number", "Requires a Google account"),
   ("AI models", "<span class='yes'>Many frontier models</span> — Claude's Fable, DeepSeek, Mistral, Kimi, and Gemini — the best picked per task", "Google's Gemini models only"),
   ("History's wisest minds", "<span class='yes'>Yes</span> — Geniuses: AI versions of Charlie Munger, Steve Jobs, Einstein, Marcus Aurelius and others — 70 minds in total, grounded in how they actually reasoned", "A single general-purpose assistant"),
-  ("Beyond chat", "A full Apple super app — live headlines with one-tap analysis, markets, productivity, travel, education &amp; 40+ workflows, on iPhone, iPad, Mac &amp; Vision", "An assistant across Google's apps and services"),
+  ("Beyond chat", "A full Apple super app — live headlines with one-tap analysis, markets, productivity, travel, education &amp; 40+ workflows, on iPhone, iPad &amp; Apple Watch", "An assistant across Google's apps and services"),
   ("Price", "<span class='yes'>Free</span> to download (optional in-app purchases)", "Free tier; paid plans for more"),
  ],
  "note": "Comparison reflects publicly available information as of June 2026. Google and Gemini are trademarks of Google LLC; Charlie is an independent app and is not affiliated with or endorsed by it.",
@@ -48,7 +48,7 @@ content[""] = {
    "You don't have to give up Gemini's strengths to get privacy. Charlie routes each request to the best of <strong>many frontier models</strong> — Anthropic's Claude (Fable), DeepSeek, Mistral, Kimi, and Google's Gemini among them — so you get Gemini-class capability when it's the right tool, without being locked to a single provider. The difference: your content runs through these models' APIs without being stored on our servers or tied to an ad profile.",
   ]),
   ("More than an assistant: a private Apple super app", [
-   "Gemini is an assistant spread across Google's apps. Charlie is a <strong>full Apple super app</strong> built for iPhone, iPad, Mac, and Apple Vision: live global headlines with one-tap analysis, 40+ ready-made workflows across markets, productivity, travel, education, and life admin, and an investing brain built by the team behind TradingTransformer, inspired by Claude Shannon's vision of AI stock-picking. Its <strong>Geniuses</strong> tab lets you bring real questions to AI versions of history's wisest minds — Charlie Munger, Steve Jobs, Marcus Aurelius, and others — 70 minds in total — grounded in how they actually reasoned.",
+   "Gemini is an assistant spread across Google's apps. Charlie is a <strong>full Apple super app</strong> built for iPhone, iPad, and Apple Watch: live global headlines with one-tap analysis, 40+ ready-made workflows across markets, productivity, travel, education, and life admin, and an investing brain built by the team behind TradingTransformer, inspired by Claude Shannon's vision of AI stock-picking. Its <strong>Geniuses</strong> tab lets you bring real questions to AI versions of history's wisest minds — Charlie Munger, Steve Jobs, Marcus Aurelius, and others — 70 minds in total — grounded in how they actually reasoned.",
   ]),
  ],
  "related_heading": "Keep reading",
@@ -66,7 +66,7 @@ content[""] = {
   ("Does Charlie use my data for ads?", "No. Charlie shows no ads and never monetizes your attention or your data. It has no advertising business and collects only an anonymous device identifier for analytics — Apple's App Privacy label reads “Data Not Linked to You.” It serves only you."),
   ("Does Charlie use Gemini too?", "Yes — Gemini is one of the several frontier models Charlie can route to, alongside Anthropic's Claude (Fable), DeepSeek, Mistral, and Kimi. You get Gemini-class capability when it's the best tool, but your content isn't stored on our servers or tied to a Google ad profile."),
   ("Does Charlie need a Google account or sign-in?", "No. There's no account of any kind — no Google sign-in, no email, no phone number. You download Charlie and start, and nothing ties what you ask to who you are."),
-  ("Is Charlie free?", "Charlie is free to download on iPhone, iPad, Mac, and Apple Vision, with optional in-app purchases. There's no account and only anonymous device analytics required to start."),
+  ("Is Charlie free?", "Charlie is free to download on iPhone, iPad, and Apple Watch, with optional in-app purchases. There's no account and only anonymous device analytics required to start."),
  ],
 }
 
@@ -90,7 +90,7 @@ content["es"] = {
   ("Registro obligatorio", "<span class='yes'>No</span> — sin cuenta, correo ni número de teléfono", "Requiere una cuenta de Google"),
   ("Modelos de IA", "<span class='yes'>Muchos modelos de frontera</span> — Claude Fable, DeepSeek, Mistral, Kimi y Gemini — el mejor para cada tarea", "Solo los modelos Gemini de Google"),
   ("Las mentes más sabias de la historia", "<span class='yes'>Sí</span> — Geniuses: versiones de IA de Charlie Munger, Steve Jobs, Einstein, Marco Aurelio y otras — 70 mentes en total, basadas en cómo razonaban de verdad", "Un único asistente de uso general"),
-  ("Más allá del chat", "Una súper app de Apple completa — titulares en directo con análisis de un toque, mercados, productividad, viajes, educación y más de 40 flujos de trabajo, en iPhone, iPad, Mac y Vision", "Un asistente repartido por las apps y servicios de Google"),
+  ("Más allá del chat", "Una súper app de Apple completa — titulares en directo con análisis de un toque, mercados, productividad, viajes, educación y más de 40 flujos de trabajo, en iPhone, iPad y Apple Watch", "Un asistente repartido por las apps y servicios de Google"),
   ("Precio", "<span class='yes'>Gratis</span> (compras opcionales dentro de la app)", "Nivel gratuito; planes de pago para más"),
  ],
  "note": "Comparativa basada en información pública a junio de 2026. Google y Gemini son marcas de Google LLC; Charlie es una app independiente, no afiliada ni respaldada por aquella.",
@@ -103,7 +103,7 @@ content["es"] = {
    "No tienes que renunciar a las fortalezas de Gemini para tener privacidad. Charlie dirige cada petición al mejor de <strong>muchos modelos de frontera</strong> — Claude (Fable) de Anthropic, DeepSeek, Mistral, Kimi y Gemini de Google entre ellos — así que obtienes capacidad de nivel Gemini cuando es la herramienta adecuada, sin quedar atado a un único proveedor. La diferencia: tu contenido pasa por las API de estos modelos sin almacenarse en nuestros servidores ni vincularse a un perfil publicitario.",
   ]),
   ("Más que un asistente: una súper app de Apple privada", [
-   "Gemini es un asistente repartido por las apps de Google. Charlie es una <strong>súper app de Apple completa</strong> para iPhone, iPad, Mac y Apple Vision: titulares globales en directo con análisis de un toque, más de 40 flujos de trabajo listos que abarcan mercados, productividad, viajes, educación y gestión diaria, y un cerebro inversor creado por el equipo de TradingTransformer, inspirado en la visión de Claude Shannon sobre la IA que elige acciones. Su pestaña <strong>Geniuses</strong> te deja llevar preguntas reales a versiones de IA de las mentes más sabias de la historia — Charlie Munger, Steve Jobs, Marco Aurelio y otras — 70 mentes en total — basadas en cómo razonaban de verdad.",
+   "Gemini es un asistente repartido por las apps de Google. Charlie es una <strong>súper app de Apple completa</strong> para iPhone, iPad y Apple Watch: titulares globales en directo con análisis de un toque, más de 40 flujos de trabajo listos que abarcan mercados, productividad, viajes, educación y gestión diaria, y un cerebro inversor creado por el equipo de TradingTransformer, inspirado en la visión de Claude Shannon sobre la IA que elige acciones. Su pestaña <strong>Geniuses</strong> te deja llevar preguntas reales a versiones de IA de las mentes más sabias de la historia — Charlie Munger, Steve Jobs, Marco Aurelio y otras — 70 mentes en total — basadas en cómo razonaban de verdad.",
   ]),
  ],
  "related_heading": "Sigue leyendo",
@@ -121,7 +121,7 @@ content["es"] = {
   ("¿Charlie usa mis datos para anuncios?", "No. Charlie no muestra anuncios y nunca monetiza tu atención ni tus datos. No tiene negocio publicitario y solo usa un identificador anónimo del dispositivo para análisis — la etiqueta de privacidad de Apple dice «Datos no vinculados contigo». Te sirve solo a ti."),
   ("¿Charlie también usa Gemini?", "Sí — Gemini es uno de los varios modelos de frontera a los que Charlie puede recurrir, junto a Claude (Fable) de Anthropic, DeepSeek, Mistral y Kimi. Obtienes capacidad de nivel Gemini cuando es la mejor herramienta, pero tu contenido no se almacena en nuestros servidores ni se vincula a un perfil publicitario de Google."),
   ("¿Charlie necesita una cuenta de Google o registro?", "No. No hay cuenta de ningún tipo — ni inicio de sesión de Google, ni correo, ni número de teléfono. Descargas Charlie y empiezas, y nada vincula lo que preguntas con quién eres."),
-  ("¿Es Charlie gratis?", "Charlie es gratis en iPhone, iPad, Mac y Apple Vision, con compras opcionales dentro de la app. No hace falta cuenta ni recopilación de datos para empezar."),
+  ("¿Es Charlie gratis?", "Charlie es gratis en iPhone, iPad y Apple Watch, con compras opcionales dentro de la app. No hace falta cuenta ni recopilación de datos para empezar."),
  ],
 }
 
@@ -145,7 +145,7 @@ content["fr"] = {
   ("Inscription requise", "<span class='yes'>Non</span> — pas de compte, d'e-mail ni de numéro de téléphone", "Nécessite un compte Google"),
   ("Modèles d'IA", "<span class='yes'>De nombreux modèles de pointe</span> — Claude Fable, DeepSeek, Mistral, Kimi et Gemini — le meilleur pour chaque tâche", "Uniquement les modèles Gemini de Google"),
   ("Les plus grands esprits de l'histoire", "<span class='yes'>Oui</span> — Geniuses : des versions IA de Charlie Munger, Steve Jobs, Einstein, Marc Aurèle et d’autres — 70 esprits au total, ancrées dans leur vraie façon de raisonner", "Un unique assistant généraliste"),
-  ("Au-delà du chat", "Une super app Apple complète — actualité en direct avec analyse en un geste, marchés, productivité, voyage, éducation et plus de 40 flux de travail, sur iPhone, iPad, Mac et Vision", "Un assistant réparti dans les apps et services de Google"),
+  ("Au-delà du chat", "Une super app Apple complète — actualité en direct avec analyse en un geste, marchés, productivité, voyage, éducation et plus de 40 flux de travail, sur iPhone, iPad et Apple Watch", "Un assistant réparti dans les apps et services de Google"),
   ("Prix", "<span class='yes'>Gratuit</span> (achats intégrés optionnels)", "Offre gratuite ; forfaits payants pour plus"),
  ],
  "note": "Comparaison fondée sur des informations publiques en juin 2026. Google et Gemini sont des marques de Google LLC ; Charlie est une app indépendante, ni affiliée ni approuvée par celle-ci.",
@@ -158,7 +158,7 @@ content["fr"] = {
    "Vous n'avez pas à renoncer aux forces de Gemini pour avoir la confidentialité. Charlie route chaque requête vers le meilleur de <strong>nombreux modèles de pointe</strong> — Claude (Fable) d'Anthropic, DeepSeek, Mistral, Kimi et Gemini de Google notamment — vous obtenez donc une capacité de niveau Gemini quand c'est le bon outil, sans être lié à un seul fournisseur. La différence : votre contenu passe par les API de ces modèles sans être stocké sur nos serveurs ni rattaché à un profil publicitaire.",
   ]),
   ("Plus qu'un assistant : une super app Apple privée", [
-   "Gemini est un assistant réparti dans les apps de Google. Charlie est une <strong>super app Apple complète</strong> pour iPhone, iPad, Mac et Apple Vision : actualité mondiale en direct avec analyse en un geste, plus de 40 flux de travail prêts à l'emploi couvrant marchés, productivité, voyage, éducation et gestion du quotidien, et un cerveau d'investisseur créé par l'équipe de TradingTransformer, inspiré par la vision de Claude Shannon d'une IA qui choisit les actions. Son onglet <strong>Geniuses</strong> vous laisse apporter de vraies questions à des versions IA des plus grands esprits de l'histoire — Charlie Munger, Steve Jobs, Marc Aurèle et d’autres — 70 esprits au total — ancrées dans leur vraie façon de raisonner.",
+   "Gemini est un assistant réparti dans les apps de Google. Charlie est une <strong>super app Apple complète</strong> pour iPhone, iPad et Apple Watch : actualité mondiale en direct avec analyse en un geste, plus de 40 flux de travail prêts à l'emploi couvrant marchés, productivité, voyage, éducation et gestion du quotidien, et un cerveau d'investisseur créé par l'équipe de TradingTransformer, inspiré par la vision de Claude Shannon d'une IA qui choisit les actions. Son onglet <strong>Geniuses</strong> vous laisse apporter de vraies questions à des versions IA des plus grands esprits de l'histoire — Charlie Munger, Steve Jobs, Marc Aurèle et d’autres — 70 esprits au total — ancrées dans leur vraie façon de raisonner.",
   ]),
  ],
  "related_heading": "À lire ensuite",
@@ -176,7 +176,7 @@ content["fr"] = {
   ("Charlie utilise-t-elle mes données pour la publicité ?", "Non. Charlie n'affiche aucune publicité et ne monétise jamais votre attention ni vos données. Elle n'a aucun business publicitaire et ne collecte qu’un identifiant anonyme pour l’analyse — l'étiquette de confidentialité d'Apple indique « Données non liées à vous ». Elle ne sert que vous."),
   ("Charlie utilise-t-elle aussi Gemini ?", "Oui — Gemini est l'un des nombreux modèles de pointe que Charlie peut solliciter, aux côtés de Claude (Fable) d'Anthropic, DeepSeek, Mistral et Kimi. Vous obtenez une capacité de niveau Gemini quand c'est le meilleur outil, mais votre contenu n'est pas stocké sur nos serveurs ni rattaché à un profil publicitaire Google."),
   ("Charlie nécessite-t-elle un compte Google ou une inscription ?", "Non. Il n'y a aucun compte — pas de connexion Google, pas d'e-mail, pas de numéro de téléphone. Vous téléchargez Charlie et commencez, et rien ne relie ce que vous demandez à qui vous êtes."),
-  ("Charlie est-elle gratuite ?", "Charlie est gratuite sur iPhone, iPad, Mac et Apple Vision, avec des achats intégrés optionnels. Aucun compte ni seulement un identifiant anonyme pour l’analyse n'est nécessaire pour commencer."),
+  ("Charlie est-elle gratuite ?", "Charlie est gratuite sur iPhone, iPad et Apple Watch, avec des achats intégrés optionnels. Aucun compte ni seulement un identifiant anonyme pour l’analyse n'est nécessaire pour commencer."),
  ],
 }
 
@@ -200,7 +200,7 @@ content["ja"] = {
   ("サインイン", "<span class='yes'>不要</span> — アカウントもメールも電話番号も不要", "Google アカウントが必要"),
   ("AIモデル", "<span class='yes'>多数のフロンティアモデル</span> — Claude Fable、DeepSeek、Mistral、Kimi、Gemini — タスクごとに最適なものを選択", "Google の Gemini モデルのみ"),
   ("歴史上の賢人", "<span class='yes'>あり</span> — Geniuses：チャーリー・マンガー、スティーブ・ジョブズ、アインシュタイン、マルクス・アウレリウスなど70人のAI版。実際の考え方に基づく", "単一の汎用アシスタント"),
-  ("チャットの先", "フル機能の Apple スーパーアプリ — ワンタップ分析つきライブニュース、市場、生産性、旅行、教育、40以上のワークフロー。iPhone・iPad・Mac・Vision 対応", "Google のアプリやサービスにまたがるアシスタント"),
+  ("チャットの先", "フル機能の Apple スーパーアプリ — ワンタップ分析つきライブニュース、市場、生産性、旅行、教育、40以上のワークフロー。iPhone・iPad・Apple Watch 対応", "Google のアプリやサービスにまたがるアシスタント"),
   ("価格", "<span class='yes'>無料</span>（オプションのアプリ内課金あり）", "無料プラン。さらに使うには有料プラン"),
  ],
  "note": "本比較は2026年6月時点の公開情報に基づきます。Google と Gemini は Google LLC の商標です。Charlie は独立したアプリであり、提携や承認はありません。",
@@ -213,7 +213,7 @@ content["ja"] = {
    "プライバシーのために Gemini の強みを手放す必要はありません。Charlie は各リクエストを<strong>多数のフロンティアモデル</strong> — Anthropic の Claude（Fable）、DeepSeek、Mistral、Kimi、Google の Gemini など — の中で最適なものへ振り分けます。だから適切な場面では Gemini 級の能力が得られ、単一のプロバイダーに縛られません。違いはこうです。あなたのコンテンツはこれらのモデルの API を通りますが、私たちのサーバーに保存されることも、広告プロファイルに紐づけられることもありません。",
   ]),
   ("アシスタント以上：プライベートな Apple スーパーアプリ", [
-   "Gemini は Google のアプリにまたがるアシスタントです。Charlie は iPhone・iPad・Mac・Apple Vision のための<strong>フル機能の Apple スーパーアプリ</strong>です。ワンタップ分析つきのライブ世界ニュース、市場・生産性・旅行・教育・生活の雑務にわたる40以上の即戦力ワークフロー、そして TradingTransformer チームが作り、クロード・シャノンのAI株式選択のビジョンに着想を得た投資する頭脳。<strong>Geniuses</strong> タブでは、本当の問いを歴史上の賢人のAI版 — チャーリー・マンガー、スティーブ・ジョブズ、マルクス・アウレリウスなど70人 — に持ち込めます。いずれも実際の考え方に基づいています。",
+   "Gemini は Google のアプリにまたがるアシスタントです。Charlie は iPhone・iPad・Apple Watch のための<strong>フル機能の Apple スーパーアプリ</strong>です。ワンタップ分析つきのライブ世界ニュース、市場・生産性・旅行・教育・生活の雑務にわたる40以上の即戦力ワークフロー、そして TradingTransformer チームが作り、クロード・シャノンのAI株式選択のビジョンに着想を得た投資する頭脳。<strong>Geniuses</strong> タブでは、本当の問いを歴史上の賢人のAI版 — チャーリー・マンガー、スティーブ・ジョブズ、マルクス・アウレリウスなど70人 — に持ち込めます。いずれも実際の考え方に基づいています。",
   ]),
  ],
  "related_heading": "あわせて読む",
@@ -231,7 +231,7 @@ content["ja"] = {
   ("Charlie は私のデータを広告に使いますか？", "いいえ。Charlie は広告を出さず、あなたの注意もデータも決して収益化しません。広告事業はなく、データも収集しません — Apple のプライバシーラベルは「ユーザに関連付けられないデータ」です。あなただけに仕えます。"),
   ("Charlie も Gemini を使いますか？", "はい — Gemini は、Charlie が振り分けられる複数のフロンティアモデルのひとつで、Anthropic の Claude（Fable）、DeepSeek、Mistral、Kimi と並びます。最適な場面では Gemini 級の能力が得られますが、あなたのコンテンツは私たちのサーバーに保存されることも、Google の広告プロファイルに紐づけられることもありません。"),
   ("Charlie は Google アカウントやサインインが必要ですか？", "いいえ。いかなるアカウントも不要です — Google サインインもメールも電話番号も不要。Charlie をダウンロードしてすぐに始められ、あなたの尋ねることとあなたの身元を結び付けるものは何もありません。"),
-  ("Charlie は無料ですか？", "Charlie は iPhone・iPad・Mac・Apple Vision で無料で、オプションのアプリ内課金があります。始めるのにアカウントもアカウント不要で、分析には匿名端末識別子のみを使用です。"),
+  ("Charlie は無料ですか？", "Charlie は iPhone・iPad・Apple Watch で無料で、オプションのアプリ内課金があります。始めるのにアカウントもアカウント不要で、分析には匿名端末識別子のみを使用です。"),
  ],
 }
 
