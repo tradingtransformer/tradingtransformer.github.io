@@ -850,4 +850,20 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.tradingtransformer.com/ja/investing.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tradingtransformer.com/investing.html"/>
   </url>
+  <url>
+    <loc>https://www.tradingtransformer.com/blog/how-to-check-a-stock.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tradingtransformer.com/blog/how-to-check-a-stock.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tradingtransformer.com/blog/how-to-check-a-stock.html"/>
+  </url>
+  <url>
+    <loc>https://www.tradingtransformer.com/blog/best-value-investing-apps.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tradingtransformer.com/blog/best-value-investing-apps.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tradingtransformer.com/blog/best-value-investing-apps.html"/>
+  </url>
 </urlset>
