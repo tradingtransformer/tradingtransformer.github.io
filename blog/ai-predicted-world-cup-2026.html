@@ -117,11 +117,24 @@
         footer a { color: var(--text-secondary); }
         @media (max-width: 600px) { h1 { font-size: 1.8em; } h2 { font-size: 1.3em; } article { padding: 40px 0 32px; } }
     </style>
+    <style id="tt-mark">
+        @font-face { font-family: "TT Mark"; src: url(data:font/woff2;base64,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) format("woff2"); font-weight: 700; font-display: block; }
+        header a.brand.tt-mark { font-family: "TT Mark", "Cormorant Garamond", "Baskerville", Georgia, "Times New Roman", serif; font-size: 1.15em; font-weight: 700; line-height: 1; color: inherit; text-decoration: none; letter-spacing: 0.04em; white-space: nowrap; direction: ltr; }
+        header a.brand.tt-mark span { font-size: 1.35em; letter-spacing: 0; color: inherit; }
+        header .container { gap: 12px; }
+        header .cta-btn, header .btn-primary { white-space: nowrap; }
+        @media (max-width: 480px) {
+            header a.brand.tt-mark { font-size: clamp(11.5px, 3.75vw, 18px); }
+            header .container { gap: 8px; }
+            header .container > .cta-btn, header .container > .btn-primary { font-size: 13px; padding: 7px 11px; }
+        }
+        @media (max-width: 374px) { header .container { padding-left: 14px; padding-right: 14px; } }
+    </style>
 </head>
 <body>
     <header class="site-nav">
         <div class="container">
-            <a class="brand" href="/">Charlie</a>
+            <a class="brand tt-mark" href="/" aria-label="TradingTransformer home"><span>T</span>RADING<span>T</span>RANSFORMER</a>
             <a class="cta-btn" href="https://apps.apple.com/cn/app/charlie-by-trading-transformer/id6747843100" target="_blank" rel="noopener noreferrer">Get the App</a>
         </div>
     </header>
