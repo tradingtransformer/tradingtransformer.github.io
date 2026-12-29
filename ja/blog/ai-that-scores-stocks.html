@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="apple-itunes-app" content="app-id=6747843100, affiliate-data=pt=127942485&amp;ct=ai-stock-score&amp;mt=8">
+    <title>株を採点するAI：スコアで本当にわかること</title>
+    <meta name="description" content="AIは株をどう採点するのか。SpaceX、Anthropic、テスラ、アップル、マイクロソフトなどの点数と理由、Danelfin、GuruFocusとCharlieの違いを解説します。">
+    <meta name="author" content="TradingTransformer Technologies LLC">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.tradingtransformer.com/ja/blog/ai-that-scores-stocks.html">
+    <link rel="alternate" hreflang="en" href="https://www.tradingtransformer.com/blog/ai-that-scores-stocks.html">
+    <link rel="alternate" hreflang="es" href="https://www.tradingtransformer.com/es/blog/ai-that-scores-stocks.html">
+    <link rel="alternate" hreflang="fr" href="https://www.tradingtransformer.com/fr/blog/ai-that-scores-stocks.html">
+    <link rel="alternate" hreflang="ja" href="https://www.tradingtransformer.com/ja/blog/ai-that-scores-stocks.html">
+    <link rel="alternate" hreflang="zh-Hant" href="https://www.tradingtransformer.com/zh-tw/blog/ai-that-scores-stocks.html">
+    <link rel="alternate" hreflang="ko" href="https://www.tradingtransformer.com/ko/blog/ai-that-scores-stocks.html">
+    <link rel="alternate" hreflang="de" href="https://www.tradingtransformer.com/de/blog/ai-that-scores-stocks.html">
+    <link rel="alternate" hreflang="x-default" href="https://www.tradingtransformer.com/blog/ai-that-scores-stocks.html">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.tradingtransformer.com/ja/blog/ai-that-scores-stocks.html">
+    <meta property="og:title" content="株を採点するAI：スコアで本当にわかること">
+    <meta property="og:description" content="AIは株をどう採点するのか。SpaceX、Anthropic、テスラ、アップル、マイクロソフトなどの点数と理由、Danelfin、GuruFocusとCharlieの違いを解説します。">
+    <meta property="og:image" content="https://www.tradingtransformer.com/charlie-og-image.jpg">
+    <meta property="og:site_name" content="TradingTransformer Technologies LLC">
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="株を採点するAI：スコアで本当にわかること">
+    <meta property="twitter:description" content="AIは株をどう採点するのか。SpaceX、Anthropic、テスラ、アップル、マイクロソフトなどの点数と理由、Danelfin、GuruFocusとCharlieの違いを解説します。">
+    <meta property="twitter:image" content="https://www.tradingtransformer.com/charlie-og-image.jpg">
+    <!-- Favicon -->
+    <link rel="icon" href="/favicon.ico?v=3" sizes="any">
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png?v=3">
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png?v=3">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="manifest" href="/manifest.json?v=3">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17214811508"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'AW-17214811508');
+    </script>
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "株を採点するAI：スコアで本当にわかること",
+  "description": "AIは株をどう採点するのか。SpaceX、Anthropic、テスラ、アップル、マイクロソフトなどの点数と理由、Danelfin、GuruFocusとCharlieの違いを解説します。",
+  "inLanguage": "ja",
+  "image": "https://www.tradingtransformer.com/charlie-og-image.jpg",
+  "author": {
+    "@type": "Organization",
+    "name": "TradingTransformer Technologies LLC",
+    "url": "https://www.tradingtransformer.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "TradingTransformer Technologies LLC",
+    "url": "https://www.tradingtransformer.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.tradingtransformer.com/charlie-app-icon.jpg"
+    }
+  },
+  "datePublished": "2026-12-29",
+  "dateModified": "2026-12-29",
+  "mainEntityOfPage": "https://www.tradingtransformer.com/ja/blog/ai-that-scores-stocks.html"
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Charlie",
+      "item": "https://www.tradingtransformer.com/ja/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "ブログ",
+      "item": "https://www.tradingtransformer.com/ja/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "株を採点するAI：スコアで本当にわかること",
+      "item": "https://www.tradingtransformer.com/ja/blog/ai-that-scores-stocks.html"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "株を採点できるAIはありますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "あります。Charlieは事業、ニュース、今後、株価の4項目で会社を0〜100点で採点し、それぞれの理由も説明します。Danelfinは、今後3か月についてのAIスコアを1〜10で示します。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "良いスコアは何点ですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "測っているものが違うので、アプリによって変わります。Charlieでは、4項目すべてで10点中6点以上ないと投資アイデアになりません。合計が高いだけでは足りません。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "スコアの高い株は必ず上がりますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "いいえ。良い会社が下がることも、弱い会社が上がることもあります。スコアは今わかっていることを整理する方法で、株価を約束するものではありません。"
+      }
+    }
+  ]
+}
+    </script>
+
+    <style>
+        :root {
+            --text: #1d1d1f;
+            --text-secondary: #6e6e73;
+            --bg: #fff;
+            --bg-alt: #f5f5f7;
+            --accent: #0071e3;
+            --accent-hover: #0077ed;
+            --hairline: #d2d2d7;
+            --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+        }
+        * { box-sizing: border-box; }
+        body {
+            font-family: var(--font);
+            color: var(--text);
+            background: var(--bg);
+            margin: 0;
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+        .container { max-width: 760px; margin: 0 auto; padding: 0 22px; }
+        header.site-nav {
+            position: sticky; top: 0; z-index: 10;
+            background: rgba(255,255,255,0.85);
+            -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--hairline);
+        }
+        header.site-nav .container {
+            display: flex; align-items: center; justify-content: space-between;
+            height: 52px;
+        }
+        header.site-nav a { color: var(--text); text-decoration: none; font-size: 0.95em; }
+        header.site-nav a.brand { font-weight: 600; }
+        header.site-nav a:hover { color: var(--accent); }
+        .cta-btn {
+            display: inline-block;
+            background: var(--accent);
+            color: #fff !important;
+            font-size: 0.88em;
+            font-weight: 500;
+            padding: 7px 16px;
+            border-radius: 980px;
+            text-decoration: none;
+            transition: background 0.2s;
+        }
+        .cta-btn:hover { background: var(--accent-hover); color: #fff !important; }
+        article { padding: 56px 0 40px; }
+        h1 {
+            font-size: 2.4em; font-weight: 700; letter-spacing: -0.02em;
+            line-height: 1.12; margin: 0 0 14px;
+        }
+        .subtitle { color: var(--text-secondary); font-size: 1.15em; margin: 0 0 36px; line-height: 1.5; }
+        .meta { color: var(--text-secondary); font-size: 0.88em; margin: 0 0 40px; }
+        h2 { font-size: 1.55em; font-weight: 700; letter-spacing: -0.01em; margin: 44px 0 12px; }
+        p { color: var(--text-secondary); font-size: 1.05em; margin: 0 0 16px; }
+        p strong, li strong { color: var(--text); }
+        ul, ol { color: var(--text-secondary); font-size: 1.05em; padding-left: 22px; }
+        li { margin-bottom: 8px; }
+        a { color: var(--accent); }
+        blockquote {
+            border-left: 3px solid var(--accent);
+            margin: 24px 0;
+            padding: 12px 20px;
+            background: var(--bg-alt);
+            border-radius: 0 12px 12px 0;
+        }
+        blockquote p { margin: 0; font-style: italic; }
+        .cta-box {
+            background: var(--bg-alt); border-radius: 18px;
+            padding: 36px 28px; text-align: center; margin: 48px 0;
+        }
+        .cta-box h2 { margin-top: 0; }
+        .cta-box .cta-btn { font-size: 1em; padding: 12px 28px; }
+        footer {
+            border-top: 1px solid var(--hairline);
+            padding: 28px 0 40px; margin-top: 24px;
+            color: var(--text-secondary); font-size: 0.85em; text-align: center;
+        }
+        footer a { color: var(--text-secondary); }
+        @media (max-width: 600px) {
+            h1 { font-size: 1.8em; }
+            h2 { font-size: 1.3em; }
+            article { padding: 40px 0 32px; }
+        }
+        .tbl { overflow-x: auto; margin: 0 0 28px; border: 1px solid var(--hairline); border-radius: 14px; }
+        table { border-collapse: collapse; width: 100%; min-width: 620px; font-size: 0.95em; }
+        th, td { text-align: left; padding: 12px 16px; border-bottom: 1px solid var(--hairline); vertical-align: top; }
+        th { background: var(--bg-alt); font-weight: 600; }
+        tr:last-child td { border-bottom: 0; }
+        td:first-child { font-weight: 600; white-space: nowrap; }
+        .note { background: var(--bg-alt); border-radius: 14px; padding: 14px 18px; font-size: 0.98em; }
+        h3 { font-size: 1.1em; margin: 26px 0 6px; }
+    </style>
+</head>
+<body>
+    <header class="site-nav">
+        <div class="container">
+            <a class="brand" href="/ja/">Charlie</a>
+            <a class="cta-btn" href="https://apps.apple.com/app/apple-store/id6747843100?pt=127942485&amp;ct=ai-stock-score&amp;mt=8" target="_blank" rel="noopener noreferrer">アプリを入手</a>
+        </div>
+    </header>
+    <article>
+        <div class="container">
+            <h1>株を採点するAI：スコアで本当にわかること</h1>
+            <p class="subtitle">会社全体を1つの数字で表すのは、簡単すぎるように聞こえます。5つのスコアが何を測っているのか、どう使えばいいのかを紹介します。</p>
+            <p class="meta">2026年12月29日 &middot; TradingTransformer Technologies LLC</p>
+            <p class="note"><strong>Charlieは私たちが開発しています。</strong>ほかのアプリと同じように、Charlieの採点方法も説明します。掲載のために費用を受け取ったことはありません。</p>
+            <h2>まず結論から</h2>
+            <div class="tbl"><table><thead><tr><th>スコア</th><th>範囲</th><th>何を見ているか</th></tr></thead><tbody><tr><td>Charlie</td><td>0〜100</td><td>良い事業で、価格は妥当で、深刻な問題はないか？</td></tr><tr><td>Danelfin AI Score</td><td>1〜10</td><td>今後3か月で市場平均を上回る可能性はどれくらいか？</td></tr><tr><td>GuruFocus GF Score</td><td>0〜100</td><td>財務、利益、成長、割安さ、勢いはどれくらい強いか？</td></tr><tr><td>Simply Wall St Snowflake</td><td>5分野、各6項目</td><td>簡単な確認項目をいくつ満たすか？</td></tr><tr><td>Jitta Score</td><td>0〜10</td><td>この10年、どれだけ良い事業だったか？</td></tr></tbody></table></div>
+            <p>同じ会社でも、あるスコアでは高く、別のスコアでは低いことがあります。どちらかが間違いとは限りません。見ている質問が違うのです。数字を見る前に、何を測っているのかを確かめましょう。</p>
+            <h2>Charlieの採点方法</h2>
+            <p>Charlieは、慎重なオーナーのように会社を見ます。4つの項目に最大10点ずつ、同じ重みでつけ、合計を100点満点に換算します。</p>
+            <ul><li><strong>事業：</strong>利益が出ていて、これからも続けられるか？</li><li><strong>ニュース：</strong>会社を傷つけそうな問題はないか？</li><li><strong>今後：</strong>売上高と利益は伸びそうか？</li><li><strong>株価：</strong>将来の利益にいくら払うのか？</li></ul>
+            <p>そして、私たちが一番大切にしているのが<strong>理由</strong>です。項目ごとの点数と、わかりやすい一文の説明が出るので、納得できなければ反対もできます。投資アイデアになるには、<strong>すべて</strong>の項目で10点中6点以上が必要です。すばらしい事業でも、価格が高すぎれば通りません。</p>
+            <p>S&amp;P 500、ナスダック100、ラッセル1000、ラッセル2000の会社を採点できます。</p>
+            <h2>有名企業8社の点数</h2>
+            <p>2026年12月28日のCharlieの点数です。株価は12月24日の終値を使っています。投資アイデアになるには、すべての列で6点以上が必要です。</p>
+            <div class="tbl"><table><thead><tr><th>会社</th><th>事業</th><th>ニュース</th><th>今後</th><th>株価</th><th>合計</th></tr></thead><tbody><tr><td>マイクロソフト</td><td>9</td><td>8</td><td>7</td><td>8</td><td>80</td></tr><tr><td>ディズニー</td><td>8</td><td>8</td><td>7</td><td>7</td><td>75</td></tr><tr><td>アップル</td><td>9</td><td>8</td><td>6</td><td>6</td><td>73</td></tr><tr><td>コストコ</td><td>9</td><td>8</td><td>7</td><td>4</td><td>70</td></tr><tr><td>ナイキ</td><td>5</td><td>7</td><td>4</td><td>5</td><td>53</td></tr><tr><td>SpaceX</td><td>6</td><td>6</td><td>5</td><td>4</td><td>53</td></tr><tr><td>Anthropic</td><td>5</td><td>2</td><td>4</td><td>4</td><td>38</td></tr><tr><td>テスラ</td><td>4</td><td>4</td><td>4</td><td>2</td><td>35</td></tr></tbody></table></div>
+            <p>この日、マイクロソフト、ディズニー、アップルは4項目すべてを通りました。ほかの5社は通りませんでした。理由を見ていきましょう。</p>
+            <h3>マイクロソフト：100点中80点</h3>
+            <p>4項目すべてが強く、このページで最も高い点数です。</p>
+            <ul><li><strong>事業 9/10。</strong>Windows、Office、クラウドはまねするのがとても難しい事業です。5年間で売上高は97%、1株利益は114%増えました。</li><li><strong>ニュース 8/10。</strong>深刻な問題は見当たりませんでした。</li><li><strong>今後 7/10。</strong>売上高は前年より17〜19%伸びています。速い成長ですが、加速は止まっています。</li><li><strong>株価 8/10。</strong>年間利益の約24倍。利益が年に約17%伸び続ければ、3年後には約15倍になります。</li></ul>
+            <h3>ディズニー：100点中75点</h3>
+            <p>堅実な事業で利益が回復し、株価も妥当です。</p>
+            <ul><li><strong>事業 8/10。</strong>ディズニー、ピクサー、マーベル、スター・ウォーズ、テーマパークは簡単にはまねできません。AIで作られる安いコンテンツはリスクです。</li><li><strong>ニュース 8/10。</strong>目立った問題は出ていません。</li><li><strong>今後 7/10。</strong>直近の四半期で売上高の伸びは16%に加速しましたが、アナリストはこの先の減速を予想していました。</li><li><strong>株価 7/10。</strong>年間利益の約24倍。利益が伸び続けるなら、強いブランドとして妥当です。</li></ul>
+            <h3>アップル：100点中73点</h3>
+            <p>すばらしい事業ですが、成長は鈍り、株価は安くありません。</p>
+            <ul><li><strong>事業 9/10。</strong>愛されるブランドで、客はめったに離れません。1株利益は5年間で60%増え、借金も少なめです。</li><li><strong>ニュース 8/10。</strong>注意したいセキュリティ上の欠陥はありますが、利益の大部分を脅かすものではありません。</li><li><strong>今後 6/10。</strong>売上高の伸びは16%から12%に鈍り、アナリストは次の四半期を約9%と予想していました。</li><li><strong>株価 6/10。</strong>年間利益の約38倍。株価は、もとになる利益より速く上がっています。</li></ul>
+            <h3>コストコ：100点中70点</h3>
+            <p>合計だけでは足りないことがよくわかる例です。70点でも、株価の項目で通らないため、投資アイデアにはなりません。</p>
+            <ul><li><strong>事業 9/10。</strong>会員は安さを求めて何度も戻ってきます。現金が負債を上回っています。</li><li><strong>ニュース 8/10。</strong>エビの仕入れ先をめぐる訴訟は見ておきたいものの、深刻ではありません。</li><li><strong>今後 7/10。</strong>安定した成長です。アナリストは今年、売上高と利益がともに約10%増えると予想していました。</li><li><strong>株価 4/10。</strong>年間利益の約48倍。良い年が5年続いても、まだ約27倍です。</li></ul>
+            <h3>ナイキ：100点中53点</h3>
+            <p>苦しい時期にある有名ブランドです。</p>
+            <ul><li><strong>事業 5/10。</strong>ブランドは強いものの、競合に客を奪われています。1株利益は5年間で50%減りました。</li><li><strong>ニュース 7/10。</strong>大きな訴訟や資金面の問題は見当たりませんでした。</li><li><strong>今後 4/10。</strong>直近の四半期の売上高は11%減り、アナリストは今年も利益が減ると予想していました。</li><li><strong>株価 5/10。</strong>年間利益の約17倍は安く見えますが、その利益が減っているときは別です。</li></ul>
+            <h3>SpaceX：100点中53点</h3>
+            <p>すごい事業ですが、価格が妥当かどうかを確かめるのがとても難しい会社です。</p>
+            <ul><li><strong>事業 6/10。</strong>再使用ロケットで並ぶ競合はほとんどいません。Starlink、xAI、Xも傘下にあります。</li><li><strong>ニュース 6/10。</strong>425億ドルのブロードバンド事業でSpaceXがどう扱われたのか、米上院議員が説明を求めています。見ておきたい点です。</li><li><strong>今後 5/10。</strong>9月までの四半期の売上高は161%増え、約146億ドルになりました。ただし成長にはむらがあります。</li><li><strong>株価 4/10。</strong>9月までの四半期は黒字でしたが、過去12か月では黒字ではありません。約2.1兆ドルの時価総額は、これから出るはずの利益が頼りです。</li></ul>
+            <h3>Anthropic：100点中38点</h3>
+            <p>とても速い成長ですが、わからない点も多く残っています。AnthropicはAI「Claude」を作っている会社です。</p>
+            <ul><li><strong>事業 5/10。</strong>AIモデルとブランドは先頭集団ですが、OpenAI、Google、より安い競合がすぐ後ろにいます。</li><li><strong>ニュース 2/10。</strong>AI半導体の新たな輸出制限が報じられました。Anthropicは半導体を売る側ではなく買う側ですが、Charlieは深刻なリスクと判断しました。</li><li><strong>今後 4/10。</strong>四半期の売上高は1年で14億ドルから170億ドルに増えましたが、営業損益はまだ赤字でした。</li><li><strong>株価 4/10。</strong>過去12か月に利益がなく、約2.1兆ドルの時価総額と比べられるものがありません。</li></ul>
+            <h3>テスラ：100点中35点</h3>
+            <p>このページで最も低い点数で、主な理由は株価です。</p>
+            <ul><li><strong>事業 4/10。</strong>売上高は5年間で2倍以上になりましたが、安い競合が追いつき、1株利益は12%減りました。</li><li><strong>ニュース 4/10。</strong>12月にロボタクシーの事故があり、米国の安全当局も問い合わせています。注意すべき内容です。</li><li><strong>今後 4/10。</strong>成長にむらがあります。アナリストは今年、売上高は増えるものの1株利益は横ばいと予想していました。</li><li><strong>株価 2/10。</strong>年間利益の約433倍。年に20%成長しても、5年後にまだ約174倍です。</li></ul>
+            <h2>イーロン・マスクの会社：採点できるのはどれ？</h2>
+            <div class="tbl"><table><thead><tr><th>会社</th><th>株を買える？</th><th>Charlieの点数</th></tr></thead><tbody><tr><td>テスラ</td><td>はい（TSLA）</td><td>35</td></tr><tr><td>SpaceX</td><td>はい（SPCX）</td><td>53</td></tr><tr><td>xAIとX</td><td>SpaceXの一部としてのみ</td><td>SpaceXに含まれる</td></tr><tr><td>Neuralink</td><td>いいえ、非上場</td><td>なし</td></tr><tr><td>The Boring Company</td><td>いいえ、非上場</td><td>なし</td></tr></tbody></table></div>
+            <p>非上場企業は決算を公開する義務が限られるため、採点に必要な情報が足りません。ネットでこうした会社の「株」を勧められたら、十分に注意してください。</p>
+            <h2>点数の読み方</h2>
+            <p>スコアは測定ではなく、判断です。同じ会社を2回採点すると、合計が数点変わることがあります。たとえばアルファベットには2種類の株があり、同じ日に73点と75点になりました。5点の差をあまり気にする必要はありません。</p>
+            <p>点数が低いから下がる、高いから上がる、というわけではありません。株価もニュースも変わるので、今日の点数は違うかもしれません。ここでの例は採点の仕組みを示すもので、売買をすすめるものではありません。</p>
+            <p><strong>ほかの会社も調べたいですか？</strong><a href="https://apps.apple.com/app/apple-store/id6747843100?pt=127942485&amp;ct=ai-stock-score&amp;mt=8" target="_blank" rel="noopener noreferrer">App StoreでCharlieを入手</a>し、「指数の構成銘柄」を開いて、気になる会社を選んでください。エヌビディア、アルファベット、パランティアなどは、<a href="/ja/blog/ai-stocks-2027.html">2027年のAI株：12社を採点</a>をご覧ください。</p>
+            <h2>ほかのスコアの仕組み</h2>
+            <p><strong>Danelfin</strong>は、値動きのパターンや市場の空気など、1日に数千のシグナルをAIで調べます。今後3か月を見るスコアなので、じっくり持つ人より短期の売買をする人に向いています。<a href="https://danelfin.com/how-it-works" target="_blank" rel="noopener noreferrer">Danelfinの仕組み</a>。</p>
+            <p><strong>GuruFocus GF Score</strong>は、財務の強さ、収益性、成長、割安さ、勢いを組み合わせます。<a href="https://www.gurufocus.com/tutorial/article/27/gf-score" target="_blank" rel="noopener noreferrer">GF Scoreの仕組み</a>。</p>
+            <p><strong>Simply Wall St</strong>は、割安さ、将来の成長、過去の業績、財務の健全性、配当の5分野で、合否をつける確認を6つずつ行います。結果は雪の結晶の形で表されます。<a href="https://support.simplywall.st/hc/en-us/articles/360001740916-How-does-the-Snowflake-work" target="_blank" rel="noopener noreferrer">雪の結晶の仕組み</a>。</p>
+            <p><strong>Jitta Score</strong>は、10年分の財務データで事業の質を評価します。価格は別のJitta Lineで見ます。<a href="https://apps.apple.com/us/app/id1095214727" target="_blank" rel="noopener noreferrer">App StoreでJittaを見る</a>。</p>
+            <h2>どんなスコアにもわからないこと</h2>
+            <ul><li><strong>次に株価がどう動くか。</strong>約束できるスコアはありません。私たちのスコアも同じです。</li><li><strong>まだ公表されていないこと。</strong>スコアが知っているのは、公開された情報だけです。</li><li><strong>あなたに合うかどうか。</strong>いつお金が必要になるかは、スコアにはわかりません。</li></ul>
+            <h2>スコアの上手な使い方</h2>
+            <ol><li>最終判断のためではなく、長いリストを絞り込むために使う。</li><li>数字を信じる前に、理由を読む。</li><li>一番弱い項目を探す。リスクはたいていそこにあります。</li><li>重要な数字を2つか3つ、会社の報告書で確かめる。</li><li>次の決算のあとに、もう一度採点する。</li></ol>
+            <p>チェックリストの全体は、<a href="/ja/blog/how-to-check-a-stock.html">株を買う前に企業を調べる方法</a>をご覧ください。</p>
+            <h2>よくある質問</h2>
+            <h3>株を採点できるAIはありますか？</h3><p>あります。Charlieは事業、ニュース、今後、株価の4項目で会社を0〜100点で採点し、それぞれの理由も説明します。Danelfinは、今後3か月についてのAIスコアを1〜10で示します。</p>
+            <h3>良いスコアは何点ですか？</h3><p>測っているものが違うので、アプリによって変わります。Charlieでは、4項目すべてで10点中6点以上ないと投資アイデアになりません。合計が高いだけでは足りません。</p>
+            <h3>スコアの高い株は必ず上がりますか？</h3><p>いいえ。良い会社が下がることも、弱い会社が上がることもあります。スコアは今わかっていることを整理する方法で、株価を約束するものではありません。</p>
+            <p>範囲と方法は、できるだけ各社の公式ページを使い、2026年12月29日に確認しました。製品名は各社に帰属し、このページを推奨している会社はありません。このページは学習のためのもので、投資助言ではありません。</p>
+            <div class="cta-box">
+                <h2>あなたの味方になるAI、Charlie</h2>
+                <p>投資を学び、企業を調べ、毎日の用事も手伝ってもらえます。まずは無料の3レッスンから。ログイン不要、広告なし。</p>
+                <a class="cta-btn" href="https://apps.apple.com/app/apple-store/id6747843100?pt=127942485&amp;ct=ai-stock-score&amp;mt=8" target="_blank" rel="noopener noreferrer">App StoreでCharlieを入手</a>
+            </div>
+        </div>
+    </article>
+    <footer>
+        <div class="container">
+            <p><a href="/blog/ai-that-scores-stocks.html" hreflang="en">English</a> &middot; <a href="/es/blog/ai-that-scores-stocks.html" hreflang="es">Español</a> &middot; <a href="/fr/blog/ai-that-scores-stocks.html" hreflang="fr">Français</a> &middot; 日本語 &middot; <a href="/zh-tw/blog/ai-that-scores-stocks.html" hreflang="zh-Hant">繁體中文</a> &middot; <a href="/ko/blog/ai-that-scores-stocks.html" hreflang="ko">한국어</a> &middot; <a href="/de/blog/ai-that-scores-stocks.html" hreflang="de">Deutsch</a></p>
+            <p>&copy; 2026 TradingTransformer Technologies LLC. All rights reserved.</p>
+            <p><a href="/ja/">ホーム</a> &middot; <a href="/ja/blog/">ブログ</a> &middot; <a href="/wsw_ai/privacy-policy.html">プライバシーポリシー</a></p>
+        </div>
+    </footer>
+</body>
+</html>
