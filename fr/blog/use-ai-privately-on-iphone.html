@@ -261,6 +261,8 @@
         }
         @media (max-width: 374px) { header .container { padding-left: 14px; padding-right: 14px; } }
     </style>
+    <!-- Our own browsers and test runs are not counted: open any page once with ?count=off (undo with ?count=on) -->
+    <script id="tt-own">(function(){try{var s=localStorage,m=/[?&]count=(off|on)\b/.exec(location.search);if(m){if(m[1]=='off')s.setItem('tt_own','1');else s.removeItem('tt_own');addEventListener('DOMContentLoaded',function(){var d=document.createElement('div');d.textContent=m[1]=='off'?'Done: this browser is no longer counted.':'This browser is counted again.';d.style.cssText='position:fixed;left:16px;right:16px;bottom:24px;z-index:99999;background:#111;color:#fff;padding:16px;border-radius:12px;text-align:center;font:600 17px -apple-system,sans-serif';document.body.appendChild(d)})}if(s.getItem('tt_own')||/HeadlessChrome/.test(navigator.userAgent))window.rdt=function(){}}catch(e){}})()</script>
     <!-- Reddit Pixel -->
     <script id="tt-reddit">
     if (/(^|\.)tradingtransformer\.com$/.test(location.hostname)) {

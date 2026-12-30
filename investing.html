@@ -725,6 +725,8 @@
         }
 
     </style>
+    <!-- Our own browsers and test runs are not counted: open any page once with ?count=off (undo with ?count=on) -->
+    <script id="tt-own">(function(){try{var s=localStorage,m=/[?&]count=(off|on)\b/.exec(location.search);if(m){if(m[1]=='off')s.setItem('tt_own','1');else s.removeItem('tt_own');addEventListener('DOMContentLoaded',function(){var d=document.createElement('div');d.textContent=m[1]=='off'?'Done: this browser is no longer counted.':'This browser is counted again.';d.style.cssText='position:fixed;left:16px;right:16px;bottom:24px;z-index:99999;background:#111;color:#fff;padding:16px;border-radius:12px;text-align:center;font:600 17px -apple-system,sans-serif';document.body.appendChild(d)})}if(s.getItem('tt_own')||/HeadlessChrome/.test(navigator.userAgent))window.rdt=function(){}}catch(e){}})()</script>
     <!-- Reddit Pixel -->
     <script>
     !function(w,d){if(!w.rdt){var p=w.rdt=function(){p.sendEvent?p.sendEvent.apply(p,arguments):p.callQueue.push(arguments)};p.callQueue=[];var t=d.createElement("script");t.src="https://www.redditstatic.com/ads/pixel.js?pixel_id=a2_j3ydv8qcnz17",t.async=!0;var s=d.getElementsByTagName("script")[0];s.parentNode.insertBefore(t,s)}}(window,document);var _ruid=localStorage.getItem('rdt_uid');if(!_ruid){_ruid=(window.crypto&&crypto.randomUUID)?crypto.randomUUID():(Date.now()+'-'+Math.random());localStorage.setItem('rdt_uid',_ruid);}rdt('init','a2_j3ydv8qcnz17',{externalId:_ruid});rdt('track', 'PageVisit');
