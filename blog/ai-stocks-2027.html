@@ -350,5 +350,9 @@
       gtag('event', 'conversion', {'send_to': 'AW-18276388951/CGwvCOSi0dcdENeg7opE', 'transport_type': 'beacon'});
     }, true);
     </script>
-</body>
+<script id="tt-meta-ct">
+    /* Visitors from our Meta ad get their own App Store link, so Apple counts them apart. Nothing is stored or sent. */
+    if (/[?&]utm_source=meta(&|$)/.test(location.search)) document.querySelectorAll('a[href*="apps.apple.com"]').forEach(function (a) { a.href = a.href.replace(/([?&]ct=)[^&]*/, '$1meta-ai-stocks-2027'); });
+    </script>
+  </body>
 </html>
