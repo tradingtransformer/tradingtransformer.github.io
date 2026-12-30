@@ -5,7 +5,7 @@
   <!-- ===== Home page (all locales) ===== -->
   <url>
     <loc>https://www.tradingtransformer.com/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tradingtransformer.com/"/>
@@ -88,7 +88,7 @@
   </url>
   <url>
     <loc>https://www.tradingtransformer.com/es/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tradingtransformer.com/"/>
@@ -127,7 +127,7 @@
   </url>
   <url>
     <loc>https://www.tradingtransformer.com/fr/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tradingtransformer.com/"/>
@@ -166,7 +166,7 @@
   </url>
   <url>
     <loc>https://www.tradingtransformer.com/ja/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tradingtransformer.com/"/>
@@ -205,7 +205,7 @@
   </url>
   <url>
     <loc>https://www.tradingtransformer.com/zh-tw/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tradingtransformer.com/"/>
@@ -244,7 +244,7 @@
   </url>
   <url>
     <loc>https://www.tradingtransformer.com/ko/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tradingtransformer.com/"/>
@@ -283,7 +283,7 @@
   </url>
   <url>
     <loc>https://www.tradingtransformer.com/de/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tradingtransformer.com/"/>
@@ -322,7 +322,7 @@
   </url>
   <url>
     <loc>https://www.tradingtransformer.com/it/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tradingtransformer.com/"/>
@@ -361,7 +361,7 @@
   </url>
   <url>
     <loc>https://www.tradingtransformer.com/pt/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tradingtransformer.com/"/>
@@ -1258,7 +1258,7 @@
   </url>
   <url>
     <loc>https://www.tradingtransformer.com/zh-cn/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tradingtransformer.com/"/>
@@ -3254,7 +3254,7 @@
   </url>
   <url>
     <loc>https://www.tradingtransformer.com/investing.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tradingtransformer.com/investing.html"/>
@@ -3265,7 +3265,7 @@
   </url>
   <url>
     <loc>https://www.tradingtransformer.com/es/investing.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tradingtransformer.com/investing.html"/>
@@ -3276,7 +3276,7 @@
   </url>
   <url>
     <loc>https://www.tradingtransformer.com/fr/investing.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tradingtransformer.com/investing.html"/>
@@ -3287,7 +3287,7 @@
   </url>
   <url>
     <loc>https://www.tradingtransformer.com/ja/investing.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tradingtransformer.com/investing.html"/>
@@ -11587,25 +11587,73 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tradingtransformer.com/blog/cybersecurity-stocks-2027.html"/>
   </url>
   <url>
-    <loc>https://www.tradingtransformer.com/questions.html</loc>
+    <loc>https://www.tradingtransformer.com/it/investing.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.tradingtransformer.com/es/questions.html</loc>
+    <loc>https://www.tradingtransformer.com/it/questions.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.tradingtransformer.com/fr/questions.html</loc>
+    <loc>https://www.tradingtransformer.com/de/investing.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.tradingtransformer.com/ja/questions.html</loc>
+    <loc>https://www.tradingtransformer.com/de/questions.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.tradingtransformer.com/pt/investing.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.tradingtransformer.com/pt/questions.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.tradingtransformer.com/ko/investing.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.tradingtransformer.com/ko/questions.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.tradingtransformer.com/zh-tw/investing.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.tradingtransformer.com/zh-tw/questions.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.tradingtransformer.com/zh-cn/investing.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.tradingtransformer.com/zh-cn/questions.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
