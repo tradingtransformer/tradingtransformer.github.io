@@ -1,0 +1,7 @@
+/* The shared header and language menu, for the home page */
+:root{--text:#1d1d1f;--accent:#0071e3;--accent-hover:#0062c4;--hairline:#dcdce0}
+.tt-h{position:sticky;top:0;z-index:1000;background:#fffffff2;border-bottom:1px solid var(--hairline);backdrop-filter:none;-webkit-backdrop-filter:none}.tt-h .tt-w{max-width:1120px;margin:0 auto;padding:0 24px;height:58px;display:flex;align-items:center;gap:26px}
+.tt-h a{text-decoration:none}.tt-h .tt-logo{font-weight:700;font-size:20px;color:var(--text);white-space:nowrap;margin-inline-end:auto}.tt-h .tt-logo span{font-weight:500;font-size:15px;color:#5f5f66;margin-inline-start:3px}
+.tt-h .tt-nav{display:flex;gap:24px}.tt-h .tt-nav a{font-size:15px;color:var(--text)}.tt-h .tt-nav a:hover{color:var(--accent)}.tt-h .tt-get{background:var(--accent);color:#fff;font-weight:600;font-size:15px;line-height:1.5;padding:8px 16px;border-radius:99px;white-space:nowrap}.tt-h .tt-get:hover{background:var(--accent-hover)}
+html body .ttx-lang{top:auto!important;bottom:18px!important;right:14px}
+@media(max-width:1000px){.tt-h .tt-nav{gap:16px}.tt-h .tt-nav a{font-size:14px}}@media(max-width:860px){.tt-h .tt-nav{display:none}}@media(max-width:420px){.tt-h .tt-w{gap:10px;padding:0 16px}.tt-h .tt-logo{font-size:18px}.tt-h .tt-logo span{font-size:12px}.tt-h .tt-get{padding:7px 12px;font-size:14px}}

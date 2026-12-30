@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es">
+<html data-tt="investing" lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -50,9 +50,9 @@
 
     <!-- Preconnect to external domains for performance -->
     <link rel="preconnect" href="https://www.googletagmanager.com">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&display=swap" rel="stylesheet">
+    
+    
+    
     <link rel="dns-prefetch" href="https://wsw.ai">
 
     <!-- Preload critical images -->
@@ -182,547 +182,7 @@
     }
     </script>
 
-    <style>
-        /* --- Design Tokens --- */
-        :root {
-            --text: #1d1d1f;
-            --text-secondary: #6e6e73;
-            --bg: #fff;
-            --bg-alt: #f5f5f7;
-            --accent: #0071e3;
-            --accent-hover: #0077ed;
-            --accent-dark: #2997ff; /* link on dark backgrounds */
-            --hairline: #d2d2d7;
-            --positive: #30d158;
-            --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
-        }
-
-        * { box-sizing: border-box; }
-
-        html { scroll-behavior: smooth; scroll-padding-top: 70px; }
-
-        body {
-            font-family: var(--font);
-            margin: 0;
-            padding: 0;
-            background-color: var(--bg);
-            color: var(--text);
-            line-height: 1.5;
-            -webkit-font-smoothing: antialiased;
-            -moz-osx-font-smoothing: grayscale;
-        }
-
-        .container {
-            width: 90%;
-            max-width: 1024px;
-            margin: 0 auto;
-        }
-
-        h1, h2, h3, h4 {
-            color: var(--text);
-            font-weight: 600;
-            letter-spacing: -0.02em;
-            line-height: 1.08;
-            margin: 0 0 0.5em;
-        }
-
-        h1 { font-size: 3.5em; }
-        h2 { font-size: 2.6em; }
-        h3 { font-size: 1.5em; }
-        h4 { font-size: 1.25em; }
-
-        p { margin: 0 0 1em; }
-
-        a {
-            color: var(--accent);
-            text-decoration: none;
-        }
-        a:hover { text-decoration: underline; }
-
-        .highlight { color: inherit; }
-
-        /* --- Buttons --- */
-        .btn-primary {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 6px;
-            background-color: var(--accent);
-            color: #fff;
-            padding: 12px 26px;
-            border-radius: 980px;
-            font-size: 1.05em;
-            font-weight: 400;
-            line-height: 1.2;
-            transition: background-color 0.25s ease;
-        }
-        .btn-primary:hover {
-            background-color: var(--accent-hover);
-            text-decoration: none;
-        }
-        .btn-link {
-            color: var(--accent);
-            font-size: 1.05em;
-            font-weight: 400;
-        }
-        .btn-link:hover { text-decoration: underline; }
-
-        /* --- Header & Navigation --- */
-        header {
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-            background: rgba(255, 255, 255, 0.72);
-            -webkit-backdrop-filter: saturate(180%) blur(20px);
-            backdrop-filter: saturate(180%) blur(20px);
-            border-bottom: 1px solid var(--hairline);
-        }
-        header .container {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 28px;
-            width: auto;
-            max-width: none;
-            height: 52px;
-            margin: 0;
-            padding: 0 150px 0 3vw;
-        }
-        .logo {
-            font-family: "Cormorant Garamond", "EB Garamond", "Baskerville", "Playfair Display", Georgia, "Times New Roman", serif;
-            font-size: 1.15em;
-            font-weight: 700;
-            color: var(--text);
-            text-transform: uppercase;
-            letter-spacing: 0.04em;
-            padding-left: 0.04em;
-        }
-        .logo:hover { text-decoration: none; }
-        .logo .tt-cap {
-            font-size: 1.35em;
-            font-weight: 700;
-            letter-spacing: 0;
-        }
-        nav ul {
-            list-style: none;
-            padding: 0;
-            margin: 0;
-            display: flex;
-            flex-wrap: nowrap;
-            gap: clamp(10px, 1.5vw, 24px);
-        }
-        nav ul li { margin: 0; }
-        nav ul li a {
-            color: var(--text);
-            font-weight: 400;
-            font-size: 0.85em;
-            white-space: nowrap;
-            transition: color 0.25s ease;
-        }
-        nav ul li a:hover {
-            color: var(--accent);
-            text-decoration: none;
-        }
-
-        /* --- Hero Section --- */
-        .hero {
-            background: var(--bg);
-            color: var(--text);
-            text-align: center;
-            padding: 88px 20px 56px;
-        }
-        .hero h1 {
-            font-size: 4.2em;
-            margin: 0;
-            text-wrap: balance;
-        }
-        .hero-sub {
-            font-size: 2.2em;
-            font-weight: 600;
-            color: var(--text);
-            margin: 0 0 0.25em;
-            letter-spacing: -0.02em;
-            line-height: 1.05;
-        }
-        .hero-tagline {
-            font-size: 1.45em;
-            font-weight: 600;
-            color: var(--accent);
-            margin: 0 0 0.6em;
-        }
-        .hero-desc {
-            font-size: 1.2em;
-            color: var(--text-secondary);
-            max-width: 680px;
-            margin: 0 auto 1.3em;
-            line-height: 1.45;
-        }
-        .hero-links {
-            display: flex;
-            gap: 28px;
-            justify-content: center;
-            align-items: center;
-            flex-wrap: wrap;
-            margin-bottom: 48px;
-        }
-        .app-badge {
-            display: inline-block;
-            max-width: 480px;
-            width: 100%;
-            height: auto;
-            border-radius: 18px;
-            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.12);
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
-        .app-badge:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 18px 50px rgba(0, 0, 0, 0.18);
-        }
-
-        /* --- Performance Section (dark feature band) --- */
-        .performance-banner {
-            background-color: #000;
-            padding: 90px 20px;
-            text-align: center;
-            color: #f5f5f7;
-        }
-        .performance-banner h2 { color: #f5f5f7; }
-        .ytd-number {
-            font-size: 5em;
-            font-weight: 600;
-            color: var(--positive);
-            display: block;
-            letter-spacing: -0.02em;
-            line-height: 1;
-            margin-bottom: 12px;
-        }
-        .ytd-label {
-            font-size: 1.2em;
-            color: rgba(255, 255, 255, 0.65);
-        }
-
-        /* --- Content Sections --- */
-        section { padding: 90px 0; }
-        .hero { padding-top: 88px; }
-        #founding-inspiration,
-        #strategy,
-        #faq { background-color: var(--bg-alt); }
-        #about,
-        #learn-more,
-        #contact { background-color: var(--bg); }
-
-        /* --- FAQ --- */
-        .faq-item {
-            max-width: 760px;
-            margin: 0 auto;
-            padding: 28px 0;
-            border-bottom: 1px solid var(--hairline);
-            text-align: left;
-        }
-        .faq-item:first-of-type { border-top: 1px solid var(--hairline); }
-        .faq-item h3 {
-            font-size: 1.3em;
-            margin: 0 0 10px;
-        }
-        .faq-item p {
-            color: var(--text-secondary);
-            line-height: 1.6;
-            margin: 0;
-        }
-        /* FAQ accordion (native <details>) */
-        details.faq-item > summary {
-            list-style: none;
-            cursor: pointer;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 16px;
-        }
-        details.faq-item > summary::-webkit-details-marker { display: none; }
-        details.faq-item > summary h3 { margin: 0; }
-        details.faq-item > summary:hover h3 { color: var(--accent); }
-        details.faq-item[open] > summary { margin-bottom: 14px; }
-        .faq-chevron {
-            flex-shrink: 0;
-            color: var(--text-secondary);
-            transition: transform 0.25s ease;
-        }
-        details.faq-item[open] > summary .faq-chevron { transform: rotate(180deg); }
-        details.faq-item > summary { padding: 4px 12px; margin: -4px -12px; border-radius: 12px; transition: background-color 0.18s ease; }
-        details.faq-item > summary:hover { background-color: rgba(0, 113, 227, 0.06); }
-        details.faq-item > summary:hover .faq-chevron { color: var(--accent); }
-        /* --- Testimonial cards (denser, review-wall feel) --- */
-        .testimonial-card {
-            background: var(--bg);
-            padding: 24px 26px;
-            border-radius: 14px;
-            border: 1px solid var(--hairline);
-            box-shadow: 0 1px 2px rgba(0,0,0,0.03);
-        }
-        .testimonial-card .stars { color: #f5a623; font-size: 0.95em; letter-spacing: 2.5px; margin-bottom: 10px; }
-        .testimonial-card .quote { font-size: 1em; line-height: 1.55; color: var(--text); margin: 0 0 14px; text-wrap: pretty; }
-        .testimonial-card .who { color: var(--text-secondary); font-weight: 600; font-size: 0.9em; margin: 0; }
-        .mentor-table {
-            width: 100%;
-            border-collapse: collapse;
-            margin-top: 16px;
-            font-size: 0.95em;
-            text-align: left;
-        }
-        .mentor-table th,
-        .mentor-table td {
-            padding: 10px 14px;
-            border-bottom: 1px solid var(--hairline);
-            vertical-align: top;
-        }
-        .mentor-table th { color: var(--text); font-weight: 600; }
-        .mentor-table td { color: var(--text-secondary); }
-        .mentor-table td:first-child {
-            color: var(--text);
-            font-weight: 600;
-            white-space: nowrap;
-        }
-
-        .section-title {
-            text-align: center;
-            font-size: 2.6em;
-            margin-bottom: 0.6em;
-            text-wrap: balance;
-        }
-
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 24px;
-        }
-        .grid-2 {
-            grid-template-columns: repeat(2, 1fr);
-            max-width: 760px;
-            margin: 0 auto;
-        }
-        .grid-item {
-            background-color: var(--bg);
-            padding: 32px;
-            border-radius: 18px;
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
-            border: 1px solid var(--hairline);
-        }
-        .grid-item h3, .grid-item h4 {
-            margin-top: 0;
-            color: var(--text);
-        }
-
-        /* --- Card icon + key takeaway --- */
-        .card-icon {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            width: 48px;
-            height: 48px;
-            border-radius: 14px;
-            background: rgba(0, 113, 227, 0.1);
-            color: var(--accent);
-            margin-bottom: 18px;
-        }
-        .card-icon svg {
-            width: 26px;
-            height: 26px;
-        }
-        .key-point {
-            color: var(--accent);
-            font-weight: 600;
-            font-size: 1.05em;
-            margin: 0 0 10px;
-        }
-
-        /* --- App feature section --- */
-        .cta-section {
-            background-color: var(--bg);
-            color: var(--text);
-            padding: 90px 20px;
-            text-align: center;
-        }
-        .cta-section h2 { color: var(--text); }
-        .stat-row {
-            display: flex;
-            justify-content: center;
-            gap: 56px;
-            flex-wrap: wrap;
-            margin-bottom: 44px;
-        }
-        .stat .num {
-            font-size: 2.6em;
-            font-weight: 600;
-            color: var(--text);
-            letter-spacing: -0.02em;
-            line-height: 1;
-        }
-        .stat .cap {
-            font-size: 0.9em;
-            color: var(--text-secondary);
-            margin-top: 8px;
-        }
-
-        /* --- Footer --- */
-        footer {
-            background-color: var(--bg-alt);
-            color: var(--text-secondary);
-            text-align: center;
-            padding: 36px 20px;
-            font-size: 0.8em;
-            border-top: 1px solid var(--hairline);
-        }
-        footer p { margin: 5px 0; }
-        footer a {
-            color: var(--text-secondary);
-            text-decoration: underline;
-        }
-        footer a:hover { color: var(--accent); }
-
-        /* --- Disclaimer --- */
-        .disclaimer {
-            padding: 32px 20px;
-            background-color: var(--bg-alt);
-            text-align: center;
-            font-size: 0.72em;
-            color: var(--text-secondary);
-            line-height: 1.55;
-        }
-        .disclaimer p { margin-bottom: 0.5em; }
-
-        /* --- Values Columns Layout --- */
-        .values-columns {
-            display: flex;
-            gap: 30px;
-            margin-top: 10px;
-        }
-        .values-column { flex: 1; }
-        .values-column p { color: var(--text-secondary); }
-        .values-column strong { color: var(--accent); font-weight: 600; }
-
-        @media (max-width: 768px) {
-            .values-columns {
-                flex-direction: column;
-                gap: 16px;
-            }
-        }
-
-        /* --- Mobile Menu Button --- */
-        .mobile-menu-btn {
-            display: none;
-            flex-direction: column;
-            justify-content: space-between;
-            width: 26px;
-            height: 18px;
-            cursor: pointer;
-            z-index: 1001;
-        }
-        .mobile-menu-btn span {
-            display: block;
-            height: 2px;
-            width: 100%;
-            background-color: var(--text);
-            border-radius: 3px;
-            transition: all 0.3s ease;
-        }
-
-        @media (max-width: 1100px) {
-            .hero { padding: 60px 18px 44px; }
-            .hero h1 { font-size: 2.8em; }
-            .hero-sub { font-size: 1.6em; }
-            .hero-tagline { font-size: 1.15em; }
-            .hero-desc { font-size: 1.05em; }
-
-            header .container {
-                width: 90%;
-                margin: 0 auto;
-                padding: 0;
-            }
-            .logo { font-size: 1.1em; }
-
-            .mobile-menu-btn { display: flex; }
-
-            nav#main-nav {
-                position: fixed;
-                top: 0;
-                right: 0;
-                width: 72%;
-                transform: translateX(100%);
-                height: 100vh;
-                height: 100dvh;
-                overflow-y: auto;
-                overscroll-behavior: contain;
-                background: #ffffff;
-                z-index: 1000;
-                transition: transform 0.3s ease;
-                box-shadow: -5px 0 30px rgba(0, 0, 0, 0.1);
-                padding-top: 70px;
-                border-left: 1px solid var(--hairline);
-            }
-            nav#main-nav.active { transform: translateX(0); }
-            body.menu-open { overflow: hidden; }
-            body.menu-open .ttx-lang { display: none; }
-            html, body { overflow-x: clip; }
-            nav ul {
-                flex-direction: column;
-                align-items: center;
-                margin-top: 0;
-                gap: 0;
-            }
-            nav ul li {
-                margin: 0;
-                width: 100%;
-                text-align: center;
-            }
-            nav ul li a {
-                display: block;
-                padding: 11px 0;
-                font-size: 1.05em;
-            }
-
-            /* Hamburger to X */
-            .mobile-menu-btn.active span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
-            .mobile-menu-btn.active span:nth-child(2) { opacity: 0; }
-            .mobile-menu-btn.active span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
-
-            .ytd-number { font-size: 3.2em; }
-
-            h1 { font-size: 2.4em; }
-            h2 { font-size: 1.9em; }
-            .section-title { font-size: 1.9em; }
-
-            .grid { grid-template-columns: 1fr; }
-
-            .stat-row { gap: 32px; }
-            .stat .num { font-size: 2.1em; }
-
-            .performance-banner { padding: 60px 18px; }
-            section { padding: 60px 0; }
-
-            #contact p { font-size: 0.98em; }
-            .disclaimer { padding: 24px 14px; font-size: 0.7em; }
-            footer { padding: 28px 16px; }
-        }
-
-        /* --- Mobile grid override for origin story --- */
-        @media (max-width: 768px) {
-            .origin-story-grid {
-                grid-template-columns: 1fr !important;
-            }
-        }
-
-        /* --- Scroll Fade-In Animation --- */
-        .fade-in-section {
-            opacity: 0;
-            transform: translateY(30px);
-            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
-        }
-        .fade-in-section.visible {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-    </style>
+    
     <!-- Our own browsers and test runs are not counted: open any page once with ?count=off (undo with ?count=on) -->
     <script id="tt-own">(function(){try{var s=localStorage,m=/[?&]count=(off|on)\b/.exec(location.search);if(m){if(m[1]=='off')s.setItem('tt_own','1');else s.removeItem('tt_own');addEventListener('DOMContentLoaded',function(){var d=document.createElement('div');d.textContent=m[1]=='off'?'Done: this browser is no longer counted.':'This browser is counted again.';d.style.cssText='position:fixed;left:16px;right:16px;bottom:24px;z-index:99999;background:#111;color:#fff;padding:16px;border-radius:12px;text-align:center;font:600 17px -apple-system,sans-serif';document.body.appendChild(d)})}if(s.getItem('tt_own')||/HeadlessChrome/.test(navigator.userAgent))window.rdt=function(){}}catch(e){}})()</script>
     <!-- Reddit Pixel -->
@@ -730,246 +190,84 @@
     !function(w,d){if(!w.rdt){var p=w.rdt=function(){p.sendEvent?p.sendEvent.apply(p,arguments):p.callQueue.push(arguments)};p.callQueue=[];var t=d.createElement("script");t.src="https://www.redditstatic.com/ads/pixel.js?pixel_id=a2_j3ydv8qcnz17",t.async=!0;var s=d.getElementsByTagName("script")[0];s.parentNode.insertBefore(t,s)}}(window,document);var _ruid=localStorage.getItem('rdt_uid');if(!_ruid){_ruid=(window.crypto&&crypto.randomUUID)?crypto.randomUUID():(Date.now()+'-'+Math.random());localStorage.setItem('rdt_uid',_ruid);}rdt('init','a2_j3ydv8qcnz17',{externalId:_ruid});rdt('track', 'PageVisit');
     </script>
     <!-- End Reddit Pixel -->
-</head>
-<body>
 
-    <header>
-        <div class="container">
-            <a href="/es/" class="logo" aria-label="TradingTransformer home"><span class="tt-cap">T</span>RADING<span class="tt-cap">T</span>RANSFORMER</a>
-            <div class="mobile-menu-btn">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-            <nav id="main-nav">
-                <ul>
-                    <li><a href="/es/#ai-pet">Mascota de IA</a></li>
-                    <li><a href="/es/#wisest-minds">Mentes sabias</a></li>
-                    <li><a href="/es/#learn-more">App Charlie</a></li>
-                    <li><a href="/es/#about">Acerca de</a></li>
-                    <li><a href="/es/#strategy">Estrategia</a></li>
-                    <li><a href="/es/investing.html" aria-current="page">Inversión</a></li>
-                    <li><a href="/es/#faq">Preguntas frecuentes</a></li>
-                    <li><a href="/es/annual-letters.html" target="_blank">Carta del CEO</a></li>
-                    <li><a href="/es/blog/">Blog</a></li>
-                    <li><a href="/es/#contact">Contacto</a></li>
-                </ul>
-            </nav>
-        </div>
-    </header>
+<style>*{box-sizing:border-box}:root{color-scheme:light;--ink:#1d1d1f;--mut:#5f5f66;--line:#dcdce0;--green:#0b7a3b;--blue:#0071e3}html{scroll-behavior:smooth;scroll-padding-top:72px}body{margin:0;color:var(--ink);background:#fff;font:18px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}img{display:block;max-width:100%;height:auto}a{color:var(--blue)}
+.w{max-width:1120px;margin:0 auto;padding:0 24px}h1,h2,h3{letter-spacing:-.025em;line-height:1.08;margin:0;text-wrap:balance}h1{font-size:clamp(42px,6vw,72px);font-weight:750}h2{font-size:clamp(32px,4.2vw,50px);font-weight:720}h3{font-size:21px;line-height:1.25}h1 em,h2 em{font-style:normal;color:var(--green)}p{margin:14px 0 0;color:var(--mut);max-width:60ch}
 
-    <main>
-    <div class="performance-banner" id="performance">
-        <div class="container">
-            <h1 style="margin-bottom: 56px; color: #f5f5f7; font-size: 2.6em;">Rendimiento</h1>
-
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 32px; max-width: 880px; margin: 0 auto; align-items: stretch;">
-                <div style="background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.10); border-radius: 24px; padding: 40px 32px; text-align: center;">
-                    <p style="text-transform: uppercase; letter-spacing: 0.22em; font-size: 0.78em; font-weight: 700; color: var(--positive); margin: 0 0 18px;">2025 &mdash; Año completo</p>
-                    <span class="ytd-number" style="font-size: 4.4em;">+55,28&nbsp;%</span>
-                    <p style="font-size: 1.05em; margin: 14px 0 0; color: var(--positive);">
-                        <strong>13,9&times;</strong> el <a href="https://fundresearch.fidelity.com/mutual-funds/summary/31617H201" target="_blank" style="color: #fff; text-decoration: underline; text-underline-offset: 3px;">Fidelity Money Market Fund</a> (+3,98&nbsp;%)
-                    </p>
-                </div>
-
-                <div style="background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.10); border-radius: 24px; padding: 40px 32px; text-align: center;">
-                    <p style="text-transform: uppercase; letter-spacing: 0.22em; font-size: 0.78em; font-weight: 700; color: rgba(255,255,255,0.55); margin: 0 0 18px;">A partir de 2026</p>
-                    <span class="ytd-number" style="font-size: 2.2em; color: rgba(255,255,255,0.85);">No publicado</span>
-                    <p style="font-size: 1.05em; margin: 14px 0 0; color: rgba(255,255,255,0.55);">A partir de 2026, dejaremos de publicar cifras de rendimiento.</p>
-                </div>
-            </div>
-
-            <p style="font-size: 0.85em; color: rgba(255,255,255,0.5); margin-top: 40px;">
-                El rendimiento pasado no es indicativo de resultados futuros.
-            </p>
-            <p style="margin-top: 14px;"><a href="/es/annual-letters.html" target="_blank" class="btn-link" style="color: var(--accent-dark);">Leer nuestras cartas anuales&nbsp;&rsaquo;</a></p>
-        </div>
-    </div>
-
-    <section id="faq" class="fade-in-section">
-        <div class="container">
-            <h2 class="section-title">Preguntas frecuentes</h2>
-            <details class="faq-item">
-                <summary><h3>¿Qué es el vibe trading?</h3><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+.btn{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;font-weight:600;padding:14px 26px;border-radius:99px}.btn:hover{background:#0062c4}.btn.s{padding:8px 16px;font-size:15px}.lnk{text-decoration:none;font-weight:600}a:focus-visible,summary:focus-visible,.row:focus-visible{outline:3px solid #7ab8ff;outline-offset:3px}.act{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;margin-top:28px}
+.hero{padding:64px 0 72px;overflow:hidden}.hero .w{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}.hero p{font-size:21px}.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}.two img{border-radius:26px;box-shadow:0 14px 40px #0002}.two img+img{margin-top:44px}.facts{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:10px;font-size:17px}.facts li{display:flex;gap:10px}.facts svg{flex:none;margin-top:4px}
+section.b{padding:88px 0}.row{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x proximity;padding:36px max(24px,calc((100vw - 1072px)/2)) 24px;scrollbar-width:thin}.row img{flex:none;width:264px;border-radius:24px;scroll-snap-align:center;box-shadow:0 8px 26px #0000001f}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}.card{background:#fff;border-radius:24px;padding:28px;box-shadow:0 10px 34px #00000014}.card .d{font-size:14px;color:var(--mut);margin:4px 0 0}.sc{list-style:none;margin:18px 0 0;padding:0}.sc li{display:grid;grid-template-columns:96px 1fr 34px;gap:14px;align-items:center;padding:10px 0;border-top:1px solid #ececef}.sc i{height:10px;border-radius:9px;background:#ececef;overflow:hidden}.sc b{display:block;height:100%;border-radius:9px}.g{background:#1a9c50}.o{background:#d98a1f}.r{background:#d2453a}.sc strong{text-align:right;font-variant-numeric:tabular-nums}
+.sun{background:#ffefb0}.sky{background:#dff0ff}.lav{background:#e2e4ff}.pink{background:#ffe3ec}.sun p,.sky p,.lav p,.pink p{color:#45454b}.opt{display:grid;gap:10px;margin-top:18px}.opt button{font:inherit;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:12px 16px;cursor:pointer;color:var(--ink)}.opt button b{color:var(--green);margin-right:12px}.opt .yes{border-color:#1a9c50;background:#e8f7ee}.opt .no{border-color:#d2453a;background:#fdeeec}#say{min-height:27px;font-size:16px}
+.priv{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.priv div{background:#fff;border-radius:20px;padding:22px}.priv p{font-size:16px;margin-top:6px}.minds{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}.minds span{background:#fff;border-radius:99px;padding:9px 18px;font-weight:600;font-size:16px}
+.day{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 40px;margin-top:36px}.day p{font-size:17px;margin-top:6px}.sun2{background:#fff4ee}.mint{background:#d9f5e5}.mint p{color:#3f4a44}.qs{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:20px;margin-top:36px}figure{margin:0;background:#fff;border-radius:22px;padding:28px;display:flex;flex-direction:column;justify-content:space-between}blockquote{margin:0;font-size:19px}figure:first-child blockquote{font-size:24px;line-height:1.35;font-weight:600;letter-spacing:-.01em}figcaption{margin-top:20px;color:var(--mut);font-size:15px}
+.ink{background:#0f2a1c;color:#fff}.ink p{color:#c3d6cb}.ink h2 em{color:#7fe0a6}.ink .lnk{color:#9fd0ff}.how{display:grid;grid-template-columns:1fr 1fr;gap:24px 28px;margin-top:34px}.how p{font-size:16px;margin-top:6px}.res{background:#17402b;border-radius:26px;padding:34px}.res .d{font-size:14px;margin:0}.big{font-size:clamp(58px,7.4vw,92px);font-weight:760;letter-spacing:-.045em;line-height:1.05;margin:6px 0 22px;color:#7fe0a6}.cmp{display:grid;grid-template-columns:1fr auto;gap:5px 14px;font-size:15px;margin-bottom:22px}.cmp span{grid-column:1/-1;color:#dbe8e0;margin-top:9px}.cmp i{height:12px;align-self:center}.cmp b{display:block;height:100%;background:#7fe0a6;border-radius:4px}.cmp b.s{background:#83a593}.cmp strong{min-width:66px;text-align:right;font-variant-numeric:tabular-nums}
+.his{list-style:none;margin:34px 0 0;padding:0}.his li{padding:18px 0;border-top:1px solid var(--line)}.his li>b{font-size:15px;color:var(--green)}.his p{font-size:17px;margin-top:4px}.nm{display:grid;grid-template-columns:1fr 1fr;gap:36px 56px;margin-top:40px}.nm strong{font-size:34px;letter-spacing:-.03em;line-height:1.1}.nm p{margin-top:8px}details{border-top:1px solid var(--line);padding:20px 0}details:last-child{border-bottom:1px solid var(--line)}summary{cursor:pointer;font-weight:600;font-size:20px}details p{margin-top:10px}.warren{border-radius:20px}
+.end{background:#0b3d22;color:#fff;text-align:center}.end p{color:#cfe6d8;margin-inline:auto}.end .act{justify-content:center}footer{padding:36px 0 56px;font-size:14px;color:var(--mut)}footer p{font-size:14px;max-width:90ch}footer a{color:var(--mut)}
+.bar{list-style:none;margin:12px 0 0;padding:0}.bar li{display:grid;grid-template-columns:112px 1fr;gap:16px;align-items:center;padding:16px 0;border-top:1px solid #ececef}.bar strong{font-size:32px;letter-spacing:-.03em}.bar li:last-child strong{color:var(--green)}.bar span{font-size:16px;color:#45454b}
+.lk{display:inline-flex;flex-direction:column;align-items:center;line-height:1;direction:ltr}.lk b{font-weight:600;letter-spacing:.26em;margin-right:-.26em}.lk i{align-self:stretch;height:1px;background:currentColor;opacity:.3;margin:.3em 0 .28em}.lk span{font-size:.75em;font-weight:500;letter-spacing:.4em;margin-right:-.4em;opacity:.66}.mark{display:flex;align-items:center;gap:18px;margin-bottom:30px}.mark img{border-radius:15px}.lkcard{background:#fff;border-radius:26px;padding:52px 20px;margin-top:34px;text-align:center}
+@media(max-width:600px){.lkcard{padding:38px 12px}.lkcard .lk{font-size:38px!important}}
+.gd{margin:40px 0 30px;--ln:#a9adb5}.gtop{width:max-content;max-width:100%;margin:0 auto;background:var(--ink);color:#fff;border-radius:22px;padding:16px 28px;text-align:center;position:relative}.gtop strong{display:block;font-size:32px;letter-spacing:-.03em;line-height:1.1}.gtop span{font-size:16px}.gtop:after{content:"";position:absolute;left:50%;top:100%;height:28px;border-left:2px solid var(--ln)}
+.goals{list-style:none;margin:28px 0 0;padding:28px 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.goals li{position:relative;border-radius:24px;padding:24px;background:#ffefb0}.goals li:nth-child(2){background:#ffe3ec}.goals li:nth-child(3){background:#dff0ff}.goals li:before{content:"";position:absolute;left:50%;top:-28px;height:28px;border-left:2px solid var(--ln)}.goals li:after{content:"";position:absolute;top:-28px;left:-10px;right:-10px;border-top:2px solid var(--ln)}.goals li:first-child:after{left:50%}.goals li:last-child:after{right:50%}
+.goals b{display:block;font-size:14px;margin-top:14px;color:#45454b}.goals h3{font-size:24px;margin-top:2px}.goals p{font-size:16px;margin-top:8px;color:#45454b}.goals .top4{background:#0b3d22;color:#fff}.goals .top4 svg{color:#7fe0a6}.goals .top4 b{color:#7fe0a6}.goals .top4 b:after{content:" · “most important”"}.goals .top4 p{color:#cfe6d8}
+.gend{position:relative;width:calc(25% - 15px);margin:32px 0 0 auto;text-align:center;font-weight:650;color:var(--green);border:2px solid var(--green);border-radius:18px;padding:12px}.gend:before{content:"";position:absolute;left:50%;top:-34px;height:32px;border-left:2px solid var(--green)}.gend:after{content:"";position:absolute;left:calc(50% - 4px);top:-13px;width:8px;height:8px;border:solid var(--green);border-width:0 2px 2px 0;transform:rotate(45deg)}
+@media(max-width:860px){.goals{grid-template-columns:1fr;gap:18px;margin-top:18px;padding-top:0}.goals li{display:grid;grid-template-columns:48px 1fr;column-gap:18px;padding:20px}.goals svg{grid-row:1/4}.goals b{margin-top:0}.goals li:before{top:-18px;height:18px}.goals li:after{display:none}.gtop:after{height:18px}.gend{width:100%}.bar li{grid-template-columns:96px 1fr}.bar strong{font-size:27px}}
+@media(max-width:1000px){nav{gap:16px}nav a{font-size:14px}}@media(max-width:420px){header .w{gap:10px;padding:0 16px}.logo{font-size:18px}.logo span{font-size:12px}.btn.s{padding:7px 12px;font-size:14px;white-space:nowrap}}@media(max-width:860px){.qs,.nm{grid-template-columns:1fr}.res{padding:26px}nav{display:none}.hero{padding:40px 0 48px}.hero .w,.split{grid-template-columns:1fr;gap:36px}.hero p{font-size:19px}section.b{padding:60px 0}.day{grid-template-columns:1fr}.row img{width:236px}.flip>:first-child{order:2}.priv div{padding:18px}}@media(max-width:420px){.priv,.how{grid-template-columns:1fr}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}.top{padding:72px 0}.top h1{font-size:clamp(40px,5.4vw,66px)}.top h1 em{color:#7fe0a6}.top .w>div:first-child>p{font-size:21px}.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin:40px 0}.nums strong{display:block;font-size:clamp(34px,4.4vw,52px);letter-spacing:-.04em;line-height:1.1}.nums span{color:var(--mut);font-size:16px}
+.four{display:grid;grid-template-columns:1fr 1fr;gap:20px}.four>div{border-radius:24px;padding:30px}.four h3{font-size:24px}.q{background:#f5f5f7;border-radius:24px;padding:28px;font-size:18px}.q cite{display:block;margin-top:14px;font-style:normal;font-size:14px;color:var(--mut)}.bar{list-style:none;margin:12px 0 0;padding:0}.bar li{display:grid;grid-template-columns:112px 1fr;gap:16px;align-items:center;padding:16px 0;border-top:1px solid #ececef}.bar strong{font-size:32px;letter-spacing:-.03em}.bar li:last-child strong{color:var(--green)}.bar span{font-size:16px;color:#45454b}
+.faq{max-width:860px}.faq details ol{color:var(--mut);padding-left:24px}.faq details li{margin-top:10px}.faq details p,.faq details li{max-width:70ch}.faq details li strong,.faq details p strong{color:var(--ink)}.ttx-lang-links{display:flex;flex-wrap:wrap;gap:6px 18px;margin:22px 0;font-size:14px}.ttx-lang-links a{text-decoration:none}
+@media(max-width:860px){.top{padding:44px 0}.nums{grid-template-columns:1fr 1fr}.four{grid-template-columns:1fr}.four>div{padding:24px}.bar li{grid-template-columns:96px 1fr}.bar strong{font-size:27px}}</style><link rel="stylesheet" href="/header.css?v=1"><style>.goals .top4 b:after{content:" · “lo más importante”"!important}.bar strong,.nums strong{white-space:nowrap}</style></head><body><header class="tt-h"><div class="tt-w"><a class="tt-logo" href="/es/">Charlie AI <span>by TradingTransformer</span></a><nav class="tt-nav" aria-label="Main"><a href="/es/#scores">Puntuaciones</a><a href="/es/#learn">Aprende</a><a href="/es/#private">Privada</a><a href="/es/#investing">Cómo invertimos</a><a href="/es/blog/">Blog</a><a href="/es/#about">Nuestra historia</a></nav><a class="tt-get" href="https://apps.apple.com/app/apple-store/id6747843100?pt=127942485&amp;ct=index&amp;mt=8" target="_blank" rel="noopener noreferrer">Descargar</a></div></header><main><section class="b ink top" id="performance"><div class="w split"><div><h1>Cómo invertimos <em>nuestro propio dinero.</em></h1><p>Llevamos más de seis años enseñando a la IA a invertir. Compramos acciones de buenos negocios, nunca pedimos prestado y operamos poco.</p><div class="act"><a class="lnk" href="/es/annual-letters.html">Nuestras cartas anuales</a></div></div><div class="res"><p class="d">Nuestro propio dinero, año completo 2025, después de los costes de operación</p><div class="big">+55,28 %</div><div class="cmp"><span>Nuestro resultado</span><i><b style="width:100%"></b></i><strong>+55,28 %</strong><span>S&amp;P 500, con dividendos</span><i><b class="s" style="width:32.3%"></b></i><strong>+17,88 %</strong><span><a href="https://fundresearch.fidelity.com/mutual-funds/summary/31617H201" style="color:inherit">Fidelity Money Market Fund</a></span><i><b class="s" style="width:7.2%"></b></i><strong>+3,98 %</strong></div><p class="d">Los resultados pasados no garantizan resultados futuros. Así invertimos nuestro propio dinero; no es un resultado de usar la app Charlie. A partir de 2026 ya no publicamos cifras de rendimiento.</p></div></div></section><section class="b" id="strategy"><div class="w"><h2>Cuatro reglas <em>que cumplimos.</em></h2><p>Nuestro motor Transformer estudia empresas de EE. UU., Hong Kong y Shanghái. Estas reglas deciden qué hacemos con lo que encuentra.</p>
+<div class="nums"><div><strong>0×</strong><span>de dinero prestado, siempre</span></div><div><strong>100 %</strong><span>en largo y pagado por completo</span></div><div><strong>3</strong><span>mercados: EE. UU., Hong Kong, Shanghái</span></div><div><strong>6 años</strong><span>de investigación</span></div></div>
+<div class="four"><div class="sun"><h3>Encontrar lo que otros no ven</h3><p>Modelos estadísticos y grandes modelos de lenguaje buscan patrones en los datos y mejoran sin parar nuestras decisiones y nuestros métodos.</p></div><div class="mint"><h3>No pedir prestado</h3><p>Nunca usamos apalancamiento. Cada posición es en largo y está pagada por completo, así que el riesgo se mantiene controlado y acorde con nuestra propia tolerancia.</p></div><div class="sky"><h3>Dejar que la IA haga más con el tiempo</h3><p>Nuestros agentes aprenden de datos nuevos cada día. A medida que demuestran su valor, las personas dan un paso atrás, avanzando hacia decisiones totalmente autónomas.</p></div><div class="pink"><h3>Leer las probabilidades</h3><p>Más allá de las acciones, los agentes de Charlie leen los mercados de predicción y convierten las probabilidades en ideas claras. En la app, tú controlas cada operación.</p></div></div></div></section>
+<section class="b lav" id="vibe-trading"><div class="w split"><div><h2>¿Qué es <em>el vibe trading?</em></h2><p>Dejar que agentes de IA lean el ánimo de todo el mercado, desde las noticias hasta las señales en vivo de acciones y mercados de predicción, y actúen, en lugar de que una persona vigile cada gráfico.</p><p>Es el equivalente en trading del vibe coding. Los ingenieros aceptan cada vez más código escrito por IA, y los inversores empiezan a confiar en operaciones guiadas por ella.</p></div><div class="card"><h3>No perseguimos gráficos</h3><blockquote style="margin-top:14px">«Creo que los técnicos que trabajan tanto con gráficos de precios, con “formaciones de cabeza y hombros” y “escotes profundos”, trabajan con lo que yo llamaría una reproducción muy ruidosa de los datos importantes.»</blockquote><p>Claude Shannon</p><p>Estamos de acuerdo. Operamos con baja frecuencia: estudiamos el negocio y operamos poco.</p><p class="d">Fuente: <a href="https://ia801807.us.archive.org/15/items/pitchtheperfectinvestment_theessentialguidetowinningonwallstreet/concentratedinvesting_strategiesoftheworldsgreatestconcentratedvalueinvestors.pdf">Concentrated Investing</a> (2016).</p></div></div></section>
+<section class="b" id="founding-inspiration"><div class="w"><h2>Empezó con <em>Claude Shannon.</em></h2><p>En 1984 Shannon, padre de la teoría de la información, fijó cuatro metas para la inteligencia artificial. A una la llamó «lo más importante».</p><div class="gd"><div class="gtop"><strong>1984</strong><span>Las metas de Claude Shannon para la IA, a cumplir antes de 2001</span></div><ol class="goals"><li><svg viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="13" r="6"/><path d="M17 21h14M20 21c0 8-2 11-6 16h20c-4-5-6-8-6-16M11 42h26"/></svg><b>Meta 1</b><h3>Ajedrez</h3><p>Un programa de ajedrez coronado campeón mundial.</p></li><li><svg viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 38l4-12L34 6l8 8-20 20-12 4zM29 11l8 8M26 42h14"/></svg><b>Meta 2</b><h3>Poesía</h3><p>Un programa de poesía con una pieza aceptada por el New Yorker.</p></li><li><svg viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M34 9H14l12 15-12 15h20M34 9v5M34 39v-5"/></svg><b>Meta 3</b><h3>Matemáticas</h3><p>Un programa que demuestre la hipótesis de Riemann, un famoso problema de 1859.</p></li><li class="top4"><svg viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 41h34M9 33l10-10 8 7 14-18M32 11h9v9"/></svg><b>Meta 4</b><h3>Elegir acciones</h3><p>Un programa que elija acciones y supere en un 50 por ciento la tasa preferencial, la que los bancos cobran a sus mejores clientes.</p></li></ol><div class="gend">Donde empezó nuestra empresa</div></div><div class="split" style="align-items:start;margin-top:44px"><div><p style="margin-top:0">Esa visión es la razón por la que creamos agentes de IA que trabajan, e invierten, para las personas.</p><p>También fue un gran inversor. Hizo crecer su propia cartera cerca de un 28 % anual durante unas tres décadas, por delante de la mayoría de los profesionales de su época.</p></div><blockquote class="q">«En 1984, Claude Shannon fijó cuatro metas para que la inteligencia artificial las alcanzara hacia 2001: un programa de ajedrez coronado campeón mundial, un programa de poesía con una pieza aceptada por el New Yorker, un programa matemático que demostrara la esquiva hipótesis de Riemann y, “lo más importante”, un programa para elegir acciones que superara la tasa preferencial en un 50 por ciento. “Estas metas”, dijo solo medio en broma, “podrían marcar el comienzo de la retirada de la estúpida, entrópica y belicosa raza humana en favor de una especie más lógica, ahorradora de energía y amistosa: el computador”.»<cite>De <a href="https://www.amazon.com/Mind-Play-Shannon-Invented-Information/dp/1476766681">A Mind at Play</a> (2017)</cite></blockquote></div></div></section>
+<section class="b mint" id="goal"><div class="w split"><div><h2>Nuestra meta: 44 % al año <em>durante 44 años.</em></h2><p>Shannon marcó el listón del ritmo. Warren Buffett, el de la resistencia. Queremos ambos.</p><p>A ese ritmo, 1000 dólares se convertirían en unos 9300 millones. Es un listón muy alto para cualquier agente de IA, más del doble del ritmo de Buffett. Es a lo que aspiramos, no una promesa ni un pronóstico.</p><h3 style="margin-top:32px">La Ley de Leeway, nuestra hipótesis</h3><p>Una implicación de la predicción de Shannon: a un 50 % anual, el dinero gestionado por agentes de IA se duplicaría cada 18 meses aproximadamente. Piénsalo como una nueva Ley de Moore.</p></div><div class="card"><h3>El listón</h3><ul class="bar"><li><strong>~28 %</strong><span>al año, Claude Shannon, durante unos 30 años</span></li><li><strong>~19,9 %</strong><span>al año, Berkshire Hathaway de Warren Buffett, durante 60 años. El S&amp;P 500 logró un 10,4 %.</span></li><li><strong>44 %</strong><span>al año, nuestra meta, durante 44 años</span></li></ul><p class="d">Fuentes: <a href="https://ia801807.us.archive.org/15/items/pitchtheperfectinvestment_theessentialguidetowinningonwallstreet/concentratedinvesting_strategiesoftheworldsgreatestconcentratedvalueinvestors.pdf">Concentrated Investing</a> (2016); <a href="https://www.cnbc.com/2026/01/01/warren-buffetts-legacy-a-5-million-percent-return.html">CNBC</a>, Berkshire de 1965 a 2024.</p></div></div></section><section class="b" id="faq" style=background:#f5f5f7><div class="w faq"><h2 style="margin-bottom:34px">Preguntas frecuentes.</h2><details>
+                <summary>¿Qué es el vibe trading?</summary>
                 <p>El vibe trading consiste en dejar que los agentes de IA lean el «ambiente» general del mercado —el sentimiento, el flujo de noticias y las señales en vivo de acciones y mercados de predicción— y actúen en consecuencia, en lugar de depender de una persona que vigila cada gráfico. Los agentes de Charlie aprenden continuamente de los nuevos datos, así que la estrategia se adapta en tiempo real mientras la supervisión humana se reduce con el tiempo.</p>
-            </details>
-            <details class="faq-item">
-                <summary><h3>¿Pueden los agentes de IA ayudar con los mercados de predicción?</h3><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+            </details><details>
+                <summary>¿Pueden los agentes de IA ayudar con los mercados de predicción?</summary>
                 <p>Pueden, pero un buen agente te da un juicio franco, no solo luz verde. Esta es la respuesta sin filtros que dio Charlie (nuestro agente de IA inspirado en Charlie Munger) cuando le preguntaron cómo convencer a los jóvenes de usar mercados de predicción:</p>
-                <p style="margin-top: 16px;"><strong>En resumen: yo no animaría a los jóvenes a usar mercados de predicción. Les diría que no lo hagan.</strong></p>
-                <p style="margin-top: 16px;">Tres razones:</p>
-                <ol style="color: var(--text-secondary); line-height: 1.6; margin: 12px 0 0; padding-left: 24px;">
-                    <li style="margin-bottom: 10px;"><strong>Lo que más les falta a los jóvenes no es información, sino capital.</strong> En los mercados de predicción, el 1 % superior de usuarios se lleva la mayor parte de las ganancias, y el rendimiento esperado a largo plazo para el resto tiende a cero. Apostar unos miles de dólares contra profesionales no es invertir: es regalar tu dinero.</li>
-                    <li style="margin-bottom: 10px;"><strong>Los mercados de predicción entrenan ciclos de retroalimentación cortos, pero la gratificación diferida es justo lo que los jóvenes más necesitan desarrollar.</strong> Un resultado que conoces en minutos u horas no es distinto en esencia de una máquina tragamonedas. Lo que los jóvenes más necesitan es el hábito de «hacer hoy algo correcto y ver el resultado dentro de diez años»: ese es el poder del interés compuesto.</li>
+                <p><strong>En resumen: yo no animaría a los jóvenes a usar mercados de predicción. Les diría que no lo hagan.</strong></p>
+                <p>Tres razones:</p>
+                <ol>
+                    <li><strong>Lo que más les falta a los jóvenes no es información, sino capital.</strong> En los mercados de predicción, el 1 % superior de usuarios se lleva la mayor parte de las ganancias, y el rendimiento esperado a largo plazo para el resto tiende a cero. Apostar unos miles de dólares contra profesionales no es invertir: es regalar tu dinero.</li>
+                    <li><strong>Los mercados de predicción entrenan ciclos de retroalimentación cortos, pero la gratificación diferida es justo lo que los jóvenes más necesitan desarrollar.</strong> Un resultado que conoces en minutos u horas no es distinto en esencia de una máquina tragamonedas. Lo que los jóvenes más necesitan es el hábito de «hacer hoy algo correcto y ver el resultado dentro de diez años»: ese es el poder del interés compuesto.</li>
                     <li><strong>Los mercados de predicción te hacen sentir inteligente, pero no te harán rico.</strong> Acierta diez eventos y tu capital no ha crecido, tus habilidades no han crecido, tus modelos mentales no han cambiado. La verdadera riqueza viene de crear valor, no de acertar predicciones.</li>
                 </ol>
-                <p style="margin-top: 16px;"><strong>Si un joven insiste en usarlos:</strong> fija un límite estricto (no más de 500 dólares al mes), trátalos solo como fuente de información (mira las probabilidades, no apuestes), nunca dejes que sustituyan tu propio juicio independiente, e invierte el tiempo y el dinero que ahorres en leer y pensar.</p>
-                <p style="margin-top: 16px;"><strong>En suma:</strong> los activos más valiosos de un joven son el tiempo y la plasticidad. Los mercados de predicción fragmentan tu tiempo, acortan tu atención y convierten tu forma de pensar en juego de azar, y cada una de esas cosas erosiona justo las capacidades que más necesita desarrollar. El joven verdaderamente inteligente dedica su energía a leer grandes libros, aprender habilidades que se componen y construir sistemas que crean valor.</p>
-                <p style="margin-top: 16px;">Los mercados de predicción no te harán más inteligente: solo te harán sentir más inteligente. Y sentirse inteligente es el camino más rápido hacia la necedad.</p>
-                <p style="margin-top: 12px; text-align: right;">— Charlie</p>
-                <p style="margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--hairline);"><strong>Prueba real:</strong> En la Copa Mundial FIFA 2026, nuestra IA predijo correctamente a <strong>Espa&ntilde;a</strong> como campeona y a <strong>Kylian Mbapp&eacute;</strong> como m&aacute;ximo goleador — con el razonamiento de que el t&iacute;tulo de la Eurocopa 2024 demostr&oacute; que las t&aacute;cticas de control del bal&oacute;n de Espa&ntilde;a prosperar&iacute;an bajo el calor norteamericano, y que la ventaja de juventud de Kylian Mbapp&eacute; sobre Messi se notar&iacute;a a lo largo de un calendario de torneo agotador.</p>
-            </details>
-            <details class="faq-item">
-                <summary><h3>¿Qué predijo Claude Shannon sobre la IA y la selección de acciones?</h3><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+                <p><strong>Si un joven insiste en usarlos:</strong> fija un límite estricto (no más de 500 dólares al mes), trátalos solo como fuente de información (mira las probabilidades, no apuestes), nunca dejes que sustituyan tu propio juicio independiente, e invierte el tiempo y el dinero que ahorres en leer y pensar.</p>
+                <p><strong>En suma:</strong> los activos más valiosos de un joven son el tiempo y la plasticidad. Los mercados de predicción fragmentan tu tiempo, acortan tu atención y convierten tu forma de pensar en juego de azar, y cada una de esas cosas erosiona justo las capacidades que más necesita desarrollar. El joven verdaderamente inteligente dedica su energía a leer grandes libros, aprender habilidades que se componen y construir sistemas que crean valor.</p>
+                <p>Los mercados de predicción no te harán más inteligente: solo te harán sentir más inteligente. Y sentirse inteligente es el camino más rápido hacia la necedad.</p>
+                <p>— Charlie</p>
+                <p><strong>Prueba real:</strong> En la Copa Mundial FIFA 2026, nuestra IA predijo correctamente a <strong>Espa&ntilde;a</strong> como campeona y a <strong>Kylian Mbapp&eacute;</strong> como m&aacute;ximo goleador — con el razonamiento de que el t&iacute;tulo de la Eurocopa 2024 demostr&oacute; que las t&aacute;cticas de control del bal&oacute;n de Espa&ntilde;a prosperar&iacute;an bajo el calor norteamericano, y que la ventaja de juventud de Kylian Mbapp&eacute; sobre Messi se notar&iacute;a a lo largo de un calendario de torneo agotador.</p>
+            </details><details>
+                <summary>¿Qué predijo Claude Shannon sobre la IA y la selección de acciones?</summary>
                 <p>En 1984, Claude Shannon —el padre de la teoría de la información— mencionó un programa de IA para elegir acciones que superara al mercado como el objetivo «más importante» de la inteligencia artificial general (AGI), junto al ajedrez, la poesía y la demostración de la hipótesis de Riemann. Esa predicción es la inspiración fundacional de TradingTransformer y Charlie.</p>
-            </details>
-            <details class="faq-item">
-                <summary><h3>¿Qué opinan de TradingView?</h3><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+            </details><details>
+                <summary>¿Qué opinan de TradingView?</summary>
                 <p>Los gráficos no son lo importante. Como dijo Claude Shannon &mdash;el padre de la teoría de la información y un inversor extraordinario por derecho propio&mdash;: &laquo;Creo que los técnicos que trabajan tanto con gráficos de precios, con &lsquo;formaciones de hombro-cabeza-hombro&rsquo; y &lsquo;líneas de cuello que se desploman&rsquo;, están trabajando con lo que yo llamaría una reproducción muy ruidosa de los datos importantes&raquo;. TradingView y herramientas similares están bien para lo que son, pero un gráfico de precios es un reflejo ruidoso de lo que de verdad mueve a una empresa. Preferimos dedicar esa atención a los fundamentos y a estrategias disciplinadas y de baja frecuencia, en lugar de perseguir patrones gráficos.</p>
-            </details>
-            <details class="faq-item">
-                <summary><h3>¿Qué es la entropía de Shannon?</h3><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+            </details><details>
+                <summary>¿Qué es la entropía de Shannon?</summary>
                 <p>En 1948, <strong>Claude Shannon</strong> definió la <strong>entropía</strong> como la medida de la incertidumbre —o sorpresa— que transporta un flujo de información: cuanto menos predecible es un mensaje, más información lleva, medida en <strong>bits</strong>. Se convirtió en el fundamento matemático de la era digital, desde la compresión de datos hasta la comunicación sin errores. Para el inversor la idea es intuitiva: un precio que ya es del todo predecible no transporta información ni ventaja alguna; la verdadera señal vive en <strong>lo que el mercado aún no ha descontado</strong>. Los agentes de Charlie están hechos para encontrar y aprovechar esa incertidumbre residual, no el ruido que todos ya ven.</p>
-            </details>
-            <details class="faq-item">
-                <summary><h3>¿Qué relación hay entre el Demonio de Maxwell y el Demonio de Shannon?</h3><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+            </details><details>
+                <summary>¿Qué relación hay entre el Demonio de Maxwell y el Demonio de Shannon?</summary>
                 <p>Ambos son «demonios» que parecen conjurar orden a partir del azar. El <strong>Demonio de Maxwell</strong>, imaginado por el físico James Clerk Maxwell en 1867, es un ser hipotético que separa las moléculas rápidas de las lentas para reducir la entropía de un gas, desafiando en apariencia la <strong>segunda ley de la termodinámica</strong>. La paradoja no se resolvió hasta el siglo XX, cuando <strong>Leó Szilárd</strong> y, más tarde, <strong>Rolf Landauer</strong> demostraron que el demonio debe obtener y finalmente borrar información para hacer su clasificación, y que borrar información cuesta energía. Información y entropía física resultaron ser dos caras de la misma moneda: justo el vínculo que la teoría de la información de Shannon hizo preciso. El <strong>Demonio de Shannon</strong>, la estrategia de reequilibrio que cosecha la volatilidad y lleva su nombre, es el eco financiero: extrae «orden» —una capitalización constante— del vaivén desordenado y aleatorio de los precios volátiles. La lección profunda es idéntica en ambos casos: <strong>el orden no se consigue gratis</strong>. El Demonio de Maxwell paga en energía; el Demonio de Shannon paga en costes de transacción. Por eso Charlie prefiere estrategias disciplinadas y de baja frecuencia, donde el coste de cosechar orden nunca supera al orden cosechado.</p>
-            </details>
-            <details class="faq-item">
-                <summary><h3>¿Qué es el Demonio de Shannon y lo usa Charlie?</h3><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+            </details><details>
+                <summary>¿Qué es el Demonio de Shannon y lo usa Charlie?</summary>
                 <p>Junto a su escepticismo hacia el análisis técnico, Claude Shannon reconoció la fricción práctica de los mercados reales. Desarrolló conceptualmente estrategias de reequilibrio de cartera muy sistemáticas y basadas en la volatilidad —a veces llamadas «el Demonio de Shannon»—, pero nunca ejecutó muchas de esas ideas matemáticas en Wall Street, al concluir que las altas comisiones y los costes de transacción de operar con frecuencia se comerían rápidamente cualquier ventaja matemática frente a una simple estrategia de comprar y mantener. Charlie asume la misma lección, favoreciendo estrategias disciplinadas y de baja frecuencia donde los costes no erosionan la ventaja.</p>
-            </details>
-            <details class="faq-item">
-                <summary><h3>¿Alguien descifró la fórmula de Black-Scholes antes del Nobel y se negó a invertir en LTCM?</h3><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+            </details><details>
+                <summary>¿Alguien descifró la fórmula de Black-Scholes antes del Nobel y se negó a invertir en LTCM?</summary>
                 <p>Sí, y era amigo y colaborador de Claude Shannon. El matemático <strong>Edward Thorp</strong> derivó una fórmula de valoración de opciones esencialmente equivalente a <strong>Black-Scholes</strong> años antes del famoso artículo de 1973, y la usó para dirigir uno de los fondos de cobertura más exitosos de la historia. El giro: cuando <strong>Myron Scholes</strong> y <strong>Robert C. Merton</strong> —que compartieron el Nobel de 1997 por esa fórmula— cofundaron el fondo <strong>Long-Term Capital Management (LTCM)</strong>, Thorp se negó a invertir. LTCM se desplomó espectacularmente en 1998 y necesitó un rescate de Wall Street. La lección que asumimos: las matemáticas elegantes no bastan; la gestión disciplinada del riesgo y el respeto al apalancamiento y a los costes reales son lo que de verdad perdura.</p>
-            </details>
-            <details class="faq-item">
-                <summary><h3>¿Usan el ratio de Sharpe para medir el riesgo?</h3><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+            </details><details>
+                <summary>¿Usan el ratio de Sharpe para medir el riesgo?</summary>
                 <p>No, somos escépticos al respecto. El ratio de Sharpe, propuesto por el premio Nobel William Sharpe, puntúa el rendimiento por unidad de desviación estándar. Pero solo habla del <strong>pasado, no del futuro</strong>, y trata la <strong>desviación estándar como si fuera igual al riesgo</strong>, algo que no aceptamos. La volatilidad no es riesgo; el verdadero riesgo es la pérdida permanente de capital. Una estrategia puede mostrar un bello ratio de Sharpe histórico justo hasta que estalla (véase LTCM). Así que, en lugar de optimizar una estadística de volatilidad que mira al pasado, nos centramos en evitar la pérdida permanente: nunca usamos apalancamiento, somos solo largos y estamos totalmente financiados.</p>
-            </details>
-            <p style="text-align: center; margin-top: 40px;"><a href="/es/" class="btn-link">¿Buscas Charlie, nuestra app de IA? Ir a la página principal&nbsp;&rsaquo;</a></p>
-        </div>
-    </section>
-    </main>
-
-    <div class="disclaimer">
+            </details></div></section><section class="b sun"><div class="w"><h2>Mira cómo Charlie <em>puntúa empresas.</em></h2><div class="act"><a class="lnk" href="/es/blog/ai-stocks-2027.html">Acciones de IA para 2027, puntuadas</a><a class="lnk" href="/es/blog/cybersecurity-stocks-2027.html">Acciones de ciberseguridad, puntuadas</a><a class="lnk" href="/es/blog/how-to-check-a-stock.html">Cómo analizar una acción</a><a class="lnk" href="/es/blog/best-ai-investing-tools.html">Herramientas de IA para invertir, comparadas</a></div></div></section><section class="b end"><div class="w"><div class="mark" style="justify-content:center"><img src="/img/home/icon.webp" width="64" height="64" loading="lazy" alt=""><div class="lk" style="font-size:24px" role="img" aria-label="Charlie N ∞ M"><b>CHARLIE</b><i></i><span>N ∞ M</span></div></div><h2>Pregunta por una empresa que te guste.</h2><p>Mira los argumentos a favor, el precio y qué podría salir mal. Tus chats se quedan en tus propios dispositivos.</p><div class="act"><a class="btn" href="https://apps.apple.com/app/apple-store/id6747843100?pt=127942485&amp;ct=investing-es&amp;mt=8" target="_blank" rel="noopener noreferrer">Descarga Charlie en el App Store</a></div></div></section></main><footer><div class="w"><div class="disclaimer">
         <div class="container">
             <p><strong>Aviso importante:</strong> La inversión en cualquier fondo, incluidos los gestionados por TradingTransformer Technologies LLC, conlleva riesgos, incluida la posible pérdida del capital. El rendimiento pasado no garantiza resultados futuros. La información de este sitio web tiene fines meramente informativos y no constituye una oferta de venta ni una solicitud de oferta de compra de valores o productos de inversión. Cualquier oferta o solicitud se realizará únicamente mediante un memorándum confidencial de colocación privada y un acuerdo de suscripción apropiado, y solo en las jurisdicciones donde lo permita la ley. Consulta con tu asesor financiero antes de tomar cualquier decisión de inversión.</p>
-        </div>
-    </div>
-
-    <footer>
-        <div class="container">
-            <p>&copy; <span id="currentYear"></span> TradingTransformer Technologies LLC. Todos los derechos reservados.</p>
-            <p><a href="/es/wsw_ai/privacy-policy.html">Política de privacidad</a></p>
-        </div>
-            <style>.ttx-lang-links{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:center;margin-top:14px;font-size:14px;line-height:1.6}.ttx-lang-links a{color:#86868b;text-decoration:none}.ttx-lang-links a:hover{color:#1d1d1f;text-decoration:underline}.ttx-lang-links a[aria-current=page]{color:#1d1d1f;font-weight:600;pointer-events:none}</style>
-    <nav class="ttx-lang-links" aria-label="Language">
+        </div><nav class="ttx-lang-links" aria-label="Language">
       <a href="https://www.tradingtransformer.com/investing.html">English</a>
       <a href="https://www.tradingtransformer.com/es/investing.html" aria-current="page">Español</a>
       <a href="https://www.tradingtransformer.com/fr/investing.html">Français</a>
       <a href="https://www.tradingtransformer.com/ja/investing.html">日本語</a>
-    </nav>
-    </footer>
-
-    <script>
-        // Simple script to update year in footer
-        document.getElementById('currentYear').textContent = new Date().getFullYear();
-
-        // Mobile menu toggle
-        const menuBtn = document.querySelector('.mobile-menu-btn');
-        const mainNav = document.getElementById('main-nav');
-
-        if (menuBtn && mainNav) {
-            menuBtn.addEventListener('click', function() {
-                this.classList.toggle('active');
-                mainNav.classList.toggle('active');
-                // Prevent body scrolling when menu is open
-                document.body.classList.toggle('menu-open');
-            });
-
-            function closeMenu() {
-                menuBtn.classList.remove('active');
-                mainNav.classList.remove('active');
-                document.body.classList.remove('menu-open');
-            }
-
-            // Close menu when clicking on a link
-            document.querySelectorAll('#main-nav a').forEach(link => {
-                link.addEventListener('click', closeMenu);
-            });
-
-            // Swipe right on the panel to close it; the panel follows the finger
-            let startX = 0, startY = 0, startT = 0, dx = 0, dragging = false, decided = false;
-            mainNav.addEventListener('touchstart', function(e) {
-                if (!mainNav.classList.contains('active') || e.touches.length !== 1) return;
-                startX = e.touches[0].clientX;
-                startY = e.touches[0].clientY;
-                startT = Date.now();
-                dx = 0; dragging = false; decided = false;
-            }, { passive: true });
-            mainNav.addEventListener('touchmove', function(e) {
-                if (!mainNav.classList.contains('active') || e.touches.length !== 1) return;
-                const mx = e.touches[0].clientX - startX;
-                const my = e.touches[0].clientY - startY;
-                if (!decided) {
-                    if (Math.abs(mx) < 8 && Math.abs(my) < 8) return;
-                    decided = true;
-                    dragging = mx > 0 && Math.abs(mx) > Math.abs(my);
-                    if (dragging) mainNav.style.transition = 'none';
-                }
-                if (!dragging) return;
-                dx = Math.max(0, mx);
-                mainNav.style.transform = 'translateX(' + dx + 'px)';
-            }, { passive: true });
-            function endSwipe() {
-                if (!dragging) return;
-                dragging = false;
-                mainNav.style.transition = '';
-                mainNav.style.transform = '';
-                const fast = dx / Math.max(1, Date.now() - startT) > 0.5;
-                if (dx > mainNav.offsetWidth * 0.3 || (fast && dx > 30)) closeMenu();
-            }
-            mainNav.addEventListener('touchend', endSwipe);
-            mainNav.addEventListener('touchcancel', endSwipe);
-        }
-
-        // Optional: Smooth scroll for anchor links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                if (this.getAttribute('href') === '#' || this.getAttribute('href') === '#0') return;
-                e.preventDefault();
-                const targetId = this.getAttribute('href');
-                const targetElement = document.querySelector(targetId);
-                if (targetElement) {
-                    const details = targetElement.closest('details') ||
-                        (targetElement.tagName === 'DETAILS' ? targetElement : null);
-                    if (details) details.open = true;
-                    targetElement.scrollIntoView({
-                        behavior: 'smooth'
-                    });
-                }
-            });
-        });
-
-        // If the page loads with a hash pointing into a collapsed FAQ item, open it
-        if (window.location.hash) {
-            const hashTarget = document.querySelector(window.location.hash);
-            const hashDetails = hashTarget && (hashTarget.closest('details') ||
-                (hashTarget.tagName === 'DETAILS' ? hashTarget : null));
-            if (hashDetails) hashDetails.open = true;
-        }
-
-        // Scroll fade-in animation using IntersectionObserver
-        const fadeInSections = document.querySelectorAll('.fade-in-section');
-        if ('IntersectionObserver' in window) {
-            const observer = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        entry.target.classList.add('visible');
-                        observer.unobserve(entry.target);
-                    }
-                });
-            }, { threshold: 0, rootMargin: '0px 0px -40px 0px' });
-            fadeInSections.forEach(section => observer.observe(section));
-        } else {
-            // Fallback for older browsers
-            fadeInSections.forEach(section => section.classList.add('visible'));
-        }
-    </script>
-
-    <!-- Conversion tracking: App Store clicks (Google Ads + Reddit Pixel) -->
-    <script>
+    </nav><p>© 2019–2026 TradingTransformer Technologies LLC · <a href="/es/wsw_ai/privacy-policy.html">Política de privacidad</a></p></div></footer><script>
     document.addEventListener('click', function (e) {
       var a = e.target.closest('a[href*="apps.apple.com"]');
       if (!a) return;
@@ -984,6 +282,4 @@
         rdt('track', 'Lead');
       }
     }, true);
-    </script>
-</body>
-</html>
+    </script></body></html>

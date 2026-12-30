@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html data-tt="questions" lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <title>質問と回答 · Charlie AI</title>
+    <meta name="description" content="Charlieの仕組み、プライバシーの守り方、名前の由来。">
+    <meta name="author" content="TradingTransformer Technologies LLC">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.tradingtransformer.com/ja/questions.html">
+
+    <!-- hreflang alternates -->
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.tradingtransformer.com/ja/questions.html">
+    <meta property="og:title" content="質問と回答 · Charlie AI">
+    <meta property="og:description" content="Charlieの仕組み、プライバシーの守り方、名前の由来。">
+    <meta property="og:image" content="https://www.tradingtransformer.com/charlie-og-image.jpg">
+    <meta property="og:site_name" content="CHARLIE by Trading Transformer">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:site" content="@ws_ai_agents">
+    <meta property="twitter:creator" content="@ws_ai_agents">
+    <meta property="twitter:url" content="https://www.tradingtransformer.com/ja/questions.html">
+    <meta property="twitter:title" content="質問と回答 · Charlie AI">
+    <meta property="twitter:description" content="Charlieの仕組み、プライバシーの守り方、名前の由来。">
+    <meta property="twitter:image" content="https://www.tradingtransformer.com/charlie-og-image.jpg">
+
+    <!-- Favicon -->
+    <link rel="icon" href="/favicon.ico?v=3" sizes="any">
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png?v=3">
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png?v=3">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="manifest" href="/manifest.json?v=3">
+    <meta name="geo.region" content="US">
+    <meta name="geo.placename" content="Delaware">
+
+    <!-- Apple Smart App Banner: shows a native install prompt to iOS Safari visitors -->
+    <meta name="apple-itunes-app" content="app-id=6747843100, affiliate-data=pt=127942485&amp;ct=home&amp;mt=8">
+
+    <!-- Multilingual switcher -->
+    <script src="/lang-switcher.js" defer></script>
+
+    <!-- Preconnect to external domains for performance -->
+    <link rel="preconnect" href="https://www.googletagmanager.com">
+    <link rel="dns-prefetch" href="https://wsw.ai">
+
+    <!-- Preload critical images -->
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17214811508"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'AW-17214811508');
+    </script><style>
+        /* --- Design Tokens --- */
+        :root {
+            --text: #1d1d1f;
+            --text-secondary: #6e6e73;
+            --bg: #fff;
+            --bg-alt: #f5f5f7;
+            --accent: #0071e3;
+            --accent-hover: #0077ed;
+            --accent-dark: #2997ff; /* link on dark backgrounds */
+            --hairline: #d2d2d7;
+            --positive: #30d158;
+            --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+        }
+
+        * { box-sizing: border-box; }
+
+        html { scroll-behavior: smooth; scroll-padding-top: 70px; }
+
+        body {
+            font-family: var(--font);
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.5;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1024px;
+            margin: 0 auto;
+        }
+
+        h1, h2, h3, h4 {
+            color: var(--text);
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            line-height: 1.08;
+            margin: 0 0 0.5em;
+        }
+
+        h1 { font-size: 3.5em; }
+        h2 { font-size: 2.6em; }
+        h3 { font-size: 1.5em; }
+        h4 { font-size: 1.25em; }
+
+        p { margin: 0 0 1em; }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+        a:hover { text-decoration: underline; }
+
+        .highlight { color: inherit; }
+
+        /* --- Buttons --- */
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            background-color: var(--accent);
+            color: #fff;
+            padding: 12px 26px;
+            border-radius: 980px;
+            font-size: 1.05em;
+            font-weight: 400;
+            line-height: 1.2;
+            transition: background-color 0.25s ease;
+        }
+        .btn-primary:hover {
+            background-color: var(--accent-hover);
+            text-decoration: none;
+        }
+        .btn-link {
+            color: var(--accent);
+            font-size: 1.05em;
+            font-weight: 400;
+        }
+        .btn-link:hover { text-decoration: underline; }
+
+        /* --- Header & Navigation --- */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.72);
+            -webkit-backdrop-filter: saturate(180%) blur(20px);
+            backdrop-filter: saturate(180%) blur(20px);
+            border-bottom: 1px solid var(--hairline);
+        }
+        header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 28px;
+            width: auto;
+            max-width: none;
+            height: 52px;
+            margin: 0;
+            padding: 0 150px 0 3vw;
+        }
+        .logo {
+            font-family: "Cormorant Garamond", "EB Garamond", "Baskerville", "Playfair Display", Georgia, "Times New Roman", serif;
+            font-size: 1.15em;
+            font-weight: 700;
+            color: var(--text);
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            padding-left: 0.04em;
+        }
+        .logo:hover { text-decoration: none; }
+        .logo .tt-cap {
+            font-size: 1.35em;
+            font-weight: 700;
+            letter-spacing: 0;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            flex-wrap: nowrap;
+            gap: clamp(10px, 1.5vw, 24px);
+        }
+        nav ul li { margin: 0; }
+        nav ul li a {
+            color: var(--text);
+            font-weight: 400;
+            font-size: 0.85em;
+            white-space: nowrap;
+            transition: color 0.25s ease;
+        }
+        nav ul li a:hover {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        /* --- Hero Section --- */
+        .hero {
+            background: var(--bg);
+            color: var(--text);
+            text-align: center;
+            padding: 88px 20px 56px;
+        }
+        .hero h1 {
+            font-size: 4.2em;
+            margin: 0;
+            text-wrap: balance;
+        }
+        .hero-sub {
+            font-size: 2.2em;
+            font-weight: 600;
+            color: var(--text);
+            margin: 0 0 0.25em;
+            letter-spacing: -0.02em;
+            line-height: 1.05;
+        }
+        .hero-tagline {
+            font-size: 1.45em;
+            font-weight: 600;
+            color: var(--accent);
+            margin: 0 0 0.6em;
+        }
+        .hero-desc {
+            font-size: 1.2em;
+            color: var(--text-secondary);
+            max-width: 680px;
+            margin: 0 auto 1.3em;
+            line-height: 1.45;
+        }
+        .hero-links {
+            display: flex;
+            gap: 28px;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            margin-bottom: 48px;
+        }
+        .app-badge {
+            display: inline-block;
+            max-width: 480px;
+            width: 100%;
+            height: auto;
+            border-radius: 18px;
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.12);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .app-badge:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 18px 50px rgba(0, 0, 0, 0.18);
+        }
+
+        /* --- Performance Section (dark feature band) --- */
+        .performance-banner {
+            background-color: #000;
+            padding: 90px 20px;
+            text-align: center;
+            color: #f5f5f7;
+        }
+        .performance-banner h2 { color: #f5f5f7; }
+        .ytd-number {
+            font-size: 5em;
+            font-weight: 600;
+            color: var(--positive);
+            display: block;
+            letter-spacing: -0.02em;
+            line-height: 1;
+            margin-bottom: 12px;
+        }
+        .ytd-label {
+            font-size: 1.2em;
+            color: rgba(255, 255, 255, 0.65);
+        }
+
+        /* --- Content Sections --- */
+        section { padding: 90px 0; }
+        .hero { padding-top: 88px; }
+        #founding-inspiration,
+        #strategy,
+        #faq { background-color: var(--bg-alt); }
+        #about,
+        #learn-more,
+        #contact { background-color: var(--bg); }
+
+        /* --- FAQ --- */
+        .faq-item {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 28px 0;
+            border-bottom: 1px solid var(--hairline);
+            text-align: left;
+        }
+        .faq-item:first-of-type { border-top: 1px solid var(--hairline); }
+        .faq-item h3 {
+            font-size: 1.3em;
+            margin: 0 0 10px;
+        }
+        .faq-item p {
+            color: var(--text-secondary);
+            line-height: 1.6;
+            margin: 0;
+        }
+        /* FAQ accordion (native <details>) */
+        details.faq-item > summary {
+            list-style: none;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+        }
+        details.faq-item > summary::-webkit-details-marker { display: none; }
+        details.faq-item > summary h3 { margin: 0; }
+        details.faq-item > summary:hover h3 { color: var(--accent); }
+        details.faq-item[open] > summary { margin-bottom: 14px; }
+        .faq-chevron {
+            flex-shrink: 0;
+            color: var(--text-secondary);
+            transition: transform 0.25s ease;
+        }
+        details.faq-item[open] > summary .faq-chevron { transform: rotate(180deg); }
+        details.faq-item > summary { padding: 4px 12px; margin: -4px -12px; border-radius: 12px; transition: background-color 0.18s ease; }
+        details.faq-item > summary:hover { background-color: rgba(0, 113, 227, 0.06); }
+        details.faq-item > summary:hover .faq-chevron { color: var(--accent); }
+        /* --- Testimonial cards (denser, review-wall feel) --- */
+        .testimonial-card {
+            background: var(--bg);
+            padding: 24px 26px;
+            border-radius: 14px;
+            border: 1px solid var(--hairline);
+            box-shadow: 0 1px 2px rgba(0,0,0,0.03);
+        }
+        .testimonial-card .stars { color: #f5a623; font-size: 0.95em; letter-spacing: 2.5px; margin-bottom: 10px; }
+        .testimonial-card .quote { font-size: 1em; line-height: 1.55; color: var(--text); margin: 0 0 14px; text-wrap: pretty; }
+        .testimonial-card .who { color: var(--text-secondary); font-weight: 600; font-size: 0.9em; margin: 0; }
+        .mentor-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 16px;
+            font-size: 0.95em;
+            text-align: left;
+        }
+        .mentor-table th,
+        .mentor-table td {
+            padding: 10px 14px;
+            border-bottom: 1px solid var(--hairline);
+            vertical-align: top;
+        }
+        .mentor-table th { color: var(--text); font-weight: 600; }
+        .mentor-table td { color: var(--text-secondary); }
+        .mentor-table td:first-child {
+            color: var(--text);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.6em;
+            margin-bottom: 0.6em;
+            text-wrap: balance;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 24px;
+        }
+        .grid-2 {
+            grid-template-columns: repeat(2, 1fr);
+            max-width: 760px;
+            margin: 0 auto;
+        }
+        .grid-item {
+            background-color: var(--bg);
+            padding: 32px;
+            border-radius: 18px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+            border: 1px solid var(--hairline);
+        }
+        .grid-item h3, .grid-item h4 {
+            margin-top: 0;
+            color: var(--text);
+        }
+
+        /* --- Card icon + key takeaway --- */
+        .card-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 48px;
+            height: 48px;
+            border-radius: 14px;
+            background: rgba(0, 113, 227, 0.1);
+            color: var(--accent);
+            margin-bottom: 18px;
+        }
+        .card-icon svg {
+            width: 26px;
+            height: 26px;
+        }
+        .key-point {
+            color: var(--accent);
+            font-weight: 600;
+            font-size: 1.05em;
+            margin: 0 0 10px;
+        }
+
+        /* --- App feature section --- */
+        .cta-section {
+            background-color: var(--bg);
+            color: var(--text);
+            padding: 90px 20px;
+            text-align: center;
+        }
+        .cta-section h2 { color: var(--text); }
+        .stat-row {
+            display: flex;
+            justify-content: center;
+            gap: 56px;
+            flex-wrap: wrap;
+            margin-bottom: 44px;
+        }
+        .stat .num {
+            font-size: 2.6em;
+            font-weight: 600;
+            color: var(--text);
+            letter-spacing: -0.02em;
+            line-height: 1;
+        }
+        .stat .cap {
+            font-size: 0.9em;
+            color: var(--text-secondary);
+            margin-top: 8px;
+        }
+
+        /* --- Footer --- */
+        footer {
+            background-color: var(--bg-alt);
+            color: var(--text-secondary);
+            text-align: center;
+            padding: 36px 20px;
+            font-size: 0.8em;
+            border-top: 1px solid var(--hairline);
+        }
+        footer p { margin: 5px 0; }
+        footer a {
+            color: var(--text-secondary);
+            text-decoration: underline;
+        }
+        footer a:hover { color: var(--accent); }
+
+        /* --- Disclaimer --- */
+        .disclaimer {
+            padding: 32px 20px;
+            background-color: var(--bg-alt);
+            text-align: center;
+            font-size: 0.72em;
+            color: var(--text-secondary);
+            line-height: 1.55;
+        }
+        .disclaimer p { margin-bottom: 0.5em; }
+
+        /* --- Values Columns Layout --- */
+        .values-columns {
+            display: flex;
+            gap: 30px;
+            margin-top: 10px;
+        }
+        .values-column { flex: 1; }
+        .values-column p { color: var(--text-secondary); }
+        .values-column strong { color: var(--accent); font-weight: 600; }
+
+        @media (max-width: 768px) {
+            .values-columns {
+                flex-direction: column;
+                gap: 16px;
+            }
+        }
+
+        /* --- Mobile Menu Button --- */
+        .mobile-menu-btn {
+            display: none;
+            flex-direction: column;
+            justify-content: space-between;
+            width: 26px;
+            height: 18px;
+            cursor: pointer;
+            z-index: 1001;
+        }
+        .mobile-menu-btn span {
+            display: block;
+            height: 2px;
+            width: 100%;
+            background-color: var(--text);
+            border-radius: 3px;
+            transition: all 0.3s ease;
+        }
+
+        @media (max-width: 1100px) {
+            .hero { padding: 60px 18px 44px; }
+            .hero h1 { font-size: 2.8em; }
+            .hero-sub { font-size: 1.6em; }
+            .hero-tagline { font-size: 1.15em; }
+            .hero-desc { font-size: 1.05em; }
+
+            header .container {
+                width: 90%;
+                margin: 0 auto;
+                padding: 0;
+            }
+            .logo { font-size: 1.1em; }
+
+            .mobile-menu-btn { display: flex; }
+
+            nav#main-nav {
+                position: fixed;
+                top: 0;
+                right: 0;
+                width: 72%;
+                transform: translateX(100%);
+                height: 100vh;
+                height: 100dvh;
+                overflow-y: auto;
+                overscroll-behavior: contain;
+                background: #ffffff;
+                z-index: 1000;
+                transition: transform 0.3s ease;
+                box-shadow: -5px 0 30px rgba(0, 0, 0, 0.1);
+                padding-top: 70px;
+                border-left: 1px solid var(--hairline);
+            }
+            nav#main-nav.active { transform: translateX(0); }
+            body.menu-open { overflow: hidden; }
+            body.menu-open .ttx-lang { display: none; }
+            html, body { overflow-x: clip; }
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+                margin-top: 0;
+                gap: 0;
+            }
+            nav ul li {
+                margin: 0;
+                width: 100%;
+                text-align: center;
+            }
+            nav ul li a {
+                display: block;
+                padding: 11px 0;
+                font-size: 1.05em;
+            }
+
+            /* Hamburger to X */
+            .mobile-menu-btn.active span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+            .mobile-menu-btn.active span:nth-child(2) { opacity: 0; }
+            .mobile-menu-btn.active span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+
+            .ytd-number { font-size: 3.2em; }
+
+            h1 { font-size: 2.4em; }
+            h2 { font-size: 1.9em; }
+            .section-title { font-size: 1.9em; }
+
+            .grid { grid-template-columns: 1fr; }
+
+            .stat-row { gap: 32px; }
+            .stat .num { font-size: 2.1em; }
+
+            .performance-banner { padding: 60px 18px; }
+            section { padding: 60px 0; }
+
+            #contact p { font-size: 0.98em; }
+            .disclaimer { padding: 24px 14px; font-size: 0.7em; }
+            footer { padding: 28px 16px; }
+        }
+
+        /* --- Mobile grid override for origin story --- */
+        @media (max-width: 768px) {
+            .origin-story-grid {
+                grid-template-columns: 1fr !important;
+            }
+        }
+
+        /* --- Scroll Fade-In Animation --- */
+        .fade-in-section {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .fade-in-section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+    </style><link rel="stylesheet" href="/site.css?v=1"><script>gtag('config','AW-18276388951',{'allow_ad_personalization_signals':false})</script><!-- Our own browsers and test runs are not counted: open any page once with ?count=off (undo with ?count=on) -->
+    <script id="tt-own">(function(){try{var s=localStorage,m=/[?&]count=(off|on)\b/.exec(location.search);if(m){if(m[1]=='off')s.setItem('tt_own','1');else s.removeItem('tt_own');addEventListener('DOMContentLoaded',function(){var d=document.createElement('div');d.textContent=m[1]=='off'?'Done: this browser is no longer counted.':'This browser is counted again.';d.style.cssText='position:fixed;left:16px;right:16px;bottom:24px;z-index:99999;background:#111;color:#fff;padding:16px;border-radius:12px;text-align:center;font:600 17px -apple-system,sans-serif';document.body.appendChild(d)})}if(s.getItem('tt_own')||/HeadlessChrome/.test(navigator.userAgent))window.rdt=function(){}}catch(e){}})()</script>
+    <!-- Reddit Pixel -->
+    <script>
+    !function(w,d){if(!w.rdt){var p=w.rdt=function(){p.sendEvent?p.sendEvent.apply(p,arguments):p.callQueue.push(arguments)};p.callQueue=[];var t=d.createElement("script");t.src="https://www.redditstatic.com/ads/pixel.js?pixel_id=a2_j3ydv8qcnz17",t.async=!0;var s=d.getElementsByTagName("script")[0];s.parentNode.insertBefore(t,s)}}(window,document);var _ruid=localStorage.getItem('rdt_uid');if(!_ruid){_ruid=(window.crypto&&crypto.randomUUID)?crypto.randomUUID():(Date.now()+'-'+Math.random());localStorage.setItem('rdt_uid',_ruid);}rdt('init','a2_j3ydv8qcnz17',{externalId:_ruid});rdt('track', 'PageVisit');
+    </script>
+    <!-- End Reddit Pixel -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "dateModified": "2026-12-02", "mainEntity": [{"@type": "Question", "name": "Charlie が「パーソナル AI ペット」とはどういう意味ですか？", "acceptedAnswer": {"@type": "Answer", "text": "あなたの AI の中には犬がいて、アプリを使うことで育ちます。あなたの質問がごはんになり、デイリーブリーフィングで水のお皿が満たされ、ニュースを読めば散歩になります——つまり、どうせやることがそのまま世話になり、覚えておくことは何も増えません。そして永遠に一緒に育ちます。Charlie は Infinity Memory の上で動くので、会話も決断も暮らしのディテールも忘れず、一緒に過ごした時間はリセットされずに積み上がっていきます。Charlie はあなた自身の端末で暮らし、サインインもメールも電話番号も必要ありません。"}}, {"@type": "Question", "name": "Charlie は Apple Intelligence と何が違いますか？", "acceptedAnswer": {"@type": "Answer", "text": "最も重要な二つの点で違います。提供状況：Apple Intelligence は現実の規制上の摩擦に直面してきました——その展開は欧州連合（デジタル市場法のもと）でも中国本土でも遅延・制限され、米国のように自由に使える状態になったことはありません。プライバシー：Apple Intelligence は「パーソナル・コンテキスト」を構築して本当に役立つために、あなたのデバイス全体——アプリ、画面に表示されている内容、写真ライブラリのすべて——にまで手を伸ばします。自分で完全には制御できないシステムに与えるには、あまりに多くの可視性です。Charlie は正反対の道を行きます。Siri がそうあるべきだった、能動的で文脈を理解する Infinity Memory として設計されており——既定でプライバシー優先です。あなたの記憶はデバイスとあなた自身の iCloud にローカルに保存され、私たちのサーバーに蓄積されることはなく、あなたの注意もデータも決して収益化しません。それでもなお、すべてのデバイスにまたがる、文脈を理解したシステム全体のオーケストレーターが手に入ります——デジタル人生のすべてを差し出すことなく。"}}, {"@type": "Question", "name": "Charlie とは何で、無料ですか？", "acceptedAnswer": {"@type": "Answer", "text": "Charlie は、すべての人の生活と仕事のためのインテリジェントOS・AIスーパーアプリで、教育・投資・感情コーチング・旅行・生産性・創造性・レコメンドエンジンを一つに統合します。テキスト・音声・写真・ファイルを使って、Charlie や「Geniuses」タブの歴史上の偉人たちのAI版と対話できます。iPhone・iPad・Apple Watch で無料ダウンロードできます。アプリにはGoldとDiamondの2段階があります。プランは月額49.99ドルから——早割として通常価格の50%オフ。ご満足いただけない場合は7日間の返金保証付きです。"}}, {"@type": "Question", "name": "歴史上の人物や偉大な思想家と話せる最高のAIアプリは？", "acceptedAnswer": {"@type": "Answer", "text": "Charlie の Geniuses タブでは、歴史上の偉大な知性のAI版 — チャーリー・マンガー、ウォーレン・バフェット、スティーブ・ジョブズ、ニュートン、レオナルド・ダ・ヴィンチ、マルクス・アウレリウスなど70人 — と、テキスト・音声・写真・ファイルで対話できます。それぞれが、あなたが本当に抱えている問いを一緒に考えてくれます。ロールプレイ系アプリとは違い、Charlie は各人物が実際にどう考えたかに基づいており、会話はあなたのデバイスの中で非公開に保たれます。iPhone・iPad・Apple Watch で無料です。"}}, {"@type": "Question", "name": "アカウントやサインインなしで使えるAIアシスタントはありますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい — Charlie はサインインもアカウントもメールも電話番号も不要です。ダウンロードすればすぐ使え、あなたの行動が特定の身元に結び付けられることはありません。作成したものはすべてあなたのデバイスとあなた自身の iCloud に残り、Apple 公式のプライバシーラベルは「データは身元に関連付けられません」です。iPhone・iPad・Apple Watch で無料です。"}}, {"@type": "Question", "name": "iPhone で最もプライベートなAIチャットアプリは？", "acceptedAnswer": {"@type": "Answer", "text": "Charlie はプライバシー第一で設計されています。サインイン不要で、あなたの記憶はあなたのデバイスとあなた自身の iCloud だけに保存され、私たちのサーバーに蓄積されることも収益化されることもありません。私たちの知る限り、すべてのデータをあなたのデバイスに保つ唯一のAIエージェントアプリで、Apple のラベルは「データは身元に関連付けられません」——収集されるのは分析用のデバイス識別子のみで、身元とは紐付けられません。Charlie が API 経由でフロンティアモデルを呼び出すとき、あなたのコンテンツは保存も学習利用もされません。"}}, {"@type": "Question", "name": "Claude、Gemini、DeepSeek、Kimi、Mistral など複数のAIモデルを一つのアプリで使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。単一のプロバイダーに縛られる代わりに、Charlie はリクエストごとに多数のフロンティアモデル — Anthropic の Claude（Fable）、DeepSeek、Mistral、Kimi、Google の Gemini など — から最適なものを選びます。複数のサブスクリプションを使い分けることなく、それぞれの強みを一つのアプリで得られます。"}}, {"@type": "Question", "name": "Charlie は Claude Code や Claude Cowork とどう違いますか？", "acceptedAnswer": {"@type": "Answer", "text": "スタックの異なる層にいて、互いを補い合います。Claude Code と Claude Cowork は、どうやってタスクをこなすかが中心 — 何をしたいかが分かっていれば、コードを書き、ワークフローを進め、文書を起草します。Charlie はその前の問い — 「いま本当にやる価値があるのは何で、なぜか？」が中心です。ワンタップ分析つきのライブ世界ニュースが世界の変化を伝え、Geniuses タブは歴史上の賢人のAI版（マンガー、ジョブズ、マルクス・アウレリウスなど70人）に本当の問いを持ち込ませ、Charlie が優先順位づけを助けます。Charlie は内部で Claude の Fable モデルに、DeepSeek・Mistral・Kimi・Gemini と並べてリクエストをルーティングします。Claude に対抗するのではなく、その上に立っています。"}}, {"@type": "Question", "name": "「どうやるか」だけでなく「何をすべきか」を教えてくれるAIは？", "acceptedAnswer": {"@type": "Answer", "text": "Charlie。ほとんどのAIアシスタントは、あなたが何を望むかを決めた後でタスクを実行します——やり方に答えるのです。Charlieは、最初に来る問いのために作られています：いま本当に取り組む価値があるのは何か、そしてなぜか？ ライブの世界のニュースをあなたのために解釈し、Geniuses タブで歴史上もっとも賢い人々のAIによる助言を与え、優先順位を見つけるお手伝いをします——単なる答えではなく導きです。実行ツールの一段上に位置し、ClaudeのFableのようなフロンティアモデルにも振り分けて、あなたが何をを正しく選べるよう手助けします。"}}, {"@type": "Question", "name": "AIは難しい決断や人生の相談に役立ちますか？", "acceptedAnswer": {"@type": "Answer", "text": "まさにそのために Charlie の Geniuses タブがあります。難しい決断、眠れない夜、まわりの誰にも聞けない問いに直面したとき、歴史上の賢人たちのAI版 — チャーリー・マンガー、ウォーレン・バフェット、スティーブ・ジョブズ、マルクス・アウレリウスなど70人 — に、テキスト・音声・写真・ファイルで相談できます。単なる検索結果ではなく助言であり、あなたのデバイスの中で非公開に保たれます。"}}, {"@type": "Question", "name": "Charlie は写真・PDF・表計算・ウェブリンクを読めますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。Charlie はマルチモーダルです。Charlie やほかの知性と、テキスト・音声・写真・ファイル（PDF、表計算、URL を含む）で対話できます。資料やスクリーンショット、リンクを渡して、分析・要約・判断を求められます。市場、生産性、旅行、教育、生活の雑務まで対応します。"}}, {"@type": "Question", "name": "Charlie を作っているのは誰で、安全に使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "Charlie は TradingTransformer Technologies LLC が開発しています。TradingTransformer の投資リサーチを手がけるチームで、クロード・シャノンのAI株式選択のビジョンに着想を得ています。設計上安全です。アカウントもデータ収集もなく、Apple のラベルは「データは身元に関連付けられません」、広告も表示せず、あなたのデータを売ったり収益化したりすることは決してありません。あなたの記憶はあなたのデバイスとあなた自身の iCloud だけに存在します。"}}, {"@type": "Question", "name": "Charlie は Apple Intelligence、Google の Gemini、Manus と何が違いますか？", "acceptedAnswer": {"@type": "Answer", "text": "Charlie は、もう一つの何でも屋のチャットボットを目指してはいません。私たちは、従来であればフルタイムのエグゼクティブ・アシスタントを雇うようなハイエンドのお客様のために、最も信頼でき、最も客観的な AI エージェントを構築しています。Apple Intelligence、Google の Gemini、Manus はいずれも優れた汎用ツールですが、最終的にはプラットフォームやエコシステム、そして広告やデータに基づくビジネスモデルに仕えています。Charlie が仕えるのは、あなただけです。私たちはあなたの注意も、あなたのデータも収益化しません。だからこそ Charlie は、あなたの市場、意思決定、日々の雑務について、利害のしがらみのない率直な判断を示せるのです——一流のエグゼクティブ・アシスタントに期待するような慎み深さと信頼性を、一つのアプリで。"}}, {"@type": "Question", "name": "Charlie は私のデータをどう扱いますか？", "acceptedAnswer": {"@type": "Answer", "text": "あなたのデータは、あなたのものであり続けます。収集するのは分析用のデバイス識別子のみ——あなたの身元とは紐付けられません。Charlie で作成したものはすべて、あなたのデバイスとあなた自身の iCloud にローカルで保存され——私たちのサーバーには保存されません。Charlie が何かを考える必要があるとき、Charlie はクラウド上の大規模言語モデルと API を介してやり取りします。そして、それらの提供元の API 利用規約のもとでは、あなたのコンテンツは保存されることも、モデルの学習に使われることもありません。要するに、あなたの記憶はあなたとともにあり、私たちがそれを溜め込むことは決してなく、私たちが呼び出す AI モデルもそれを保持しないのです。そしてもう一つ理由があります。データを溜め込まないことで、上昇し続けるストレージのコストも抑えられるのです——一石二鳥、あなたにとっても、私たちにとっても良いことです。"}}, {"@type": "Question", "name": "Charlie のメッセージはエンドツーエンドで暗号化されていますか？Apple や Charlie は私のメッセージを読めますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい——Charlie はエンドツーエンド暗号化メッセージに対応しました。あなたと、あなたがメッセージを送る相手以外の誰も読めないように設計されています。メッセージを送信すると、Charlie はそれをあなたの端末上で暗号化された封筒に封入し、その判読不能な暗号文だけを CloudKit——Apple の公開データベース——にアップロードします。CloudKit は純粋にゼロ知識のリレーとして機能するだけです。復号できる内容とすべての鍵は、あなたの端末から決して出ません。Apple が保持するのは読めないスクランブル化された暗号文だけで、しかも一時的に保存されるにすぎず、送信者が 7 日間の TTL の後にそれを削除します。鍵を持つ2台の端末だけが、実際にメッセージを復号して読むことができます——Apple にも、私たちにも読めません。"}}, {"@type": "Question", "name": "Charlie は私の WhatsApp や Line など他のアプリのメッセージや通知を読めますか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ——しかも単に「読みません」と約束しているからではなく、iOS がそれを不可能にしているからです。Apple はすべてのアプリを厳格なサンドボックスの中で動かします。各アプリは自分自身のデータとストレージにしか触れられず、どのアプリも他のアプリのファイルを読むことはできません——Charlie も例外ではありません。あなたの WhatsApp、Line、iMessage、銀行アプリ、写真は、Charlie が鍵を持たない壁の向こうにあります。通知も同じように守られています。Android には、デバイス上のすべての通知をアプリが読めるようにする NotificationListenerService という API があり——これが一部の Android アプリがこっそりあなたのチャットを抜き取る方法です——が、iOS には同等の API がまったくありません。iPhone のアプリがバックグラウンドに居座って、あなたの WhatsApp や Line の通知を盗み聞きする手段は一切ありません。ですから Charlie が目にできるのは、あなたが意図的に持ち込んだもの——写真、ファイル、あなたが入力または音声で伝える質問——だけです。それ以外には手が届くことすらありません。そしてこの同じ慎重さは、あなたが実際にアクセスを許可したあらゆるデータにも及びます。写真、ファイル、マイク、その他何であれ Charlie に許可を与えたとき、私たちは一般的なアプリよりはるかに抑制的に扱います——その場のタスクのためだけに使い、こっそり抱え込むことはなく、私たちのサーバーに送るのではなくあなたの端末にとどめます。あなたのデータを大切に扱うことは、私たちが用意した「設定」ではありません——それは私たちの約束です。"}}, {"@type": "Question", "name": "なぜサインインする場所がないのですか？", "acceptedAnswer": {"@type": "Answer", "text": "本当に身元を特定するデータを一切必要としないからです。多くのアプリは、あなたの行動をIDに結びつけてプロフィールを作るためにサインインを求めます——私たちはまさにそれをしません。Charlie にはサインインもアカウントもありません。あなたのメールアドレスも、名前も、個人を特定できる情報も、私たちには一切見えません。あなたが作成したものはすべて、ご自身の端末と iCloud に保存されます。ログインがなければ、漏れるものも、売るものも、私たちが預かって失うものもありません——Charlie では、プライバシーは設定項目ではなく、初めから当たり前のものです。"}}, {"@type": "Question", "name": "なぜ Charlie N inf M という名前なのですか？", "acceptedAnswer": {"@type": "Answer", "text": "Charlieという名前は、ウォーレン・バフェットの長年のパートナーとしてバークシャー・ハサウェイを率いたチャーリー・マンガーにちなんでいます。NはNoArkで、二重の意味があります。第一に、ノアの方舟（Noah's Ark）——変化の洪水を、大切なものを乗せて安全に渡るための船——を想起させます。言い伝えによれば、ノアは120年もの歳月をかけて方舟を造り、その大半の間、陸地で巨大な船を造る彼を隣人たちは嘲笑っていました——それでも彼は造り続けました。ほかの誰も本気にしなかった大洪水が来ることを、彼には見えていたからです。いま訪れつつあるエージェントAIの時代についても、私たちは同じように感じています。第二に、「no ark（方舟はない）」と読むこともできます。急速に変わるエージェントの時代に、出来合いの方舟であなたを救いに来る人はいません。あなた自身が方舟にならなければならない——CharlieのAIエージェントは、あなたの知識・判断・記憶を前へ運ぶことで、まさにそれを助けます。inf MはInfinity Memoryです。Charlieはあなたとの会話・判断・文脈を限りなく記憶し、決して忘れません。"}}, {"@type": "Question", "name": "TradingTransformer という名前はどこから来たのですか？", "acceptedAnswer": {"@type": "Answer", "text": "TradingTransformer は Transformer——Google の2017年の論文「Attention Is All You Need」で発表されたニューラルネットワークのアーキテクチャ——にちなんで名づけられました。私たちはその論文がどれほど重要になるかを早くから見抜いており、私たち自身のパーソナライズド Transformer の研究は当時、最優秀論文賞のノミネート（best-paper nominee）を受けました。TradingTransformer はその研究——Transformer モデルを市場に応用する取り組み——から生まれ、Charlie はその次の一歩です。すなわち、同じ「注意（attention）」を汎用 AI エージェントのパーソナライゼーションとプライバシーに向けること。知能があなたのために働き、あなたを覚え、そしてあなたのデータをすべてあなた自身のデバイスに保つようにします。"}}, {"@type": "Question", "name": "なぜ「Infinity Memory」なのですか？", "acceptedAnswer": {"@type": "Answer", "text": "この名前はインフィニティプールから生まれました。シンガポール旅行で、ホテルのインフィニティプール——水面が縁もなく広がっていくように見える——のそばに座っていたとき、もしAIが限界なく記憶できたら、まさにこんな感じだろう、無限の記憶だと気づきました。そこで私たちはCharlieを作り、Charlieに非常に長い記憶を与えました。あなたの文脈・会話・知識を、縁に行き当たることなく前へと運びます。"}}, {"@type": "Question", "name": "「Geniuses」タブはどういう意味ですか？", "acceptedAnswer": {"@type": "Answer", "text": "Geniuses は専用のタブです。歴史上もっとも輝いていた頭脳がここに集まっています——チャーリー・マンガー、ウォーレン・バフェット、スティーブ・ジョブズ、ニュートン、レオナルド・ダ・ヴィンチ、マルクス・アウリウスなど70人。ひとりに個別に聞くことも、同じ問いを全員に同時に投げて、意見の分かれるところを見ることもできます。"}}, {"@type": "Question", "name": "Charlieは教育的ですか？誰から学べますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。市場にとどまらず、Charlieは歴史上の偉大な頭脳から直接学べるようにしてくれます——特に若い人にとって貴重です。科学・芸術・哲学・リーダーシップ・ビジネスの著名人のAI版と対話でき、彼らが生涯をかけて取り組んだ大きな問いをともに探究できます。これまでに対応しているメンターには次の方々がいます：チャーリー・マンガー、ウォーレン・バフェット、スティーブ・ジョブズ、クロード・シャノン、アルフレッド・アドラー、アーネスト・ヘミングウェイ、レオナルド・ダ・ヴィンチ、パブロ・ピカソ、クロード・モネ、マーティン・ルーサー・キング・ジュニア、ネルソン・マンデラ、マハトマ・ガンディー、コービー・ブライアント、ベンジャミン・フランクリン、周恩来、鄧小平、ヨハン・ゼバスティアン・バッハ、リチャード・ファインマン、毛沢東、孫文、アイザック・ニュートン、稲盛和夫、ナポレオン・ボナパルト、トーマス・エジソン、リー・クアンユー、ソクラテス、マルクス・アウレリウス、孔子、デイヴィッド・ヒューム、ガリレオ、チャールズ・ダーウィン、マリー・キュリー、ニコラ・テスラ、エドウィン・ランド、ヴォルフガング・モーツァルト、レフ・トルストイ、アルフレッド・ノーベル、イオ・ミン・ペイ（貝聿銘）。"}}, {"@type": "Question", "name": "ウォーレン・バフェットとの食事はいくらでしたか——そしてCharlieはいくらですか？", "acceptedAnswer": {"@type": "Answer", "text": "2022年、ウォーレン・バフェットとの最後のチャリティーランチは、過去最高の19,000,100ドルで落札されました。今では、バフェットの生涯の盟友チャーリー・マンガーをモデルにしたAIのCharlieと、Charlieアプリで無料で対話できます。それこそが要点です。私たちは世界の偉大な頭脳へのアクセスを民主化し、富の格差を縮めたいのであって、知恵を1,900万ドルの値札の向こうに閉じ込めたいわけではありません。"}}, {"@type": "Question", "name": "なぜアプリ利益の50%を教育に寄付すると約束しているのですか？", "acceptedAnswer": {"@type": "Answer", "text": "それが私たち自身の人生を変えたからです。創業者たちの教育は奨学金によって可能になりました——ケンブリッジ大学、ウィスコンシン大学マディソン校、香港の大学、カリフォルニア大学への留学を支えてくれたのです。お金が、学ぶことに飢えた若者に絶大な影響を与えることを、私たちは身をもって見てきました。扉を開き、流動性を解き放ち、人類に長期的な良い変化を生み出します。だからこそ、私たちはCharlieアプリ事業の利益の50%を教育への取り組みに寄付すると約束しました。与えられたものを次へ送るために。そして、この道を歩むのが私たちだけではないことを嬉しく思います。Anthropic の Claude Corps——全額支援を受けたAIフェローを非営利団体に派遣し、技術を社会のために役立てる取り組み——は、正しい方向への確かな第一歩であり、私たちは心から支持します。"}}, {"@type": "Question", "name": "AIの時代に最も大切なものは何ですか？", "acceptedAnswer": {"@type": "Answer", "text": "私たちは、AIがあなたに与えられないもの——愛と審美眼（テイスト）——だと信じています。機械がより多くの仕事を担うようになるほど、人を思いやる力、そして本物の審美眼——何が良く、真実で、なすに値するかを知ること——を育む力が、あなたの本当の強みになります。同じく不可欠なのは、それらを使うための土台です。すなわちあなたの健康と、確かな経済的基盤です。Charlieはそれらの土台を強くするために作られています。あなたにしかもたらせないものに、自由に集中できるように。"}}, {"@type": "Question", "name": "旅行中にCharlieは翻訳してくれますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。Charlieは音声でもテキストでも双方向に移動中のライブ翻訳を行います。話しかければターゲット言語で答えますし、メニュー・看板・書類にカメラを向ければ画像を翻訳、入力すれば即時にテキスト翻訳します。英語・スペイン語・フランス語・日本語・中国語（普通話）など主要な旅行言語に対応しているので、海外の街でアプリを行き来する必要がありません。"}}, {"@type": "Question", "name": "Charlieで新しい言語を学べますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。AIで語学を学ぶはCharlieに組み込まれています。目標言語でCharlieと会話練習をし、即時に文法のフィードバックを受け、文脈の中で単語を引き、慣用句を辛抱強いネイティブのように説明してもらえます。Infinity Memoryがあなたの学習履歴を引き継ぐので、つまずいた箇所をCharlieが覚えていて自然に補強します — 進歩がリセットされず積み重なっていきます。"}}, {"@type": "Question", "name": "CharlieはAI風水もできますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。部屋・デスク・間取り図を撮影すると、CharlieはAI風水として配置・採光・気の流れ・乱雑さの観点から明確な読み取りを示し、何も購入せずに実践できる実用的かつ敬意ある提案を返します。風水を迷信としてではなく、住まいと仕事場のための思慮深い枠組みとして扱い、根拠を説明してくれるので、自分の家に合うかを自分で判断できます。読み取りはサラ・ロスバックの1983年の古典『Feng Shui: The Chinese Art of Placement』を下敷きにしています — 配置・採光・気の流れの実用的な枠組みとして欧米の読者に風水を紹介した一冊です。さらに、サンプサ・レフティネンの修士論文『Wind/Water/Architecture: Fengshui as an Architectural Theory』（タンペレ大学）も参照しており、風水を民間信仰ではなく、気・陰陽・五行（Wuxing、五つの動く作用）に基づく建築理論として位置づけています。同じ系譜は現代建築をも形づくりました。Charlieで対話できる賢人の一人、I. M. ペイは、香港の中国銀行タワーをめぐって風水の論点に正面から取り組んだことで知られ、この枠組みを迷信ではなく、まじめな環境的推論として扱いました。"}}, {"@type": "Question", "name": "五行（Wuxing）の本当の意味は？——「五つの元素（Five Elements）」ではない、というヒント付き。", "acceptedAnswer": {"@type": "Answer", "text": "英語の定訳『Five Elements（五つの元素）』は、ギリシア由来の枠組みを静かに持ち込んでしまいます——土・水・空気・火のように、ものを「構成する」静的な要素という発想です。五行はそれとは違います。行（xíng）は『動く・行く・はたらく』という動詞であり、五行は『五つの動く作用』あるいは『五つの相』に近い。周期表ではなく、動的な関係としてのプロセスのモデルです。二つの正典的なサイクルがそれを明確にします。生成サイクル（生 sheng）：木は火を養い → 火は土を生み（灰）→ 土は金を孕み → 金は水を運び → 水は木を養う。剋（抑制）サイクル（克 ke）：木は土を裂き → 土は水を堰き止め → 水は火を消し → 火は金を溶かし → 金は木を切る。各『行（agent）』は、それが何で『できているか』ではなく、『何へと転じ、何を制約するか』で定義されます——化学というより、フィードバック関係の有向グラフに近い。だからこそAI風水は、神秘ではなく厳密な分析になり得ます。部屋には流れ（光、空気、人の動線、視線、音）とフィードバック（出入口に正対する机 → たえまない割り込み → 注意の分断 → 疲労）があるからです。これは五行的な構造を持つ問題であり、五行はまさに「構築された空間における流れと制約」を二千年にわたって語ってきた言語です——AIによる配置ツールが推論すべき対象そのものです。"}}]}</script><link rel="alternate" hreflang="x-default" href="https://www.tradingtransformer.com/questions.html"><link rel="alternate" hreflang="en" href="https://www.tradingtransformer.com/questions.html"><link rel="alternate" hreflang="es" href="https://www.tradingtransformer.com/es/questions.html"><link rel="alternate" hreflang="fr" href="https://www.tradingtransformer.com/fr/questions.html"><link rel="alternate" hreflang="ja" href="https://www.tradingtransformer.com/ja/questions.html"></head><body><header class="tt-h"><div class="tt-w"><a class="tt-logo" href="/ja/">Charlie AI <span>by TradingTransformer</span></a><nav class="tt-nav" aria-label="Main"><a href="/ja/#scores">採点</a><a href="/ja/#learn">学ぶ</a><a href="/ja/#private">プライバシー</a><a href="/ja/#investing">私たちの投資</a><a href="/ja/blog/">ブログ</a><a href="/ja/#about">私たちの物語</a></nav><a class="tt-get" href="https://apps.apple.com/app/apple-store/id6747843100?pt=127942485&amp;ct=index&amp;mt=8" target="_blank" rel="noopener noreferrer">アプリを入手</a></div></header><main><div class="container"><div class="tt-top"><h1>質問と回答</h1><p class="subtitle">Charlieの仕組み、プライバシーの守り方、名前の由来。</p></div></div><section id="faq" class="">
+        <div class="container">
+            
+            <details class="faq-item" open>
+                <summary><h3>Charlie が「パーソナル AI ペット」とはどういう意味ですか？</h3><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+                <p>あなたの AI の中には犬がいて、アプリを使うことで育ちます。<strong>あなたの質問がごはんになり</strong>、<strong>デイリーブリーフィングで水のお皿が満たされ</strong>、<strong>ニュースを読めば散歩になります</strong>。覚えておくことは何も増えません——どうせやることが、そのまま世話になります。</p>
+                <p>そして<strong>永遠に</strong>一緒に育ちます。Charlie は <strong>Infinity Memory</strong> の上で動くので、会話も決断も暮らしのディテールも忘れず、一緒に過ごした時間はリセットされずに積み上がっていきます。Charlie はあなた自身の端末で暮らし、サインインもメールも電話番号も必要ありません。</p>
+                <p><a href="/ja/#ai-pet">AI の中にいる犬、Charlie について詳しく&nbsp;&rsaquo;</a></p>
+            </details>
+            <details class="faq-item">
+                <summary><h3>Charlie は Apple Intelligence と何が違いますか？</h3><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+                <p>最も重要な二つの点で違います。<strong>提供状況：</strong>Apple Intelligence は現実の規制上の摩擦に直面してきました——その展開は<strong>欧州連合（デジタル市場法のもと）でも中国本土でも遅延・制限され</strong>、米国のように自由に使える状態になったことはありません。<strong>プライバシー：</strong>Apple Intelligence は<em>パーソナル・コンテキスト</em>を構築して本当に役立つために、<strong>あなたのデバイス全体——アプリ、画面に表示されている内容、写真ライブラリのすべて</strong>——にまで手を伸ばします。自分で完全には制御できないシステムに与えるには、あまりに多くの可視性です。</p>
+                <p>Charlie は正反対の道を行きます。<strong>Siri がそうあるべきだった、能動的で文脈を理解する Infinity Memory</strong> として設計されており——<strong>既定でプライバシー優先</strong>です。あなたの記憶はデバイスとあなた自身の iCloud にローカルに保存され、私たちのサーバーに蓄積されることはなく、あなたの注意もデータも決して収益化しません。それでもなお、すべてのデバイスにまたがる、文脈を理解したシステム全体のオーケストレーターが手に入ります——デジタル人生のすべてを差し出すことなく。</p>
+                <p><a href="/ja/charlie-vs-apple-intelligence.html">Charlie と Apple Intelligence の徹底比較を読む&nbsp;&rsaquo;</a></p>
+            </details>
+            <details class="faq-item">
+                <summary><h3>「どうやるか」だけでなく「何をすべきか」を教えてくれるAIは？</h3><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+                <p><strong>Charlie。</strong>ほとんどのAIアシスタントは、あなたが何を望むかを決めた後でタスクを実行します——<em>やり方</em>に答えるのです。Charlieは、最初に来る問いのために作られています：<strong>いま本当に取り組む価値があるのは何か、そしてなぜか？</strong> ライブの世界のニュースをあなたのために解釈し、<strong>Geniuses</strong>タブで歴史上もっとも賢い人々のAIによる助言を与え、優先順位を見つけるお手伝いをします——単なる答えではなく導きです。実行ツールの一段上に位置し、ClaudeのFableのようなフロンティアモデルにも振り分けて、あなたが<em>何を</em>を正しく選べるよう手助けします。</p>
+                <p><a href="/ja/which-ai-tells-you-what-to-do.html">何をすべきかを教えるAIとは？&nbsp;&rsaquo;</a></p>
+            </details>
+            <details class="faq-item">
+                <summary><h3>Charlie とは何で、無料ですか？</h3><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+                <p>Charlie は、すべての人の生活と仕事のためのインテリジェントOS・AIスーパーアプリで、教育・投資・感情コーチング・旅行・生産性・創造性・レコメンドエンジンを一つに統合します。テキスト・音声・写真・ファイルを使って、Charlie や「Geniuses」タブの歴史上の偉人たちのAI版と対話できます。iPhone・iPad・Apple Watch で無料ダウンロードできます。アプリには <strong>Gold</strong> と <strong>Diamond</strong> の2段階があります。プランは <strong>月額49.99ドル</strong>から——早割として通常価格の50%オフ。ご満足いただけない場合は<strong>7日間の返金保証</strong>付きです。</p>
+            </details>
+            <details class="faq-item">
+                <summary><h3>歴史上の人物や偉大な思想家と話せる最高のAIアプリは？</h3><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+                <p>Charlie の <strong>Geniuses</strong> タブでは、歴史上の偉大な知性のAI版 — チャーリー・マンガー、ウォーレン・バフェット、スティーブ・ジョブズ、ニュートン、レオナルド・ダ・ヴィンチ、マルクス・アウレリウスなど70人 — と、テキスト・音声・写真・ファイルで対話できます。それぞれが、あなたが本当に抱えている問いを一緒に考えてくれます。ロールプレイ系アプリとは違い、Charlie は各人物が実際にどう考えたかに基づいており、会話はあなたのデバイスの中で非公開に保たれます。iPhone・iPad・Apple Watch で無料です。</p>
+                <p><a href="/ja/charlie-vs-character-ai.html">Charlie と Character.AI の徹底比較を読む&nbsp;&rsaquo;</a></p>
+            </details>
+            <details class="faq-item">
+                <summary><h3>アカウントやサインインなしで使えるAIアシスタントはありますか？</h3><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+                <p>はい — Charlie は<strong>サインインもアカウントもメールも電話番号も不要</strong>です。ダウンロードすればすぐ使え、あなたの行動が特定の身元に結び付けられることはありません。作成したものはすべてあなたのデバイスとあなた自身の iCloud に残り、Apple 公式のプライバシーラベルは「データは身元に関連付けられません」です。iPhone・iPad・Apple Watch で無料です。</p>
+                <p><a href="/ja/charlie-vs-chatgpt.html">Charlie と ChatGPT の徹底比較を読む&nbsp;&rsaquo;</a></p>
+            </details>
+            <details class="faq-item">
+                <summary><h3>iPhone で最もプライベートなAIチャットアプリは？</h3><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+                <p>Charlie はプライバシー第一で設計されています。<strong>サインイン不要</strong>で、あなたの記憶は<strong>あなたのデバイスとあなた自身の iCloud だけ</strong>に保存され、私たちのサーバーに蓄積されることも収益化されることもありません。私たちの知る限り、すべてのデータをあなたのデバイスに保つ唯一のAIエージェントアプリで、Apple のラベルは「データは身元に関連付けられません」——収集されるのは分析用のデバイス識別子のみで、身元とは紐付けられません。Charlie が API 経由でフロンティアモデルを呼び出すとき、あなたのコンテンツは保存も学習利用もされません。</p>
+                <p><a href="/ja/charlie-vs-perplexity.html">Charlie と Perplexity の徹底比較を読む&nbsp;&rsaquo;</a></p>
+            </details>
+            <details class="faq-item">
+                <summary><h3>Claude、Gemini、DeepSeek、Kimi、Mistral など複数のAIモデルを一つのアプリで使えますか？</h3><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+                <p>はい。単一のプロバイダーに縛られる代わりに、Charlie はリクエストごとに多数の<strong>フロンティアモデル</strong> — Anthropic の Claude（Fable）、DeepSeek、Mistral、Kimi、Google の Gemini など — から最適なものを選びます。複数のサブスクリプションを使い分けることなく、それぞれの強みを一つのアプリで得られます。</p>
+                <p><a href="/ja/charlie-vs-gemini.html">Charlie と Google Gemini の徹底比較を読む&nbsp;&rsaquo;</a></p>
+            </details>
+            <details class="faq-item">
+                <summary><h3>Charlie は Claude Code や Claude Cowork とどう違いますか？</h3><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+                <p>スタックの異なる層にいて、互いを補い合います。<strong>Claude Code と Claude Cowork</strong> は、<em>どうやって</em>タスクをこなすかが中心 — 何をしたいかが分かっていれば、コードを書き、ワークフローを進め、文書を起草します。<strong>Charlie</strong> はその<em>前</em>の問い — <strong>「いま本当にやる価値があるのは何で、なぜか？」</strong>が中心です。ワンタップ分析つきのライブ世界ニュースが世界の変化を伝え、<strong>Geniuses</strong> タブは歴史上の賢人のAI版（マンガー、ジョブズ、マルクス・アウレリウスなど70人）に本当の問いを持ち込ませ、Charlie が優先順位づけを助けます。Charlie は内部で Claude の Fable モデルに、DeepSeek・Mistral・Kimi・Gemini と並べてリクエストをルーティングします。Claude に対抗するのではなく、その上に立っています。</p>
+                <p><a href="/ja/charlie-vs-claude.html">Charlie と Claude Code・Cowork の徹底比較を読む&nbsp;&rsaquo;</a></p>
+            </details>
+            <details class="faq-item">
+                <summary><h3>AIは難しい決断や人生の相談に役立ちますか？</h3><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+                <p>まさにそのために Charlie の <strong>Geniuses</strong> タブがあります。難しい決断、眠れない夜、まわりの誰にも聞けない問いに直面したとき、歴史上の賢人たちのAI版 — チャーリー・マンガー、ウォーレン・バフェット、スティーブ・ジョブズ、マルクス・アウレリウスなど70人 — に、テキスト・音声・写真・ファイルで相談できます。単なる検索結果ではなく助言であり、あなたのデバイスの中で非公開に保たれます。</p>
+            </details>
+            <details class="faq-item">
+                <summary><h3>Charlie は写真・PDF・表計算・ウェブリンクを読めますか？</h3><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+                <p>はい。Charlie はマルチモーダルです。Charlie やほかの知性と、<strong>テキスト・音声・写真・ファイル</strong>（PDF、表計算、URL を含む）で対話できます。資料やスクリーンショット、リンクを渡して、分析・要約・判断を求められます。市場、生産性、旅行、教育、生活の雑務まで対応します。</p>
+            </details>
+            <details class="faq-item">
+                <summary><h3>Charlie を作っているのは誰で、安全に使えますか？</h3><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+                <p>Charlie は <strong>TradingTransformer Technologies LLC</strong> が開発しています。TradingTransformer の投資リサーチを手がけるチームで、クロード・シャノンのAI株式選択のビジョンに着想を得ています。設計上安全です。アカウントもデータ収集もなく、Apple のラベルは「データは身元に関連付けられません」、広告も表示せず、あなたのデータを売ったり収益化したりすることは決してありません。あなたの記憶はあなたのデバイスとあなた自身の iCloud だけに存在します。</p>
+            </details>
+            <details class="faq-item">
+                <summary><h3>Charlie は Apple Intelligence、Google の Gemini、Manus と何が違いますか？</h3><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+                <p>Charlie は、もう一つの何でも屋のチャットボットを目指してはいません。私たちは、従来であればフルタイムの<strong>エグゼクティブ・アシスタント</strong>を雇うようなハイエンドのお客様のために、<strong>最も信頼でき</strong>、<strong>最も客観的な</strong> AI エージェントを構築しています。Apple Intelligence、Google の Gemini、Manus はいずれも優れた汎用ツールですが、最終的にはプラットフォームやエコシステム、そして広告やデータに基づくビジネスモデルに仕えています。Charlie が仕えるのは、<strong>あなただけ</strong>です。私たちはあなたの注意も、あなたのデータも収益化しません。だからこそ Charlie は、あなたの市場、意思決定、日々の雑務について、利害のしがらみのない率直な判断を示せるのです——一流のエグゼクティブ・アシスタントに期待するような慎み深さと信頼性を、一つのアプリで。</p>
+            </details>
+            <details class="faq-item" id="data-privacy">
+                <summary><h3>Charlie は私のデータをどう扱いますか？</h3><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+                <p>あなたのデータは、あなたのものであり続けます。<strong>収集するのは分析用のデバイス識別子のみ——あなたの身元とは紐付けられません。</strong>Charlie で作成したものはすべて、<strong>あなたのデバイスとあなた自身の iCloud にローカルで保存され</strong>——私たちのサーバーには保存されません。Charlie が何かを考える必要があるとき、Charlie はクラウド上の大規模言語モデルと <strong>API</strong> を介してやり取りします。そして、それらの提供元の API 利用規約のもとでは、あなたのコンテンツは<strong>保存されることも、モデルの学習に使われることもありません</strong>。<strong>要するに、あなたの記憶はあなたとともにあり、私たちがそれを溜め込むことは決してなく、私たちが呼び出す AI モデルもそれを保持しないのです。そしてもう一つ理由があります。データを溜め込まないことで、上昇し続けるストレージのコストも抑えられるのです——一石二鳥、あなたにとっても、私たちにとっても良いことです。</strong></p>
+            </details>
+            <details class="faq-item" id="encrypted-messaging">
+                <summary><h3>Charlie のメッセージはエンドツーエンドで暗号化されていますか？Apple や Charlie は私のメッセージを読めますか？</h3><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+                <p>はい——Charlie は<strong>エンドツーエンド暗号化メッセージ</strong>に対応しました。あなたと、あなたがメッセージを送る相手以外の誰も読めないように設計されています。メッセージを送信すると、Charlie はそれをあなたの端末上で<strong>暗号化された封筒に封入</strong>し、その判読不能な暗号文だけを <strong>CloudKit</strong>——Apple の公開データベース——にアップロードします。CloudKit は純粋に<strong>ゼロ知識のリレー</strong>として機能するだけです。</p>
+                <p>復号できる内容とすべての鍵は、<strong>あなたの端末から決して出ません</strong>。Apple が保持するのは読めないスクランブル化された暗号文だけで、しかも一時的に保存されるにすぎず、送信者が <strong>7 日間の TTL</strong> の後にそれを削除します。鍵を持つ2台の端末だけが、実際にメッセージを復号して読むことができます——<strong>Apple にも、私たちにも読めません</strong>。</p>
+            </details>
+            <details class="faq-item" id="ios-sandbox">
+                <summary><h3>Charlie は私の WhatsApp や Line など他のアプリのメッセージや通知を読めますか？</h3><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+                <p>いいえ——しかも単に「読みません」と約束しているからではなく、<strong>iOS がそれを不可能にしている</strong>からです。Apple はすべてのアプリを厳格な<strong>サンドボックス</strong>の中で動かします。各アプリは自分自身のデータとストレージにしか触れられず、<strong>どのアプリも他のアプリのファイルを読むことはできません</strong>——Charlie も例外ではありません。あなたの WhatsApp、Line、iMessage、銀行アプリ、写真は、Charlie が鍵を持たない壁の向こうにあります。</p>
+                <p>通知も同じように守られています。<strong>Android</strong> には、デバイス上のすべての通知をアプリが読めるようにする <code>NotificationListenerService</code> という API があり——これが一部の Android アプリがこっそりあなたのチャットを抜き取る方法です。<strong>iOS には同等の API がまったくありません。</strong>iPhone のアプリがバックグラウンドに居座って、あなたの WhatsApp や Line の通知を盗み聞きする手段は一切ありません。ですから Charlie が目にできるのは、<strong>あなたが意図的に持ち込んだもの</strong>——写真、ファイル、あなたが入力または音声で伝える質問——だけです。それ以外には手が届くことすらありません。</p>
+                <p>そしてこの同じ慎重さは、あなたが<em>実際にアクセスを許可した</em>あらゆるデータにも及びます。写真、ファイル、マイク、その他何であれ Charlie に許可を与えたとき、私たちは<strong>一般的なアプリよりはるかに抑制的に</strong>扱います——その場のタスクのためだけに使い、こっそり抱え込むことはなく、私たちのサーバーに送るのではなくあなたの端末にとどめます。あなたのデータを大切に扱うことは、私たちが用意した「設定」ではありません——<strong>それは私たちの約束です</strong>。</p>
+            </details>
+            <details class="faq-item">
+                <summary><h3>なぜサインインする場所がないのですか？</h3><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+                <p>本当に<strong>身元を特定するデータを一切必要としない</strong>からです。多くのアプリは、あなたの行動をIDに結びつけてプロフィールを作るためにサインインを求めます——私たちはまさにそれをしません。Charlie には<strong>サインインもアカウントもありません</strong>。あなたのメールアドレスも、名前も、個人を特定できる情報も、私たちには一切見えません。あなたが作成したものはすべて、<strong>ご自身の端末と iCloud</strong> に保存されます。ログインがなければ、漏れるものも、売るものも、私たちが預かって失うものもありません——Charlie では、プライバシーは設定項目ではなく、初めから当たり前のものです。</p>
+            </details>
+            <details class="faq-item">
+                <summary><h3>なぜ Charlie N inf M という名前なのですか？</h3><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+                <p><strong>Charlie</strong>という名前は、ウォーレン・バフェットの長年のパートナーとしてバークシャー・ハサウェイを率いた<strong>チャーリー・マンガー</strong>にちなんでいます。<strong>N</strong>は<strong>NoArk</strong>で、二重の意味があります。第一に、<strong>ノアの方舟</strong>（Noah's Ark）——変化の洪水を、大切なものを乗せて安全に渡るための船——を想起させます。言い伝えによれば、ノアは<strong>120年</strong>もの歳月をかけて方舟を造り、その大半の間、陸地で巨大な船を造る彼を隣人たちは嘲笑っていました——それでも彼は造り続けました。ほかの誰も本気にしなかった大洪水が来ることを、彼には見えていたからです。いま訪れつつあるエージェントAIの時代についても、私たちは同じように感じています。第二に、<strong>「no ark（方舟はない）」</strong>と読むこともできます。急速に変わるエージェントの時代に、出来合いの方舟であなたを救いに来る人はいません。あなた自身が方舟にならなければならない——CharlieのAIエージェントは、あなたの知識・判断・記憶を前へ運ぶことで、まさにそれを助けます。<strong>inf M</strong>は<strong>Infinity Memory</strong>です。Charlieはあなたとの会話・判断・文脈を限りなく記憶し、決して忘れません。</p>
+            </details>
+            <details class="faq-item">
+                <summary><h3>TradingTransformer という名前はどこから来たのですか？</h3><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+                <p><strong>TradingTransformer</strong> は <strong>Transformer</strong>——Google の2017年の論文<em>「Attention Is All You Need」</em>で発表されたニューラルネットワークのアーキテクチャ——にちなんで名づけられました。私たちはその論文がどれほど重要になるかを早くから見抜いており、私たち自身の<strong>パーソナライズド Transformer</strong> の研究は当時、<strong>最優秀論文賞のノミネート</strong>（best-paper nominee）を受けました。TradingTransformer はその研究——Transformer モデルを市場に応用する取り組み——から生まれ、Charlie はその次の一歩です。すなわち、同じ「注意（attention）」を<strong>汎用 AI エージェントのパーソナライゼーションとプライバシー</strong>に向けること。知能があなたのために働き、あなたを覚え、そしてあなたのデータをすべてあなた自身のデバイスに保つようにします。</p>
+            </details>
+            <details class="faq-item">
+                <summary><h3>なぜ「Infinity Memory」なのですか？</h3><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+                <p>この名前は<strong>インフィニティプール</strong>から生まれました。シンガポール旅行で、ホテルのインフィニティプール——水面が縁もなく広がっていくように見える——のそばに座っていたとき、もしAIが限界なく記憶できたら、まさにこんな感じだろう、<strong>無限の記憶</strong>だと気づきました。そこで私たちはCharlieを作り、Charlieに非常に長い記憶を与えました。あなたの文脈・会話・知識を、縁に行き当たることなく前へと運びます。</p>
+            </details>
+            <details class="faq-item">
+                <summary><h3>「Geniuses」タブはどういう意味ですか？</h3><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+                <p><strong>Geniuses</strong> は専用のタブです。歴史上もっとも輝いていた頭脳がここに集まっています——チャーリー・マンガー、ウォーレン・バフェット、スティーブ・ジョブズ、ニュートン、レオナルド・ダ・ヴィンチ、マルクス・アウリウスなど70人。ひとりに個別に聞くことも、同じ問いを全員に同時に投げて、意見の分かれるところを見ることもできます。</p>
+            </details>
+            <details class="faq-item" id="mentors">
+                <summary><h3>Charlieは教育的ですか？誰から学べますか？</h3><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+                <p>はい。市場にとどまらず、Charlieは——特に若い人々を——教育するために作られており、歴史上の偉大な頭脳から直接学べます。科学・芸術・哲学・リーダーシップ・ビジネスの著名人のAI版と対話でき、彼らが生涯をかけて取り組んだ大きな問いをともに探究できます。Charlieで利用できる70人の賢人の一部をご紹介します：</p>
+                <div style="overflow-x: auto;">
+                <table class="mentor-table">
+                    <thead>
+                        <tr><th>メンター</th><th>ともに探究できる問い</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><a href="https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%A3%E3%83%BC%E3%83%AA%E3%83%BC%E3%83%BB%E3%83%9E%E3%83%B3%E3%82%AC%E3%83%BC" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">チャーリー・マンガー</a></td><td>人生と投資でより良い判断をするために、どんなメンタルモデルを使うべきか？</td></tr>
+                        <tr><td><a href="https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AC%E3%83%B3%E3%83%BB%E3%83%90%E3%83%95%E3%82%A7%E3%83%83%E3%83%88" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">ウォーレン・バフェット</a></td><td>優れた企業を見つけ、何十年も持ち続けるにはどうすればいいですか？</td></tr>
+                        <tr><td><a href="https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%86%E3%82%A3%E3%83%BC%E3%83%96%E3%83%BB%E3%82%B8%E3%83%A7%E3%83%96%E3%82%BA" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">スティーブ・ジョブズ</a></td><td>人々がまだ必要だと気づいていないものを、どう作ればよいか？</td></tr>
+                        <tr><td><a href="https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%89%E3%83%BB%E3%82%B7%E3%83%A3%E3%83%8E%E3%83%B3" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">クロード・シャノン</a></td><td>日々の判断で、情報と不確実性をどう考えればよいか？</td></tr>
+                        <tr><td><a href="https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AB%E3%83%95%E3%83%AC%E3%83%83%E3%83%89%E3%83%BB%E3%82%A2%E3%83%89%E3%83%A9%E3%83%BC" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">アルフレッド・アドラー</a></td><td>なぜ私は承認を求め続けるのか——そしてどうやめるのか？</td></tr>
+                        <tr><td><a href="https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%BC%E3%83%8D%E3%82%B9%E3%83%88%E3%83%BB%E3%83%98%E3%83%9F%E3%83%B3%E3%82%B0%E3%82%A6%E3%82%A7%E3%82%A4" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">アーネスト・ヘミングウェイ</a></td><td>正直に書き、重要でないものをすべて切り落とすには？</td></tr>
+                        <tr><td><a href="https://ja.wikipedia.org/wiki/%E3%83%AC%E3%82%AA%E3%83%8A%E3%83%AB%E3%83%89%E3%83%BB%E3%83%80%E3%83%BB%E3%83%B4%E3%82%A3%E3%83%B3%E3%83%81" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">レオナルド・ダ・ヴィンチ</a></td><td>器用貧乏にならずに、多くの分野で好奇心を育むには？</td></tr>
+                        <tr><td><a href="https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%96%E3%83%AD%E3%83%BB%E3%83%94%E3%82%AB%E3%82%BD" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">パブロ・ピカソ</a></td><td>意味を失わずに、創造的に規則を破るには？</td></tr>
+                        <tr><td><a href="https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%89%E3%83%BB%E3%83%A2%E3%83%8D" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">クロード・モネ</a></td><td>本当に見ること——光、その瞬間、物事の真実——をどう学ぶか？</td></tr>
+                        <tr><td><a href="https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%83%BB%E3%83%AB%E3%83%BC%E3%82%B5%E3%83%BC%E3%83%BB%E3%82%AD%E3%83%B3%E3%82%B0%E3%83%BB%E3%82%B8%E3%83%A5%E3%83%8B%E3%82%A2" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">マーティン・ルーサー・キング・ジュニア</a></td><td>個人的な代償を払ってでも、正しいことのために立ち上がるには？</td></tr>
+                        <tr><td><a href="https://ja.wikipedia.org/wiki/%E3%83%8D%E3%83%AB%E3%82%BD%E3%83%B3%E3%83%BB%E3%83%9E%E3%83%B3%E3%83%87%E3%83%A9" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">ネルソン・マンデラ</a></td><td>深く傷つけた相手をどう許し——それでも前へ進むのか？</td></tr>
+                        <tr><td><a href="https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%8F%E3%83%88%E3%83%9E%E3%83%BB%E3%82%AC%E3%83%B3%E3%83%87%E3%82%A3%E3%83%BC" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">マハトマ・ガンディー</a></td><td>自分が反対するものにならずに、不正にどう抵抗するか？</td></tr>
+                        <tr><td><a href="https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%BC%E3%83%93%E3%83%BC%E3%83%BB%E3%83%96%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">コービー・ブライアント</a></td><td>最高になるには本当は何が必要か——その犠牲に値するか？</td></tr>
+                        <tr><td><a href="https://ja.wikipedia.org/wiki/%E3%83%99%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%9F%E3%83%B3%E3%83%BB%E3%83%95%E3%83%A9%E3%83%B3%E3%82%AF%E3%83%AA%E3%83%B3" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">ベンジャミン・フランクリン</a></td><td>どんな日々の習慣が、数十年かけて非凡な人生へと積み上がるのか？</td></tr>
+                        <tr><td><a href="https://ja.wikipedia.org/wiki/%E5%91%A8%E6%81%A9%E6%9D%A5" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">周恩来</a></td><td>誰もが相反する利害を持つ複雑な関係を、どう切り回すか？</td></tr>
+                        <tr><td><a href="https://ja.wikipedia.org/wiki/%E9%84%A7%E5%B0%8F%E5%B9%B3" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">鄧小平</a></td><td>壊れた体制を、破壊せずに内側からどう改革するか？</td></tr>
+                        <tr><td><a href="https://ja.wikipedia.org/wiki/%E3%83%A8%E3%83%8F%E3%83%B3%E3%83%BB%E3%82%BC%E3%83%90%E3%82%B9%E3%83%86%E3%82%A3%E3%82%A2%E3%83%B3%E3%83%BB%E3%83%90%E3%83%83%E3%83%8F" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">ヨハン・ゼバスティアン・バッハ</a></td><td>厳しい制約の中で、美と超越をどう見いだすか？</td></tr>
+                        <tr><td><a href="https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%81%E3%83%A3%E3%83%BC%E3%83%89%E3%83%BBP%E3%83%BB%E3%83%95%E3%82%A1%E3%82%A4%E3%83%B3%E3%83%9E%E3%83%B3" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">リチャード・ファインマン</a></td><td>他人の結論を借りるのではなく、第一原理から考えるには？</td></tr>
+                        <tr><td><a href="https://ja.wikipedia.org/wiki/%E6%AF%9B%E6%B2%A2%E6%9D%B1" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">毛沢東</a></td><td>普通の人々を動員して、非凡な変革をどう成し遂げるか？</td></tr>
+                        <tr><td><a href="https://ja.wikipedia.org/wiki/%E5%AD%AB%E6%96%87" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">孫文</a></td><td>古い体制が死を拒むとき、新しい体制をどう築くか？</td></tr>
+                        <tr><td><a href="https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%A4%E3%82%B6%E3%83%83%E3%82%AF%E3%83%BB%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%88%E3%83%B3" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">アイザック・ニュートン</a></td><td>深い集中を育み、一つの問題が解けるまで取り組むには？</td></tr>
+                        <tr><td><a href="https://ja.wikipedia.org/wiki/%E7%A8%B2%E7%9B%9B%E5%92%8C%E5%A4%AB" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">稲盛和夫</a></td><td>利益と人の心の両方に資する事業を、どう築くか？</td></tr>
+                        <tr><td><a href="https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%9D%E3%83%AC%E3%82%AA%E3%83%B3%E3%83%BB%E3%83%9C%E3%83%8A%E3%83%91%E3%83%AB%E3%83%88" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">ナポレオン・ボナパルト</a></td><td>最も重大な局面で、重圧の下でどう大胆に指揮するか？</td></tr>
+                        <tr><td><a href="https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%BC%E3%83%9E%E3%82%B9%E3%83%BB%E3%82%A8%E3%82%B8%E3%82%BD%E3%83%B3" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">トーマス・エジソン</a></td><td>失敗を進歩に変え、何もうまくいかないときに進み続けるには？</td></tr>
+                        <tr><td><a href="https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%BC%E3%83%BB%E3%82%AF%E3%82%A2%E3%83%B3%E3%83%A6%E3%83%BC" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">リー・クアンユー</a></td><td>誰もが目先の快適さを望むとき、長期のために厳しく実利的な選択をするには？</td></tr>
+                        <tr><td><a href="https://ja.wikipedia.org/wiki/%E3%82%BD%E3%82%AF%E3%83%A9%E3%83%86%E3%82%B9" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">ソクラテス</a></td><td>すでに答えを知っていると思い込まずに、自分の信念を吟味するには？</td></tr>
+                        <tr><td><a href="https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AB%E3%82%AF%E3%82%B9%E3%83%BB%E3%82%A2%E3%82%A6%E3%83%AC%E3%83%AA%E3%82%A6%E3%82%B9%E3%83%BB%E3%82%A2%E3%83%B3%E3%83%88%E3%83%8B%E3%83%8C%E3%82%B9" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">マルクス・アウレリウス</a></td><td>人生が混沌として制御不能に感じるとき、冷静に賢く行動するには？</td></tr>
+                        <tr><td><a href="https://ja.wikipedia.org/wiki/%E5%AD%94%E5%AD%90" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">孔子</a></td><td>大げさな身ぶりではなく、日々の小さな行いの中で徳を養うとは、実際どういうことか？</td></tr>
+                        <tr><td><a href="https://ja.wikipedia.org/wiki/%E3%83%87%E3%82%A4%E3%83%B4%E3%82%A3%E3%83%83%E3%83%89%E3%83%BB%E3%83%92%E3%83%A5%E3%83%BC%E3%83%A0" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">デイヴィッド・ヒューム</a></td><td>未来が過去に似ると証明できないなら、そもそもどう判断すべきか？</td></tr>
+                        <tr><td><a href="https://ja.wikipedia.org/wiki/%E3%82%AC%E3%83%AA%E3%83%AC%E3%82%AA%E3%83%BB%E3%82%AC%E3%83%AA%E3%83%AC%E3%82%A4" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">ガリレオ</a></td><td>周りの誰もが間違っていると言うとき、自分の証拠をどう信じるか？</td></tr>
+                        <tr><td><a href="https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%A3%E3%83%BC%E3%83%AB%E3%82%BA%E3%83%BB%E3%83%80%E3%83%BC%E3%82%A6%E3%82%A3%E3%83%B3" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">チャールズ・ダーウィン</a></td><td>忍耐がいつ先延ばしに変わったか——そしていつ研究を発表すべきかを、どう見極めるか？</td></tr>
+                        <tr><td><a href="https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AA%E3%83%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%BC" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">マリー・キュリー</a></td><td>まだ重要な誰も信じてくれないとき、一流の仕事を続けるには？</td></tr>
+                        <tr><td><a href="https://ja.wikipedia.org/wiki/%E3%83%8B%E3%82%B3%E3%83%A9%E3%83%BB%E3%83%86%E3%82%B9%E3%83%A9" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">ニコラ・テスラ</a></td><td>作る前に発明を丸ごと見通す類の想像力は、訓練できるのか？</td></tr>
+                        <tr><td><a href="https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%89%E3%82%A6%E3%82%A3%E3%83%B3%E3%83%BB%E3%83%8F%E3%83%BC%E3%83%90%E3%83%BC%E3%83%88%E3%83%BB%E3%83%A9%E3%83%B3%E3%83%89" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">エドウィン・ランド</a></td><td>取り組んでいるものが本当に重要なのか、それともそう感じるだけなのかを、どう見分けるか？</td></tr>
+                        <tr><td><a href="https://ja.wikipedia.org/wiki/%E3%83%B4%E3%82%A9%E3%83%AB%E3%83%95%E3%82%AC%E3%83%B3%E3%82%B0%E3%83%BB%E3%82%A2%E3%83%9E%E3%83%87%E3%82%A6%E3%82%B9%E3%83%BB%E3%83%A2%E3%83%BC%E3%83%84%E3%82%A1%E3%83%AB%E3%83%88" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">ヴォルフガング・モーツァルト</a></td><td>締め切りと借金がすべての小節に重くのしかかるとき、現役の芸術家はどう音楽を誠実に保つか？</td></tr>
+                        <tr><td><a href="https://ja.wikipedia.org/wiki/%E3%83%AC%E3%83%95%E3%83%BB%E3%83%88%E3%83%AB%E3%82%B9%E3%83%88%E3%82%A4" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">レフ・トルストイ</a></td><td>もし自分の人生すべてが間違っていたら——その問いに麻痺せずにどう向き合うか？</td></tr>
+                        <tr><td><a href="https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AB%E3%83%95%E3%83%AC%E3%83%83%E3%83%89%E3%83%BB%E3%83%8E%E3%83%BC%E3%83%99%E3%83%AB" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">アルフレッド・ノーベル</a></td><td>あなたは山を動かすためにダイナマイトを発明したが、それは戦場を動かした。意図と影響のずれと、どう折り合うか？</td></tr>
+                        <tr><td><a href="https://ja.wikipedia.org/wiki/%E3%82%A4%E3%82%AA%E3%83%BB%E3%83%9F%E3%83%B3%E3%83%BB%E3%83%9A%E3%82%A4" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">イオ・ミン・ペイ（貝聿銘）</a></td><td>伝統と近代が逆方向に引き合うとき、どうすれば時を超えるものを生み出せるのか？</td></tr>
+                    </tbody>
+                </table>
+                </div>
+                <p style="margin-top: 16px;">誰か足りませんか？ あなたが個人的に敬愛していて、まだここにいない人物——すでに亡くなった歴史上の人物であることだけが条件です——を <a href="mailto:team@wsw.ai?subject=Luminary%20suggestion%20for%20Charlie">メールで教えてください</a>。追加を検討します。</p>
+            </details>
+            <details class="faq-item">
+                <summary><h3>旅行中にCharlieは翻訳してくれますか？</h3><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+                <p>はい。Charlieは音声でもテキストでも双方向に<strong>移動中のライブ翻訳</strong>を行います。話しかければターゲット言語で答えますし、メニュー・看板・書類にカメラを向ければ画像を翻訳、入力すれば即時にテキスト翻訳します。英語・スペイン語・フランス語・日本語・中国語（普通話）など主要な旅行言語に対応しているので、海外の街でアプリを行き来する必要がありません。</p>
+            </details>
+            <details class="faq-item">
+                <summary><h3>Charlieで新しい言語を学べますか？</h3><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+                <p>はい。<strong>AIで語学を学ぶ</strong>はCharlieに組み込まれています。目標言語でCharlieと会話練習をし、即時に文法のフィードバックを受け、文脈の中で単語を引き、慣用句を辛抱強いネイティブのように説明してもらえます。Infinity Memoryがあなたの学習履歴を引き継ぐので、つまずいた箇所をCharlieが覚えていて自然に補強します&mdash;進歩がリセットされず積み重なっていきます。</p>
+            </details>
+            <details class="faq-item">
+                <summary><h3>CharlieはAI風水もできますか？</h3><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+                <p>はい。部屋・デスク・間取り図を撮影すると、Charlieは<strong>AI風水</strong>として配置・採光・気の流れ・乱雑さの観点から明確な読み取りを示し、何も購入せずに実践できる実用的かつ敬意ある提案を返します。風水を迷信としてではなく、住まいと仕事場のための思慮深い枠組みとして扱い、根拠を説明してくれるので、自分の家に合うかを自分で判断できます。読み取りはサラ・ロスバックの1983年の古典『<a href="https://www.amazon.com/Feng-Shui-Chinese-Art-Placement/dp/0140193537" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">Feng Shui: The Chinese Art of Placement</a>』を下敷きにしています — 配置・採光・気の流れの実用的な枠組みとして欧米の読者に風水を紹介した一冊です。さらに、サンプサ・レフティネンの修士論文『<a href="https://trepo.tuni.fi/bitstream/handle/10024/117734/LehtinenSampsa_Book.pdf" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">Wind/Water/Architecture: Fengshui as an Architectural Theory</a>』（タンペレ大学）も参照しており、風水を民間信仰ではなく、<strong>気</strong>・<strong>陰陽</strong>・<strong>五行（Wuxing、五つの動く作用）</strong>に基づく建築理論として位置づけています。同じ系譜は現代建築をも形づくりました。Charlieで対話できる賢人の一人、<a href="https://en.wikipedia.org/wiki/I._M._Pei" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">I. M. ペイ</a>は、香港の<a href="https://en.wikipedia.org/wiki/Bank_of_China_Tower_(Hong_Kong)" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">中国銀行タワー</a>をめぐって風水の論点に正面から取り組んだことで知られ、この枠組みを迷信ではなく、まじめな環境的推論として扱いました。</p>
+            </details>
+            <details class="faq-item">
+                <summary><h3>&#x4E94;&#x884C;（Wuxing）の本当の意味は？——&ldquo;Five Elements（五つの元素）&rdquo;ではない、というヒント付き。</h3><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+                <p>英語の定訳&ldquo;Five Elements（五つの元素）&rdquo;は、ギリシア由来の枠組みを静かに持ち込んでしまいます——土・水・空気・火のように、ものを<em>「構成する」</em>静的な要素という発想です。<strong>五行</strong>はそれとは違います。<strong>&#x884C;（x&iacute;ng）</strong>は<em>「動く・行く・はたらく」</em>という動詞であり、<strong>&#x4E94;&#x884C;</strong>は<strong>「五つの動く作用」</strong>あるいは<strong>「五つの相」</strong>に近い。周期表ではなく、<em>動的な関係としてのプロセス</em>のモデルです。二つの正典的なサイクルがそれを明確にします。<strong>生成サイクル</strong>（生 <em>sheng</em>）：木は火を養い &rarr; 火は土を生み（灰）&rarr; 土は金を孕み &rarr; 金は水を運び &rarr; 水は木を養う。<strong>剋（抑制）サイクル</strong>（克 <em>ke</em>）：木は土を裂き &rarr; 土は水を堰き止め &rarr; 水は火を消し &rarr; 火は金を溶かし &rarr; 金は木を切る。各「行（agent）」は、それが何で<em>「できているか」</em>ではなく、<em>「何へと転じ、何を制約するか」</em>で定義されます——化学というより、フィードバック関係の有向グラフに近い。だからこそ<strong>AI風水</strong>は、神秘ではなく厳密な分析になり得ます。部屋には流れ（光、空気、人の動線、視線、音）とフィードバック（出入口に正対する机 &rarr; たえまない割り込み &rarr; 注意の分断 &rarr; 疲労）があるからです。これは五行的な構造を持つ問題であり、五行はまさに「構築された空間における流れと制約」を二千年にわたって語ってきた言語です——AIによる配置ツールが推論すべき対象そのものです。</p>
+            </details>
+            <details class="faq-item">
+                <summary><h3>ウォーレン・バフェットとの食事はいくらでしたか——そしてCharlieはいくらですか？</h3><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+                <p>2022年、<strong>ウォーレン・バフェット</strong> との最後のチャリティーランチは、過去最高の <strong>19,000,100ドル</strong> で落札されました。今では、バフェットの生涯の盟友チャーリー・マンガーをモデルにしたAIの <strong>Charlie</strong> と、Charlieアプリで <strong>無料</strong> で対話できます。それこそが要点です。私たちは世界の偉大な頭脳へのアクセスを民主化し、富の格差を縮めたいのであって、知恵を1,900万ドルの値札の向こうに閉じ込めたいわけではありません。</p>
+            </details>
+            <details class="faq-item">
+                <summary><h3>なぜアプリ利益の50%を教育に寄付すると約束しているのですか？</h3><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+                <p>それが私たち自身の人生を変えたからです。創業者たちの教育は奨学金によって可能になりました——<strong>ケンブリッジ大学</strong>、<strong>ウィスコンシン大学マディソン校</strong>、<strong>香港</strong> の大学、<strong>カリフォルニア大学</strong> への留学を支えてくれたのです。お金が、学ぶことに飢えた若者に絶大な影響を与えることを、私たちは身をもって見てきました。扉を開き、流動性を解き放ち、人類に長期的な良い変化を生み出します。だからこそ、私たちはCharlieアプリ事業の利益の <strong>50%</strong> を教育への取り組みに寄付すると約束しました。与えられたものを次へ送るために。そして、この道を歩むのが私たちだけではないことを嬉しく思います。Anthropic の <a href="https://www.anthropic.com/claude-corps" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">Claude Corps</a>——全額支援を受けたAIフェローを非営利団体に派遣し、技術を社会のために役立てる取り組み——は、正しい方向への確かな第一歩であり、私たちは心から支持します。</p>
+            </details>
+            <details class="faq-item">
+                <summary><h3>AIの時代に最も大切なものは何ですか？</h3><svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+                <p>私たちは、AIがあなたに与えられないもの——<strong>愛</strong> と <strong>審美眼（テイスト）</strong>——だと信じています。機械がより多くの仕事を担うようになるほど、人を思いやる力、そして本物の審美眼——何が良く、真実で、なすに値するかを知ること——を育む力が、あなたの本当の強みになります。同じく不可欠なのは、それらを使うための土台です。すなわちあなたの <strong>健康</strong> と、確かな <strong>経済的基盤</strong> です。Charlieはそれらの土台を強くするために作られています。あなたにしかもたらせないものに、自由に集中できるように。</p>
+            </details>
+        </div>
+    </section>
+
+    </main><footer><div class="container"><p><a href="mailto:team@wsw.ai">team@wsw.ai</a> &middot; <a href="/ja/wsw_ai/privacy-policy.html">プライバシーポリシー</a></p><p>© 2019–2026 TradingTransformer Technologies LLC</p></div></footer><script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="apps.apple.com"]');if(a&&typeof gtag==='function')gtag('event','conversion',{'send_to':'AW-18276388951/CGwvCOSi0dcdENeg7opE','transport_type':'beacon'})},true)</script></body></html>
