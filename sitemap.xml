@@ -400,7 +400,7 @@
   </url>
   <url>
     <loc>https://www.tradingtransformer.com/nl/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tradingtransformer.com/"/>
@@ -439,7 +439,7 @@
   </url>
   <url>
     <loc>https://www.tradingtransformer.com/da/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tradingtransformer.com/"/>
@@ -478,7 +478,7 @@
   </url>
   <url>
     <loc>https://www.tradingtransformer.com/sv/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tradingtransformer.com/"/>
@@ -517,7 +517,7 @@
   </url>
   <url>
     <loc>https://www.tradingtransformer.com/no/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tradingtransformer.com/"/>
@@ -556,7 +556,7 @@
   </url>
   <url>
     <loc>https://www.tradingtransformer.com/fi/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tradingtransformer.com/"/>
@@ -595,7 +595,7 @@
   </url>
   <url>
     <loc>https://www.tradingtransformer.com/pl/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tradingtransformer.com/"/>
@@ -634,7 +634,7 @@
   </url>
   <url>
     <loc>https://www.tradingtransformer.com/cs/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tradingtransformer.com/"/>
@@ -673,7 +673,7 @@
   </url>
   <url>
     <loc>https://www.tradingtransformer.com/sk/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tradingtransformer.com/"/>
@@ -712,7 +712,7 @@
   </url>
   <url>
     <loc>https://www.tradingtransformer.com/hu/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tradingtransformer.com/"/>
@@ -751,7 +751,7 @@
   </url>
   <url>
     <loc>https://www.tradingtransformer.com/ro/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tradingtransformer.com/"/>
@@ -11587,49 +11587,73 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tradingtransformer.com/blog/cybersecurity-stocks-2027.html"/>
   </url>
   <url>
-    <loc>https://www.tradingtransformer.com/nl/investing.html</loc>
+    <loc>https://www.tradingtransformer.com/fi/investing.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.tradingtransformer.com/nl/questions.html</loc>
+    <loc>https://www.tradingtransformer.com/fi/questions.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.tradingtransformer.com/da/investing.html</loc>
+    <loc>https://www.tradingtransformer.com/pl/investing.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.tradingtransformer.com/da/questions.html</loc>
+    <loc>https://www.tradingtransformer.com/pl/questions.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.tradingtransformer.com/sv/investing.html</loc>
+    <loc>https://www.tradingtransformer.com/cs/investing.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.tradingtransformer.com/sv/questions.html</loc>
+    <loc>https://www.tradingtransformer.com/cs/questions.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.tradingtransformer.com/no/investing.html</loc>
+    <loc>https://www.tradingtransformer.com/sk/investing.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.tradingtransformer.com/no/questions.html</loc>
+    <loc>https://www.tradingtransformer.com/sk/questions.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.tradingtransformer.com/hu/investing.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.tradingtransformer.com/hu/questions.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.tradingtransformer.com/ro/investing.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.tradingtransformer.com/ro/questions.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
