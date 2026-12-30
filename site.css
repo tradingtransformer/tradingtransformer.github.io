@@ -32,3 +32,7 @@ html[data-tt=questions] .tt-top{margin-bottom:0}html[data-tt=questions] body mai
 
 /* tt-nav one line: links that do not fit are left out, never wrapped */
 @media(min-width:861px){.tt-h .tt-nav{flex-wrap:wrap;gap:0 20px;height:24px;overflow:hidden;justify-content:flex-end;min-width:0;flex:0 1 auto}.tt-h .tt-nav a{white-space:nowrap;line-height:24px}}
+
+/* phone menu */
+@supports selector(:has(a)){@media(max-width:860px){.tt-h:has(.tt-nav) .tt-w{position:relative;height:102px;padding-bottom:44px;box-sizing:border-box}.tt-h .tt-nav{display:flex;position:absolute;inset:auto 0 0 0;height:44px;gap:0;padding:0 32px 0 16px;-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 36px),#0002);mask-image:linear-gradient(to right,#000 calc(100% - 36px),#0002);overflow-x:auto;scrollbar-width:none;border-top:1px solid var(--hairline)}.tt-h .tt-nav::-webkit-scrollbar{display:none}.tt-h .tt-nav a{flex:none;padding:0 8px;font-size:15px;line-height:43px;white-space:nowrap}html:has(.tt-nav){scroll-padding-top:116px!important}}@media(max-width:860px){[dir=rtl] .tt-h .tt-nav{padding:0 16px 0 32px;-webkit-mask-image:linear-gradient(to left,#000 calc(100% - 36px),#0002);mask-image:linear-gradient(to left,#000 calc(100% - 36px),#0002)}}@media(max-width:420px){.tt-h .tt-nav{padding:0 32px 0 8px}[dir=rtl] .tt-h .tt-nav{padding:0 8px 0 32px}}}
+/* end phone menu */
