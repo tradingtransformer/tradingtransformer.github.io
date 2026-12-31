@@ -367,5 +367,14 @@ html body .cmp .tt-top p a:not(.get){display:inline-block;white-space:nowrap;pad
       }
     }, true);
     </script>
+    <!-- App Store button taps, counted once per ad visit in the Google Ads account that runs the Search ad -->
+    <script>
+    gtag('config', 'AW-18276388951', {'allow_ad_personalization_signals': false});
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest('a[href*="apps.apple.com"]');
+      if (!a || typeof gtag !== 'function') return;
+      gtag('event', 'conversion', {'send_to': 'AW-18276388951/CGwvCOSi0dcdENeg7opE', 'transport_type': 'beacon'});
+    }, true);
+    </script>
 </body>
 </html>
