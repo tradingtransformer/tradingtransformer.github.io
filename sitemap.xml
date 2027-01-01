@@ -18632,4 +18632,20 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://www.tradingtransformer.com/vi/blog/best-private-ai-app.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tradingtransformer.com/blog/best-private-ai-app.html"/>
   </url>
+  <url>
+    <loc>https://www.tradingtransformer.com/blog/charlie-vs-claude-for-finance.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tradingtransformer.com/blog/charlie-vs-claude-for-finance.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tradingtransformer.com/blog/charlie-vs-claude-for-finance.html"/>
+  </url>
+  <url>
+    <loc>https://www.tradingtransformer.com/blog/charlie-vs-chatgpt-for-finance.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tradingtransformer.com/blog/charlie-vs-chatgpt-for-finance.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tradingtransformer.com/blog/charlie-vs-chatgpt-for-finance.html"/>
+  </url>
 </urlset>
